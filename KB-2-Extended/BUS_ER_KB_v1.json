@@ -1,0 +1,1003 @@
+[
+  {
+    "chunk_id": "BUS-ER-001",
+    "title": "Definitions and Knowledge: Examiner Precision Requirements",
+    "syllabus_ref": "All sections — AO1 Knowledge and Understanding",
+    "source_reports": ["7115_s23_er", "7115_w22_er", "7115_s22_er"],
+    "examiner_pattern": "Definitions must be precise. Vague or circular definitions consistently fail to score the second mark.",
+    "key_examiner_insights": [
+      "Simply reordering the words of a term gains zero marks (e.g. defining 'market share' as 'a share of the market' is not credited).",
+      "Partial understanding of a term can earn one mark, but both marks require a complete and precise definition.",
+      "Confusion between closely related terms is a persistent error: e.g. specialisation vs division of labour; profit vs revenue; quality control vs quality assurance; democratic leadership vs delegation; primary sector vs public sector; public limited company vs public sector.",
+      "Candidates who define a term by identifying its features or examples — rather than its meaning — do not score definition marks.",
+      "Where a definition contains 'short-term', the examiner expects a precise qualifier such as 'less than 12 months', not just 'a short period of time'.",
+      "For financial terms, precision around direction matters: stating a ratio measures assets without specifying current assets, or omitting 'at a point in time' for a statement of financial position, loses marks.",
+      "Topic areas with consistently imprecise definitions across all sessions: working capital, retained profit, opportunity cost, globalisation, trade union, chain of command, profitability, current asset, current liability, social enterprise objectives."
+    ],
+    "common_errors_by_topic": {
+      "opportunity cost": "Candidates state it is 'the next best alternative' without adding that it is given up or foregone.",
+      "revenue": "Candidates define revenue as profit, or include the concept of costs when only inflows are required.",
+      "retained profit": "Candidates confuse retained profit with general profit or revenue.",
+      "working capital": "Candidates confuse working capital with profit or with investment capital.",
+      "trade union": "Candidates confuse with teamworking or describe it as a government body.",
+      "globalisation": "Candidates define as 'a business selling abroad' rather than the broader interconnection of world economies.",
+      "on-the-job training": "Candidates define as 'training outside working hours' rather than 'training at the workplace while working'.",
+      "off-the-job training": "Candidates define as training outside working hours rather than training away from the workplace provided by external trainers.",
+      "statement of financial position": "Candidates confuse with income statement or cash-flow forecast, and omit 'at a specific point in time'.",
+      "current liability": "Candidates refer to 'short-term' without specifying repayment within 12 months.",
+      "margin of safety": "Candidates calculate as the difference between maximum output and break-even output, not between actual output and break-even output.",
+      "break-even output": "Candidates express break-even as a financial value (revenue) rather than units of output.",
+      "entrepreneur": "Candidates confuse with sole trader, manager or investor; fail to mention the role of starting or risk-taking."
+    },
+    "tutor_bot_guidance": "When a student defines a term, check: (1) Is the definition circular or does it reorder the words? (2) Is there a precise qualifier where needed (e.g. 12 months, surplus after all costs, at a point in time)? (3) Is the student confusing this term with a related term? Prompt for the missing element rather than confirming a vague answer."
+  },
+
+  {
+    "chunk_id": "BUS-ER-002",
+    "title": "Application Skills: Linking Answers to Business Context",
+    "syllabus_ref": "All sections — AO2 Application",
+    "source_reports": ["7115_s23_er", "7115_w22_er", "7115_s22_er"],
+    "examiner_pattern": "Application marks are explicitly allocated in mark schemes for part (c), (d) and Paper 2 (a)/(b) questions. Many candidates consistently miss these marks.",
+    "key_examiner_insights": [
+      "Application requires using specific information from the question stem or case study insert — name of business, its industry, its size, its product, specific data given.",
+      "Simply mentioning the product or business name in passing (e.g. 'carpet' or 'VP') without linking it to the answer point does not earn application.",
+      "Candidates must use a DIFFERENT point of application for each knowledge point within the same question. Repeating the same context detail (e.g. mentioning 'taxi' twice for two separate points) earns application only once.",
+      "Part (e) questions on Paper 1 do NOT carry application marks. Including context in part (e) answers wastes time and earns no credit.",
+      "Part (c) questions on Paper 1 that say 'explain two reasons why [Business X]...' DO carry application marks. Candidates who answer generically miss these.",
+      "Paper 2 (a) questions that are marked as 'generic' carry no application marks — candidates should not waste effort applying to the case study for these questions.",
+      "Paper 2 (a) questions that reference the case study carry four application marks — one for each of the four points made.",
+      "Paper 2 (b) questions require application throughout, including in the conclusion/recommendation.",
+      "Strong application uses specific data from appendices (e.g. '500 restaurants', '$20 per meal', 'high unemployment in Country B', 'Tiabar in growth stage') rather than only general reference to the business type.",
+      "A common failure: candidates applying to the wrong entity — explaining the effect on employees when the question asks about the business, or explaining the effect on the franchisor when the question asks about the franchisee."
+    ],
+    "application_markers_by_question_type": {
+      "Paper_1_part_c": "Knowledge + Application (2 marks each, 4 total). Different application for each point.",
+      "Paper_1_part_d": "Knowledge + Application + Analysis (2 marks each, 6 total). Different application for each of the two points.",
+      "Paper_1_part_e": "Knowledge + Analysis + Evaluation only. NO application marks.",
+      "Paper_2_part_a_generic": "Knowledge only — no application required.",
+      "Paper_2_part_a_contextual": "Knowledge + Application. Different application for each of the four points.",
+      "Paper_2_part_b": "Levels-marked. Application required throughout including in conclusion."
+    },
+    "tutor_bot_guidance": "When a student gives an answer to a part (c) or (d) question, always ask: 'How does this specifically apply to [the business in the question]?' If the answer would work for any business, it has not been applied. Prompt the student to name something specific — the product, the size, a piece of data from the stem — that makes the point relevant to THIS business."
+  },
+
+  {
+    "chunk_id": "BUS-ER-003",
+    "title": "Analysis Skills: Development Beyond Knowledge",
+    "syllabus_ref": "All sections — AO3 Analysis",
+    "source_reports": ["7115_s23_er", "7115_w22_er", "7115_s22_er"],
+    "examiner_pattern": "Analysis is the skill most candidates fail to demonstrate. Listing additional knowledge points instead of developing a consequence is the most common error.",
+    "key_examiner_insights": [
+      "Analysis requires explaining the CONSEQUENCE or IMPLICATION of a knowledge point — what happens as a result, why it matters, what the knock-on effect is.",
+      "Simply restating the knowledge point in different words does not earn analysis marks. Example: 'quality control reduces errors because it checks for errors' — restating, not developing.",
+      "The most common analysis error: identifying two or three knowledge points instead of developing one. Examiners explicitly note 'instead of analysis, candidates identified additional knowledge points'.",
+      "A valid analysis chain: [Knowledge point] → [Why/How it leads to a consequence] → [Business impact]. Example: 'Training improves employee skills [K] → fewer mistakes are made in production [An] → which reduces the cost of reworking faulty goods [An].'",
+      "Mirror arguments are credited ONLY ONCE. Example: 'A loan has interest — retained profit has no interest' = one analysis mark, not two. Candidates must develop each point differently.",
+      "For Paper 1 part (d): two separate analysis points are required. Using the same development for both (e.g. 'both options have interest implications') earns only one mark.",
+      "For Paper 2 (b) questions, Level 2 requires explanation — 'developed reasoning rather than simple description'. Listed points remain at Level 1.",
+      "Candidates who write 'this will increase profit' without explaining the mechanism by which it does so do not earn analysis.",
+      "Strong analysis in Paper 2 (b): explicitly states the consequence and links it to a relevant business outcome such as cost, revenue, profit margin, market share, reputation, or survival."
+    ],
+    "analysis_error_examples": [
+      {
+        "topic": "Quality control",
+        "weak": "Quality control ensures products are checked so there will be no errors.",
+        "strong": "Quality control identifies faulty products before they reach customers, reducing the number of returns and complaints, which protects the business's reputation and avoids the cost of reworking or replacing goods."
+      },
+      {
+        "topic": "Training",
+        "weak": "Training improves skills and makes employees more productive.",
+        "strong": "Training in health and safety regulations reduces the risk of workplace accidents, which lowers the likelihood of costly compensation claims and avoids downtime caused by injured workers."
+      },
+      {
+        "topic": "Penetration pricing",
+        "weak": "Penetration pricing sets a low price to attract customers.",
+        "strong": "By setting a price below competitors at launch, the business attracts price-sensitive customers quickly, building market share. Once established, the price can be raised, though customers may resist this increase."
+      }
+    ],
+    "tutor_bot_guidance": "When a student gives a knowledge point, always follow up with: 'What happens as a result of this? What is the consequence for the business?' If they list another knowledge point instead of developing the first, redirect: 'You've given me another point — but I need you to explain what happens BECAUSE OF the first point you made.'"
+  },
+
+  {
+    "chunk_id": "BUS-ER-004",
+    "title": "Evaluation Skills: Justified Decision-Making",
+    "syllabus_ref": "All sections — AO4 Evaluation",
+    "source_reports": ["7115_s23_er", "7115_w22_er", "7115_s22_er"],
+    "examiner_pattern": "Evaluation is the highest-order skill and the one candidates most consistently fail to demonstrate. A decision alone, or a repetition of earlier points, does not constitute evaluation.",
+    "key_examiner_insights": [
+      "Evaluation requires a JUSTIFIED DECISION that follows from the analysis already given. It must not simply repeat the points already explained.",
+      "A decision without a reason is not evaluation. 'I think Option A is better' gains zero evaluation marks.",
+      "The mark scheme for each part (e) question on Paper 1 includes one example of how evaluation may be demonstrated — candidates and teachers should study these.",
+      "Effective evaluation often takes one of these forms: (1) weighing up which factor is most significant and why; (2) explaining that the best option depends on a specific condition; (3) identifying a long-term vs short-term trade-off and making a reasoned choice; (4) rejecting the alternative option with reasoning.",
+      "For Paper 2 (b) questions, Level 3 in the conclusion/recommendation requires: (a) a justified choice of option, (b) applied to the case, (c) with reference to why the alternative(s) was rejected — without full repetition of earlier analysis.",
+      "Common failure in Paper 2 conclusions: candidates repeat the earlier analysis points rather than building on them to justify a final position.",
+      "Part (e) questions on Paper 1 carry 2 evaluation marks. These are the same structure across all sessions: 2K + 2An + 2Ev.",
+      "Candidates who attempt evaluation but only summarise earlier points score zero for evaluation.",
+      "Effective evaluation in a 'which method is better' question: states the choice, gives a reason specific to the business context that was not already used as analysis, and acknowledges a limitation of that choice OR explains why the alternative is less suitable."
+    ],
+    "evaluation_structure_guide": {
+      "Paper_1_part_e": {
+        "marks": "2 evaluation marks",
+        "approach": "State a clear decision, explain why this is the better option using a reason not already credited as analysis, and/or acknowledge a condition under which the conclusion might change."
+      },
+      "Paper_2_part_b_conclusion": {
+        "marks": "Level 3 in levels mark scheme",
+        "approach": "Justify chosen option, apply to the specific case study business, reference why the other option(s) was rejected. Do not repeat the analysis from the body of the answer."
+      }
+    },
+    "strong_evaluation_starters": [
+      "Overall, [Option X] is likely to be more beneficial for [Business] because..., whereas [Option Y] is less suitable since...",
+      "The most significant impact is likely to be... because [reason specific to this business's size/sector/situation], which outweighs the effect of...",
+      "Although [Option A] offers... in the short term, [Option B] provides greater long-term benefit because... and this is more important for [Business] given that it is a [start-up / large manufacturer / service business].",
+      "The best approach depends on [specific condition]. Since [Business] is [characteristic], [Option X] is preferable because..."
+    ],
+    "tutor_bot_guidance": "When a student ends their answer, ask: 'Have you made a final decision? What is your single best recommendation, and why is the other option less suitable — using a reason you haven't already explained?' If they repeat an earlier point, say: 'You've already said that — your evaluation needs to go one step further and justify your choice using something new.'"
+  },
+
+  {
+    "chunk_id": "BUS-ER-005",
+    "title": "Paper 2 Case Study: General Technique and Examiner Expectations",
+    "syllabus_ref": "All sections — Paper 2",
+    "source_reports": ["7115_s23_er", "7115_w22_er", "7115_s22_er"],
+    "examiner_pattern": "Paper 2 requires sustained application to an unseen business scenario throughout all answers. The standard is higher than Paper 1 for analysis and evaluation.",
+    "key_examiner_insights": [
+      "Before reading questions, candidates should identify: the size of the business, whether it is a service or manufacturer, and the type of business organisation. These facts underpin appropriate application throughout.",
+      "One (a) question per paper is generic (no application marks). Candidates should identify this from the question wording and not waste time applying to the case.",
+      "All other questions require application to the specific business scenario — including the conclusion/recommendation in (b) questions.",
+      "Appendix data (tables, graphs, financial figures) must be used to earn the highest marks. Simply copying data without comment earns nothing. Candidates must use data to support a point, calculate, or compare.",
+      "Level descriptors for (b) questions: Level 1 = listed points/simple description; Level 2 = developed explanation with both positive and negative consequences; Level 3 = justified conclusion/recommendation applied to the case and comparing options.",
+      "Mirror arguments in Paper 2 are treated the same as Paper 1 — credited only once.",
+      "Conclusions must not repeat the body of the answer. They must weigh up, decide and apply.",
+      "Candidates who confuse the role of the business (e.g. VP as franchisor vs franchisee) produce contradictory answers that score zero.",
+      "Business scenarios across recent sessions: VP (fast-food chain, 500 restaurants) s23; ET (start-up theatre) s23; SA (small safari tour business) w22; CC (chocolate bar manufacturer) w22; KAT (taxi business) w22; MB (small bakery) s22; TT (toy manufacturer) s22.",
+      "Consistently weak topics in Paper 2 across sessions: short- and long-term finance needs and sources; economic influences on business; ecommerce; objectives of social enterprises; diseconomies of scale; cash-flow forecast purpose."
+    ],
+    "levels_mark_scheme_guide": {
+      "Level_1": "Simple statements, listed points, description without development. Up to approximately one-third of marks.",
+      "Level_2": "Developed explanation showing consequences/implications of the business decision, with both sides considered. Application required. Up to approximately two-thirds of marks.",
+      "Level_3": "Justified recommendation or conclusion that goes beyond the body of the answer, is applied to the case, compares options and states why the unchosen option is rejected. Full marks."
+    },
+    "tutor_bot_guidance": "For Paper 2 practice, always prompt students to identify the business context first: 'What type of business is this? What is its size? What sector is it in?' Then for each answer: 'Have you mentioned something specific about THIS business? Have you used the appendix data to support your point? Does your conclusion make a clear choice and explain why the other option is worse?'"
+  },
+
+  {
+    "chunk_id": "BUS-ER-006",
+    "title": "Section 1 — Understanding Business Activity: Examiner Insights",
+    "syllabus_ref": "1.1–1.5",
+    "source_reports": ["7115_s23_er", "7115_w22_er", "7115_s22_er"],
+    "frequently_examined_topics": [
+      "1.1.1 Purpose and nature of business activity (specialisation, adding value)",
+      "1.3.1 Enterprise and entrepreneurship (characteristics of entrepreneurs, business plans)",
+      "1.3.3 Why businesses grow and remain small",
+      "1.3.4 Why businesses fail",
+      "1.4.1 Forms of business organisation (sole trader, partnership, Pvt Ltd, Plc, franchise, joint venture)",
+      "1.5.1 Business objectives",
+      "1.5.2 Stakeholder objectives and conflicts"
+    ],
+    "examiner_insights_by_topic": {
+      "specialisation_1_1_1": "Weaker candidates confuse specialisation with division of labour. Both involve focused roles but specialisation emphasises a higher skill level and focus on one task/field.",
+      "entrepreneur_1_3_1": "Candidates often describe strategies for a successful business (capital, planning) rather than the personal characteristics of an entrepreneur (risk-taker, creative, innovative, hard-working, resilient, effective communicator). Characteristics must be personal attributes.",
+      "business_plan_1_3_1": "When asked about benefits of a business plan, candidates must explain how specific sections (e.g. market research section, resources section) help the business — not simply list what a business plan contains.",
+      "why_businesses_fail_1_3_4": "Candidates conflate 'causes of business failure' with 'stages of the business cycle' (recession, slump). These are different. Lack of management skills, liquidity problems, and changes in the business environment are the examiner-approved causes.",
+      "business_growth_1_3_3": "Candidates expected to know: why owners want to expand (profit, economies of scale, market share, prestige); ways to grow (internal — new products, new markets; external — merger, takeover, franchise); problems of growth (diseconomies of scale, loss of control, cash flow); why some remain small (personal choice, niche market, limited finance, nature of product/service).",
+      "forms_of_business_1_4_1": "Confusion between unincorporated (sole trader, partnership) and incorporated (limited companies) is common. Key distinction: separate legal entity, limited liability, legal formalities. Candidates often confuse private sector with private limited company, and public sector with public limited company.",
+      "limited_liability_1_4_1": "Candidates state 'shareholders do not pay any debts' — incorrect. Money invested is used to pay debts; the limit is that personal assets beyond investment are protected. This distinction must be precise.",
+      "franchise_1_4_1": "Candidates frequently confuse the roles of franchisor and franchisee. When asked about benefits to the franchisor, answers about the franchisee earn zero marks.",
+      "stakeholder_objectives_1_5_2": "Candidates apply answers to wrong stakeholders. When asked about effect on employees AND suppliers, candidates must give distinct points for each. Assuming expansion means redundancies or wage cuts for employees (without evidence) is not credited.",
+      "social_enterprise_objectives_1_5_1": "Weakly understood. Examiners note candidates default to 'profit' or 'growth' rather than community benefit, social goals, or ethical trading as the primary objective."
+    },
+    "tutor_bot_guidance": "Test students on the distinction between incorporated and unincorporated businesses. For franchise questions, always ask 'Is this question about the franchisor or the franchisee?' before the student answers. For entrepreneur characteristics, insist on personal attributes only — not business strategies."
+  },
+
+  {
+    "chunk_id": "BUS-ER-007",
+    "title": "Section 2 — People in Business: Examiner Insights",
+    "syllabus_ref": "2.1–2.4",
+    "source_reports": ["7115_s23_er", "7115_w22_er", "7115_s22_er"],
+    "frequently_examined_topics": [
+      "2.1.1 Motivation theories (Maslow, Taylor, Herzberg)",
+      "2.1.2 Methods of motivation (financial and non-financial)",
+      "2.2.1 Organisational charts (hierarchy, span of control, chain of command)",
+      "2.2.2 Role of management (delegation)",
+      "2.2.3 Leadership styles (autocratic, democratic, laissez-faire)",
+      "2.3.1 Recruitment and selection",
+      "2.3.2 Training methods (induction, on-the-job, off-the-job)",
+      "2.3.3 Workforce reduction (dismissal vs redundancy)",
+      "2.4.1 Communication methods",
+      "2.4.2 Communication barriers"
+    ],
+    "examiner_insights_by_topic": {
+      "motivation_theories_2_1_1": "Herzberg is poorly understood. Questions on Herzberg's motivators require identification of a motivator (achievement, recognition, responsibility, advancement, the work itself) linked to a specific action — not hygiene factors such as pay or working conditions. Maslow's levels must be named precisely; 'psychological' and 'self-fulfilment' are not valid level names.",
+      "non_financial_motivation_2_1_2": "Job enrichment and job rotation are frequently confused. Job enrichment = adding more challenging/meaningful tasks at the same level. Job rotation = moving between different tasks at the same level to reduce monotony. Promotion is NOT a non-financial motivator in this context — it is a career outcome.",
+      "part_time_employees_2_3_1": "Candidates incorrectly assume part-time workers are less skilled, less motivated, or less efficient. Examiners explicitly reject this — highly skilled consultants are often part-time. Valid advantages: flexibility for the business, lower overall wage bill. Invalid: 'they will be less tired'.",
+      "training_methods_2_3_2": "On-the-job vs off-the-job: candidates confuse 'at the workplace' with 'during working hours'. On-the-job = training while working at the workplace. Off-the-job = training away from the workplace, often by external trainers. Induction training confusion: candidates define on-the-job training as 'training for new workers' — this earns zero as it describes induction.",
+      "delegation_2_2_2": "Delegation is consistently confused with democratic leadership. Delegation = assigning tasks/authority to subordinates. Democratic = consulting employees before making decisions. These are distinct concepts.",
+      "leadership_styles_2_2_3": "When a question requires recommendation and justification of a leadership style, candidates must link the style to the specific business context (size, urgency, skill level of staff, nature of work). Generic answers without application to the scenario earn only knowledge marks.",
+      "communication_barriers_2_4_2": "Candidates often identify features of effective communication (clear language, feedback) rather than barriers (jargon, long chain of command, poor technology, noise, overload, language difference). Features of communication are not barriers.",
+      "redundancy_vs_dismissal_2_3_3": "When asked which employees to make redundant, candidates must use the criteria relevant to the role becoming unnecessary — not the personal performance of the individual. The role is redundant; the person is not selected for poor performance."
+    },
+    "tutor_bot_guidance": "For motivation theory questions, always ask the student to specify which theorist's framework they are using. For Herzberg specifically, ask them to name the motivator before linking it to a business action. For leadership style questions, always prompt: 'Why is this style appropriate for THIS business specifically?'"
+  },
+
+  {
+    "chunk_id": "BUS-ER-008",
+    "title": "Section 3 — Marketing: Examiner Insights",
+    "syllabus_ref": "3.1–3.4",
+    "source_reports": ["7115_s23_er", "7115_w22_er", "7115_s22_er"],
+    "frequently_examined_topics": [
+      "3.1.3 Niche vs mass marketing",
+      "3.1.4 Market segmentation",
+      "3.1.2 Market changes and competition",
+      "3.2.1 Market research methods (primary and secondary)",
+      "3.3.1 Product (product life cycle, brand image, packaging)",
+      "3.3.2 Price (pricing methods, price elasticity)",
+      "3.3.3 Place (distribution channels)",
+      "3.3.4 Promotion",
+      "3.3.5 E-commerce",
+      "3.4.3 Entering foreign markets (joint ventures, licensing)"
+    ],
+    "examiner_insights_by_topic": {
+      "market_segmentation_3_1_4": "Weak topic. Many candidates gain only one mark by noting segmentation makes research 'simpler'. Second distinct benefit rarely identified. Invalid claim: 'segmentation allows a business to charge a higher price' — not directly or automatically true.",
+      "why_markets_are_competitive_3_1_2": "Poorly understood. Candidates identify factors affecting demand rather than reasons for increased competition (e.g. new entrants, lower barriers to entry, internet enabling new competitors, globalisation bringing overseas rivals).",
+      "product_life_cycle_3_3_1": "Confusion with business cycle (boom/slump/recession/peak) is common and earns zero. PLC stages: introduction, growth, maturity, decline. Extension strategies must be distinguished from new product development. Saturation is a point within maturity, not a separate stage.",
+      "pricing_methods_3_3_2": "Competitive pricing is NOT automatically 'setting prices lower than competitors' — it is setting prices in line with or slightly below competitors. Confusing competitive, penetration and predatory pricing is common. Price skimming and penetration are not appropriate for established businesses in most contexts.",
+      "price_elasticity_3_3_2": "Calculations of PED are explicitly NOT assessed. Candidates only need to understand the concept: price elastic (large % change in demand for small % change in price) vs price inelastic (small % change in demand for large % change in price) and why a product might be inelastic (necessity, few substitutes, habitual purchase, brand loyalty).",
+      "market_research_accuracy_3_2_1": "Factors affecting accuracy include: sample size, bias in questions or respondents, poorly worded questions, unrepresentative sample, method of collection. Invalid answer: 'primary research is always more accurate' — accuracy depends on how the research is conducted.",
+      "packaging_3_3_1": "Packaging questions require connection between packaging and brand image for higher marks. Knowledge marks: protection, information, attraction, ease of transport, promotion. Analysis: linking distinctive packaging to brand recognition, customer loyalty, premium positioning.",
+      "promotion_vs_advertising_3_3_4": "Promotion includes advertising but also sales promotion (discounts, free samples, loyalty cards, competitions). When asked about methods to retain existing customers, general advertising is less relevant than targeted loyalty programmes. Candidates who suggest 'sales' without linking to customer retention do not score.",
+      "entering_foreign_markets_3_4_3": "Joint venture: sharing risk, cost, local knowledge — but risk of disagreements, unequal workload. Licensing: lower cost for licensor, faster expansion — but loss of control over quality. Candidates must distinguish clearly which business is the licensor or joint venture partner.",
+      "ecommerce_3_3_5": "Opportunities: direct to consumer, 24/7 availability, lower distribution costs, global reach, easy to update pricing. Threats: competition from established online retailers, need for technical expertise, security concerns, lack of face-to-face interaction, high setup cost for small businesses."
+    },
+    "tutor_bot_guidance": "For product life cycle questions, always ask students to name the specific stage before discussing pricing or promotion decisions. For pricing method questions, ask students to define competitive pricing precisely before applying it. For market research accuracy, reject 'primary is always more accurate' and probe for specific factors."
+  },
+
+  {
+    "chunk_id": "BUS-ER-009",
+    "title": "Section 4 — Operations Management: Examiner Insights",
+    "syllabus_ref": "4.1–4.4",
+    "source_reports": ["7115_s23_er", "7115_w22_er", "7115_s22_er"],
+    "frequently_examined_topics": [
+      "4.1.1 Lean production (JIT, Kaizen)",
+      "4.1.2 Methods of production (job, batch, flow)",
+      "4.2.1 Classification of costs (fixed, variable, average, total)",
+      "4.2.3 Break-even analysis (chart, calculation, margin of safety, limitations)",
+      "4.2.2 Economies and diseconomies of scale",
+      "4.3.1 Quality control vs quality assurance",
+      "4.4.1 Location decisions"
+    ],
+    "examiner_insights_by_topic": {
+      "lean_production_4_1_1": "Kaizen is consistently poorly understood — examiners flag it as a 'weak topic' across multiple sessions. Kaizen = continuous small improvements by all employees, reducing waste and inefficiency over time. It is NOT a method of production (job/batch/flow) and should not be confused with JIT or general quality management.",
+      "JIT_4_1_1": "JIT is better understood than Kaizen but candidates often discuss storage of finished goods rather than storage of raw materials/components arriving just in time for production. For a bakery: flour and yeast arrive just before production, not bread stored after baking.",
+      "lean_production_confusion_4_1_1": "Candidates confuse lean production management techniques (JIT, Kaizen) with methods of production (job, batch, flow). These are distinct frameworks. Lean production applies to HOW you manage the production process; methods of production describe the type of production system used.",
+      "break_even_calculation_4_2_3": "Break-even output expressed as a financial value (with dollar sign) instead of units loses the final mark. Formula = Fixed Costs ÷ (Selling Price − Variable Cost per unit). Candidates should show workings. Margin of safety = Actual output − Break-even output (not maximum output minus break-even).",
+      "break_even_interpretation_4_2_3": "When asked the effect of a higher price on a break-even chart: fixed cost line unchanged, variable cost line unchanged, revenue line pivots upward — break-even point falls. Candidates must connect the chart change to the business implication (lower risk, achieves profit sooner).",
+      "economies_of_scale_4_2_2": "Candidates state 'costs are lower' but examiners require the distinction between TOTAL costs (which increase with output) and AVERAGE/UNIT costs (which fall). Purchasing economy: bulk buying → discounts → lower unit cost. Technical economy: specialised machinery → faster production → lower unit cost. Financial economy: larger businesses access finance at lower interest rates → lower cost of borrowing. This topic is flagged as 'most challenging' in Paper 2.",
+      "diseconomies_of_scale_4_2_2": "Poorly understood. Examples: poor communication (longer chain of command → distorted messages → inefficiency), lack of employee commitment (workers feel less valued in large organisations → lower motivation → lower productivity), weak coordination (more departments → harder to coordinate → delays). Link each example to higher unit costs.",
+      "quality_control_vs_assurance_4_3_1": "Quality control = inspection of products at the end of production or at set stages, identifying defects AFTER they occur. Quality assurance = building quality into every stage of the process to prevent defects occurring. Candidates commonly state quality control ensures NO errors appear — incorrect, as only some products are checked and errors may still occur before the check point.",
+      "production_methods_4_1_2": "Flow production is not suitable for small businesses — this is explicitly noted by examiners when candidates suggest it for small producers. Job production = one-off, customised, high quality but high cost. Batch production = groups of identical products, flexible, some economies of scale. Flow production = continuous, high volume, high capital cost.",
+      "location_decisions_4_4_1": "Candidates include competition and demand as significant location factors — examiners do not credit these for manufacturing businesses. Valid manufacturing factors: proximity to raw materials, labour availability and cost, infrastructure, transport links, government incentives, legal controls on planning. Service businesses prioritise proximity to customers."
+    },
+    "tutor_bot_guidance": "For break-even questions, always ask students to show their formula and workings. Check they express the answer in units, not dollars. For economies of scale, ask students to explain what happens to AVERAGE cost — not total cost. For lean production, ask students to distinguish Kaizen from JIT before applying either."
+  },
+
+  {
+    "chunk_id": "BUS-ER-010",
+    "title": "Section 5 — Financial Information and Decisions: Examiner Insights",
+    "syllabus_ref": "5.1–5.5",
+    "source_reports": ["7115_s23_er", "7115_w22_er", "7115_s22_er"],
+    "frequently_examined_topics": [
+      "5.1.1 Need for business finance (short-term vs long-term)",
+      "5.1.2 Sources of finance (internal, external, short-term, long-term)",
+      "5.2.1 Cash-flow forecasting (construction, interpretation, problems)",
+      "5.2.2 Working capital",
+      "5.3.1 Profit (vs cash, vs revenue)",
+      "5.3.2 Income statements (gross profit, profit, retained profit)",
+      "5.5.3 Ratio analysis (GPM, PM, ROCE, current ratio, acid test)",
+      "5.5.4 Why and how accounts are used (by different stakeholders)"
+    ],
+    "examiner_insights_by_topic": {
+      "sources_of_finance_5_1_2": "Weak topic across all sessions. Short-term vs long-term distinction must be understood: overdraft is short-term — inappropriate for purchasing major assets like 20 vehicles. Bank loan over several years is long-term. Retained profit and owner's savings are internal. Share issue is long-term external. Micro-finance and crowd-funding are alternative sources — candidates often do not understand these precisely.",
+      "short_vs_long_term_needs_5_1_1": "Candidates give brief mention of 'debts' without specifying the reason for needing finance. Must identify a specific reason AND link it to the business (e.g. 'VP needs short-term finance to pay weekly wages to 25,000 workers via an overdraft').",
+      "cash_flow_vs_profit_5_2_1": "Persistent confusion. Cash flow = movement of money in and out of business. Profit = revenue minus all costs over a period. A business can be profitable but have a cash-flow problem (e.g. if customers pay late). Cash-flow forecasting is a predictive tool (future), not an analytical tool (past).",
+      "cash_flow_forecast_purpose_5_2_1": "Candidates struggle to state clear reasons for preparing a cash-flow forecast beyond 'to see if you have money'. Valid reasons: to identify future periods of negative cash flow so corrective action can be taken; to support a loan application; to plan for day-to-day expenses; to monitor whether income is sufficient to cover outflows.",
+      "cash_flow_calculation_5_2_1": "Net cash flow = Cash inflows − Cash outflows. Closing balance = Opening balance + Net cash flow. Candidates lose marks by indicating a negative figure incorrectly (e.g. writing X as positive when calculation gives negative). Always check direction of values.",
+      "working_capital_5_2_2": "Candidates confuse working capital with profit or investment capital. Working capital = Current assets − Current liabilities. It is used to pay day-to-day/running expenses. Examples for application: paying wages, paying suppliers, buying raw materials, covering unexpected repairs. Purchasing a franchise is NOT a use of working capital.",
+      "profit_vs_revenue_5_3_1": "Retained profit ≠ revenue ≠ general profit. Retained profit = profit remaining after tax and dividends are paid, kept within the business. Candidates use 'profit' and 'revenue' interchangeably — not credited.",
+      "income_statement_5_3_2": "Constructing income statements is NOT assessed. Candidates must use given income statements for decision-making. Key figures: Revenue − Cost of Sales = Gross Profit; Gross Profit − Expenses = Net Profit; Net Profit − Tax − Dividends = Retained Profit.",
+      "ratio_analysis_5_5_3": "Ratios must be expressed correctly. Current ratio: Current Assets ÷ Current Liabilities (expressed as X:1). Acid test ratio: (Current Assets − Inventory) ÷ Current Liabilities. Gross Profit Margin: (Gross Profit ÷ Revenue) × 100. Profit Margin: (Net Profit ÷ Revenue) × 100. ROCE: (Net Profit ÷ Capital Employed) × 100. Common error: expressing ratios as monetary values rather than ratios or percentages.",
+      "accounts_users_5_5_4": "Candidates make general statements (shareholders want dividends, bank wants to know about loans) without specifying WHICH ratio or piece of financial data is relevant and HOW it informs the decision. The examiner explicitly notes: strongest answers specify the financial data AND explain how it affects the stakeholder's decision. Bank manager: uses current ratio / acid test to assess if business can repay a loan — not just 'sees if it is profitable'."
+    },
+    "tutor_bot_guidance": "For sources of finance questions, always ask: 'Is this short-term or long-term? Is it internal or external? Is this source actually available to this type of business?' Reject overdraft as a source for capital expenditure. For ratio analysis, require students to state the formula, calculate, and then interpret what the figure means for the specific stakeholder asking the question."
+  },
+
+  {
+    "chunk_id": "BUS-ER-011",
+    "title": "Section 6 — External Influences on Business Activity: Examiner Insights",
+    "syllabus_ref": "6.1–6.3",
+    "source_reports": ["7115_s23_er", "7115_w22_er", "7115_s22_er"],
+    "frequently_examined_topics": [
+      "6.1.1 Business cycle (growth, boom, recession, slump)",
+      "6.1.2 Government economic policy (taxes, interest rates, government spending)",
+      "6.2.1 Environmental and ethical issues",
+      "6.3.1 Globalisation",
+      "6.3.2 Multinational companies (MNCs)",
+      "6.3.3 Exchange rate changes"
+    ],
+    "examiner_insights_by_topic": {
+      "business_cycle_6_1_1": "Consistently confused with product life cycle. Business cycle stages: growth, boom, recession, slump. Product life cycle stages: introduction, growth, maturity, decline. Terms 'peak' and 'trough' are descriptions of points, not stage names for the business cycle — not credited as stage names.",
+      "impact_of_inflation_6_1_1": "Chain of effects required: inflation → increased costs of inputs (wages, raw materials) → business may raise prices → higher prices may reduce demand → lower sales → lower profit. Alternatively: inflation → reduced consumer purchasing power → lower disposable income → less spending on non-essentials → fall in demand. Candidates stating 'revenues and profit will increase because prices rise' demonstrate fundamental misunderstanding — not credited.",
+      "interest_rates_6_1_2": "Effect on business: higher interest rates → higher loan repayment costs → higher business costs → lower profit. Also: higher interest rates → higher mortgage/debt costs for consumers → less disposable income → lower consumer spending → lower demand for business products.",
+      "government_spending_6_1_2": "Weak topic. Valid effects on business: government grants available → lower start-up/expansion costs; increased public sector spending → more contracts for private businesses; higher government spending may require higher taxation → higher costs for businesses. Invalid: vague statements about 'more money in the economy' without development.",
+      "environmental_issues_6_2_1": "Candidates confuse environmental and ethical issues. Environmental = impact on natural world (pollution, global warming, resource depletion, sustainable development). Ethical = moral business behaviour (fair wages, no child labour, fair prices to suppliers, animal testing). Not-testing products on animals is an ETHICAL issue, not environmental — this error earned zero marks in one session.",
+      "ethics_vs_legal_controls_6_2_1": "Ethics = voluntary moral choices. Legal controls = mandatory requirements set by government. Candidates must not conflate these. A business choosing to pay above minimum wage is an ethical choice. Being required to display ingredient lists is a legal control.",
+      "globalisation_6_3_1": "Defined as the process by which businesses, people and governments around the world become increasingly interconnected through trade, investment, communication and cultural exchange. Candidates incorrectly define it as 'a business selling abroad' or 'a business becoming a multinational' — these are consequences, not the definition.",
+      "MNCs_6_3_2": "Benefits to host country: employment, tax revenue, investment in infrastructure, increased consumer choice, technology transfer. Drawbacks: repatriation of profits (money leaves the country), competition damages local businesses, environmental damage, exploitation of cheaper labour.",
+      "exchange_rates_6_3_3": "Exchange rate calculations are explicitly NOT assessed. Candidates must understand direction of effects: depreciation of home currency → exports cheaper for foreign buyers → exporters benefit (more competitive) → but imports more expensive (higher input costs if importing raw materials). Appreciation: opposite effects. Common error: confusing depreciation with appreciation and getting the direction wrong.",
+      "import_tariffs_and_quotas_6_3_1": "Tariff = tax on imported goods → raises their price → makes domestic goods relatively cheaper. Quota = limit on quantity of imports allowed. Candidates confuse tariffs with quotas — not credited. A tariff raises price; a quota restricts volume."
+    },
+    "tutor_bot_guidance": "Test students by asking: 'Is this a business cycle question or a product life cycle question?' before they answer. For exchange rate questions, draw out the direction of the effect: 'If the currency depreciates, what happens to the price of exports for foreign buyers?' — and then check they are consistent throughout."
+  },
+
+  {
+    "chunk_id": "BUS-ER-012",
+    "title": "Mirror Arguments and Repetition Errors",
+    "syllabus_ref": "All sections",
+    "source_reports": ["7115_s23_er", "7115_w22_er", "7115_s22_er"],
+    "examiner_pattern": "A mirror argument — stating the same point positively for one option and negatively for another — is credited only once. This is one of the most costly errors in multi-point and comparison questions.",
+    "definition": "A mirror argument is when the candidate states the advantage of Option A as the corresponding disadvantage of Option B (or vice versa), effectively making the same analytical point twice in opposite directions.",
+    "examples_from_examiner_reports": [
+      {
+        "context": "Loan vs retained profit (finance sources)",
+        "mirror": "A loan incurs interest. Retained profit does not incur interest.",
+        "credited_as": "One analysis mark only. Both sentences express the same point about interest cost.",
+        "fix": "For the second point, develop a different dimension: e.g. retained profit is limited by past profitability and may not be available in sufficient amounts for a large purchase."
+      },
+      {
+        "context": "Job production vs batch production",
+        "mirror": "Job production has no economies of scale. Batch production allows for some economies of scale.",
+        "credited_as": "One mark. Same point, opposite direction.",
+        "fix": "For the second point: batch production allows flexibility between product variations, whereas flow production does not — a separate, distinct advantage."
+      },
+      {
+        "context": "Partnership vs private limited company",
+        "mirror": "Partnership does not have a separate legal entity. A private limited company has a separate legal entity.",
+        "credited_as": "One mark.",
+        "fix": "For the second point: a private limited company requires more legal formalities to set up (Articles of Association, Memorandum, registration) which increases start-up cost and complexity."
+      },
+      {
+        "context": "Market research methods",
+        "mirror": "Primary research is up-to-date. Secondary research may be outdated.",
+        "credited_as": "One mark.",
+        "fix": "For the second point: primary research is specific to the business's exact question whereas secondary research may not directly address the specific market segment being researched."
+      }
+    ],
+    "tutor_bot_guidance": "When a student makes a comparison between two options, ask: 'Is the second point you made really just the opposite of the first? If you removed Option A, would your second point still make sense as a stand-alone statement?' If yes, it is a mirror. Prompt for a genuinely distinct second point."
+  },
+
+  {
+    "chunk_id": "BUS-ER-013",
+    "title": "Repetition Errors: Same Point, Different Words",
+    "syllabus_ref": "All sections",
+    "source_reports": ["7115_s23_er", "7115_w22_er", "7115_s22_er"],
+    "examiner_pattern": "A point can only be credited once within a given answer, regardless of how many times it is restated or how many different examples are given for the same underlying reason.",
+    "key_examiner_notes": [
+      "Giving multiple examples of the same category counts as one point. Example: 'paying wages, paying suppliers, buying raw materials' are all day-to-day expenses — only one mark awarded for this reason.",
+      "Application must differ between points. Using the same context detail (e.g. mentioning 'carpet' for both points in a quality question, or 'VP' without specific detail for both points in an application question) earns application only once.",
+      "In Paper 2 (a) questions with four marks for application, each of the four points must have a DIFFERENT example of application from the case study.",
+      "Analysis that repeats the knowledge in different words ('quality control reduces errors by checking for errors') earns zero analysis marks.",
+      "Conclusions that repeat the body of the answer word-for-word earn zero evaluation marks.",
+      "In redundancy questions, 'lack of finance' and 'liquidity problems' are the same point — only one mark awarded.",
+      "In reasons for business failure, 'lack of finance' and 'insufficient capital' are the same point.",
+      "In market segmentation benefits, 'increased sales' and 'higher revenue' are the same outcome — one mark."
+    ],
+    "tutor_bot_guidance": "When a student lists reasons or advantages, ask them after each point: 'Is this genuinely different from the point before, or is it saying the same thing in different words?' For exam answers, train students to consciously check: 'Have I said this already?'"
+  },
+
+  {
+    "chunk_id": "BUS-ER-014",
+    "title": "Command Words: What Each Requires in Business Studies 7115",
+    "syllabus_ref": "All sections",
+    "source_reports": ["7115_s23_er", "7115_w22_er", "7115_s22_er"],
+    "syllabus_command_words": [
+      {
+        "word": "Calculate",
+        "meaning": "Work out from given facts, figures or information. Always show workings. State the formula used.",
+        "marks_range": "2 marks (Paper 1 part b). Workings often earn method marks even if final answer is wrong.",
+        "common_errors": "Not showing workings. Expressing the answer in wrong units ($ instead of units for break-even). Wrong formula."
+      },
+      {
+        "word": "Define",
+        "meaning": "Give the precise meaning of the term. Must be complete and not circular.",
+        "marks_range": "2 marks (Paper 1 part a).",
+        "common_errors": "Reordering the words. Giving an example instead of a definition. Vague statements."
+      },
+      {
+        "word": "Identify",
+        "meaning": "Name, select or recognise. No explanation required for the mark.",
+        "marks_range": "1 mark per item typically.",
+        "common_errors": "Providing a full explanation when only identification is needed — wastes time."
+      },
+      {
+        "word": "State",
+        "meaning": "Express in clear terms. A brief, direct answer.",
+        "marks_range": "1–2 marks.",
+        "common_errors": "Over-explaining when a simple statement suffices."
+      },
+      {
+        "word": "Outline",
+        "meaning": "Set out the main points. More than identify but less than explain. Some brief development expected.",
+        "marks_range": "2–4 marks.",
+        "common_errors": "Giving bullet-point lists without any connection or development."
+      },
+      {
+        "word": "Explain",
+        "meaning": "Set out purposes or reasons; make the relationships between things evident; provide why/how with relevant evidence.",
+        "marks_range": "Paper 1 part c (4 marks), part d (6 marks).",
+        "common_errors": "Stopping at identification without developing consequences. Not linking to the business in the stem."
+      },
+      {
+        "word": "Consider",
+        "meaning": "Review and respond to given information. Requires engagement with provided data/context.",
+        "marks_range": "Variable.",
+        "common_errors": "Ignoring the data provided and answering generically."
+      },
+      {
+        "word": "Justify",
+        "meaning": "Support a case with evidence and/or argument. Requires a reason for a recommendation.",
+        "marks_range": "Part of evaluation in Paper 2 (b) conclusions.",
+        "common_errors": "Making a recommendation without a supported reason. Repeating earlier analysis as justification."
+      }
+    ],
+    "tutor_bot_guidance": "Before a student begins answering any question, ask them: 'What does the command word tell you this question is asking for?' Then check their answer matches that requirement. For 'Explain' questions, verify they have both knowledge AND consequence. For 'Justify' questions, verify they have made a specific, supported choice."
+  },
+
+  {
+    "chunk_id": "BUS-ER-015",
+    "title": "Frequently Weak Topics Across All Sessions",
+    "syllabus_ref": "Multiple sections",
+    "source_reports": ["7115_s23_er", "7115_w22_er", "7115_s22_er"],
+    "examiner_identified_weak_topics": [
+      {
+        "topic": "Kaizen (4.1.1)",
+        "weakness": "Most candidates cannot accurately explain what Kaizen is or apply it. Confused with JIT, quality control, and flow production.",
+        "sessions_flagged": ["s22", "s23"]
+      },
+      {
+        "topic": "Herzberg's motivators (2.1.1)",
+        "weakness": "Candidates substitute Maslow's hierarchy or describe hygiene factors instead of motivators.",
+        "sessions_flagged": ["s22"]
+      },
+      {
+        "topic": "Why some markets are more competitive (3.1.2)",
+        "weakness": "Candidates identify factors affecting demand rather than reasons for increased competition.",
+        "sessions_flagged": ["s23"]
+      },
+      {
+        "topic": "Short-term vs long-term finance needs and sources (5.1)",
+        "weakness": "Candidates vaguely mention debts; cannot specify appropriate source for specific need; overdraft suggested for long-term capital expenditure.",
+        "sessions_flagged": ["s23", "w22"]
+      },
+      {
+        "topic": "Cash-flow forecast purpose (5.2.1)",
+        "weakness": "Confused with profit. Candidates cannot articulate why a forecast (not report) is important for planning.",
+        "sessions_flagged": ["s23"]
+      },
+      {
+        "topic": "Social enterprise objectives (1.5.1)",
+        "weakness": "Candidates default to profit or growth objectives rather than community/social goals.",
+        "sessions_flagged": ["s23"]
+      },
+      {
+        "topic": "Diseconomies of scale (4.2.2)",
+        "weakness": "Not widely known. Candidates confuse with disadvantages of large business rather than the specific mechanism of rising average costs.",
+        "sessions_flagged": ["w22"]
+      },
+      {
+        "topic": "Business cycle stages (6.1.1)",
+        "weakness": "Confused with product life cycle. Stages named incorrectly (peak/trough instead of boom/slump).",
+        "sessions_flagged": ["w22", "s22"]
+      },
+      {
+        "topic": "E-commerce opportunities and threats (3.3.5)",
+        "weakness": "Weak understanding of both dimensions, especially threats for a small business entering ecommerce.",
+        "sessions_flagged": ["w22"]
+      },
+      {
+        "topic": "Accounts users and ratio interpretation (5.5.4)",
+        "weakness": "Candidates make general stakeholder statements without specifying which financial data is relevant and how it informs decisions.",
+        "sessions_flagged": ["w22"]
+      },
+      {
+        "topic": "Impact of legal controls on marketing (3.4.2)",
+        "weakness": "Candidates write about environmental legal controls or health and safety rather than marketing-specific controls (misleading promotion, faulty/dangerous goods).",
+        "sessions_flagged": ["w22"]
+      },
+      {
+        "topic": "Market segmentation benefits (3.1.4)",
+        "weakness": "Most candidates can give only one distinct benefit. 'Higher prices' is an invalid claim.",
+        "sessions_flagged": ["s23"]
+      },
+      {
+        "topic": "Lean production (JIT and Kaizen) (4.1.1)",
+        "weakness": "Confused with methods of production. JIT applied to finished goods storage instead of raw material management.",
+        "sessions_flagged": ["s22"]
+      },
+      {
+        "topic": "Economies of scale (4.2.2)",
+        "weakness": "Candidates state total costs are lower rather than average/unit costs. Final link from mechanism to unit cost reduction rarely made.",
+        "sessions_flagged": ["s22"]
+      },
+      {
+        "topic": "Business ethics (6.2.1)",
+        "weakness": "Candidates conflate ethics with environmental responsibility. Not tested on animals = ethical, not environmental.",
+        "sessions_flagged": ["s22", "s23"]
+      }
+    ],
+    "tutor_bot_guidance": "Prioritise diagnostic testing on these topics. These are the areas where even students with reasonable overall knowledge consistently underperform. Build in retrieval practice specifically for Kaizen definition, Herzberg motivators list, and the distinction between economies of scale (unit cost fall) vs diseconomies of scale (unit cost rise)."
+  },
+
+  {
+    "chunk_id": "BUS-ER-016",
+    "title": "Paper 1 Question Structure and Mark Allocation Guide",
+    "syllabus_ref": "All sections — Paper 1",
+    "source_reports": ["7115_s23_er", "7115_w22_er", "7115_s22_er"],
+    "paper_1_structure": {
+      "format": "Four questions, each with parts (a) through (e). Each question introduced by stimulus material (scenario, data, tables, graphs).",
+      "total_marks": 80,
+      "time": "1 hour 30 minutes"
+    },
+    "question_part_breakdown": {
+      "part_a": {
+        "typical_marks": 2,
+        "skill_assessed": "AO1 Knowledge — definition",
+        "requirement": "Precise definition of a key term from the syllabus. No application, analysis or evaluation.",
+        "strategy": "Learn precise definitions for all key terms. Two marks = two required elements of the definition."
+      },
+      "part_b": {
+        "typical_marks": 2,
+        "skill_assessed": "AO1 Knowledge — often a calculation or identification",
+        "requirement": "Show workings for calculations. For identification, give precise answers not vague terms.",
+        "strategy": "For calculations, always write the formula first, then substitute values, then state the answer with correct units."
+      },
+      "part_c": {
+        "typical_marks": 4,
+        "skill_assessed": "AO1 Knowledge + AO2 Application (some part c questions are knowledge-only)",
+        "requirement": "Two knowledge points, each with a different application to the business in the stem. NO analysis or evaluation marks available.",
+        "strategy": "Read the stem carefully. Link each knowledge point to something specific about the named business. Use different context details for each point."
+      },
+      "part_d": {
+        "typical_marks": 6,
+        "skill_assessed": "AO1 Knowledge + AO2 Application + AO3 Analysis",
+        "requirement": "Two knowledge points, each applied to the business in the stem, each developed with a consequence or implication.",
+        "strategy": "For each point: K → A (specific to this business) → An (what happens as a result). Two separate points, each independently developed."
+      },
+      "part_e": {
+        "typical_marks": 6,
+        "skill_assessed": "AO1 Knowledge (2) + AO3 Analysis (2) + AO4 Evaluation (2)",
+        "requirement": "Two developed knowledge points, each with analytical development, PLUS a justified decision. NO application marks — this is a general question.",
+        "strategy": "Do not contextualise to the business in the stem (no marks for it). Focus on developing two distinct points of knowledge analytically, then make a supported final judgement that is NOT a repetition of the analysis."
+      }
+    },
+    "time_management_guidance": "Marks on the question paper are a guide to time. Part (a)-(b) should take approximately 5–7 minutes combined. Part (c)-(d) approximately 8–10 minutes each. Part (e) approximately 8–10 minutes. Do not write extended definitions in part (a) — two sentences maximum.",
+    "tutor_bot_guidance": "Train students to identify which skills are assessed by each question part BEFORE they start writing. A common error is writing analysis in part (c) (not credited) or application in part (e) (not credited). Drill the pattern: (a) define, (b) identify/calculate, (c) knowledge + apply, (d) knowledge + apply + develop, (e) knowledge + develop + decide."
+  },
+
+  {
+    "chunk_id": "BUS-ER-017",
+    "title": "Assumptions Examiners Explicitly Reject",
+    "syllabus_ref": "All sections",
+    "source_reports": ["7115_s23_er", "7115_w22_er", "7115_s22_er"],
+    "examiner_pattern": "Candidates frequently make assumptions not supported by the evidence in the question. Examiners consistently reject these and award zero marks for the point.",
+    "rejected_assumptions": [
+      {
+        "assumption": "Full-time employees are more skilled, motivated or productive than part-time employees.",
+        "rejection_reason": "Not necessarily true — depends on the job and the person. Specialist consultants are often part-time. Examiners explicitly reject this assumption.",
+        "valid_alternative": "Full-time employees are available for more hours, which reduces the need for handover and coordination in roles requiring continuity."
+      },
+      {
+        "assumption": "A large business must have more employees or higher profit.",
+        "rejection_reason": "Business size can be measured by number of employees, value of output, or capital employed. A capital-intensive business may have few employees but large output. Profit is NOT a measure of business size.",
+        "valid_alternative": "Discuss the appropriate measure of size for the type of business described."
+      },
+      {
+        "assumption": "Business expansion automatically leads to employee redundancies or wage cuts.",
+        "rejection_reason": "Expansion typically involves taking on more employees. Redundancy occurs when a role becomes unnecessary, not when a business grows.",
+        "valid_alternative": "Expansion may lead to promotion opportunities for existing employees, or recruitment of additional staff."
+      },
+      {
+        "assumption": "Primary research is always more accurate than secondary research.",
+        "rejection_reason": "Accuracy depends on how research is conducted — sample size, question design, respondent bias. Secondary research from reliable government or industry sources can be highly accurate.",
+        "valid_alternative": "Primary research can be tailored to the specific question, giving more directly relevant data, but small sample sizes may reduce accuracy."
+      },
+      {
+        "assumption": "A private limited company cannot raise finance because it is not a PLC.",
+        "rejection_reason": "Private limited companies can raise finance from banks, retained profit, asset disposal, and private share sales to existing shareholders. The inability to sell shares to the public is a limitation, not a total inability to raise finance.",
+        "valid_alternative": "A limitation of a private limited company compared to a PLC is that shares cannot be sold to the public, restricting the scale of equity finance available."
+      },
+      {
+        "assumption": "Inflation automatically increases business revenue because prices rise.",
+        "rejection_reason": "Higher prices from inflation reflect higher costs, not higher profit margins. Higher prices may reduce consumer purchasing power and demand, causing sales volumes to fall.",
+        "valid_alternative": "Inflation increases input costs (materials, wages), which may force the business to raise prices; however, higher prices may reduce demand, leading to lower sales revenue and potentially lower profit."
+      },
+      {
+        "assumption": "A supplier provides raw materials to a retail business.",
+        "rejection_reason": "Retailers buy finished goods from suppliers, not raw materials. Assuming otherwise in a case study about a retailer produces an incorrect and uncredited answer.",
+        "valid_alternative": "For a retailer, suppliers provide finished or semi-finished goods for resale."
+      }
+    ],
+    "tutor_bot_guidance": "When a student makes an assumption in their answer, ask: 'Where does the question or case study tell you this? Is this actually stated, or are you assuming it?' If it is an assumption, ask them to remove it and replace it with a statement that is supported by evidence."
+  },
+
+  {
+    "chunk_id": "BUS-ER-018",
+    "title": "Calculation Questions: Common Errors and Correct Method",
+    "syllabus_ref": "4.2.3 Break-even; 5.2.1 Cash-flow; 5.5.3 Ratio analysis; 4.2.1 Costs",
+    "source_reports": ["7115_s23_er", "7115_w22_er", "7115_s22_er"],
+    "key_calculations": [
+      {
+        "calculation": "Break-even output",
+        "formula": "Fixed Costs ÷ (Selling Price per unit − Variable Cost per unit)",
+        "answer_format": "Units (NOT dollars/rupees)",
+        "common_errors": [
+          "Expressing answer in financial value with dollar sign — loses final mark",
+          "Dividing output by variable cost per unit instead of contribution per unit",
+          "Not showing workings — cannot earn method marks if answer is wrong",
+          "Confusing break-even OUTPUT with break-even REVENUE (break-even revenue = break-even output × selling price)"
+        ]
+      },
+      {
+        "calculation": "Margin of safety",
+        "formula": "Actual output − Break-even output",
+        "answer_format": "Units",
+        "common_errors": [
+          "Using maximum output − break-even output (incorrect formula)",
+          "Expressing as a negative when actual output exceeds break-even (should be positive)"
+        ]
+      },
+      {
+        "calculation": "Net cash flow",
+        "formula": "Total cash inflows − Total cash outflows",
+        "answer_format": "Currency value (can be negative)",
+        "common_errors": [
+          "Indicating a negative figure incorrectly (e.g. writing positive when the result is negative)",
+          "Adding inflows and outflows together instead of subtracting"
+        ]
+      },
+      {
+        "calculation": "Closing balance (cash-flow forecast)",
+        "formula": "Opening balance + Net cash flow",
+        "answer_format": "Currency value",
+        "common_errors": [
+          "Working 'backwards' from a given closing balance to find a missing value — must reverse the formula: Opening balance = Closing balance − Net cash flow"
+        ]
+      },
+      {
+        "calculation": "Gross Profit Margin",
+        "formula": "(Gross Profit ÷ Revenue) × 100",
+        "answer_format": "Percentage (%)",
+        "common_errors": [
+          "Using net profit instead of gross profit",
+          "Not multiplying by 100"
+        ]
+      },
+      {
+        "calculation": "Profit Margin (Net Profit Margin)",
+        "formula": "(Net Profit ÷ Revenue) × 100",
+        "answer_format": "Percentage (%)",
+        "common_errors": [
+          "Confusing with gross profit margin",
+          "Using gross profit in the numerator"
+        ]
+      },
+      {
+        "calculation": "Current Ratio",
+        "formula": "Current Assets ÷ Current Liabilities",
+        "answer_format": "Ratio expressed as X:1",
+        "common_errors": [
+          "Expressing as a percentage or monetary value",
+          "Including non-current assets in the calculation"
+        ]
+      },
+      {
+        "calculation": "Acid Test Ratio",
+        "formula": "(Current Assets − Inventory) ÷ Current Liabilities",
+        "answer_format": "Ratio expressed as X:1",
+        "common_errors": [
+          "Forgetting to subtract inventory",
+          "Using total assets instead of current assets"
+        ]
+      },
+      {
+        "calculation": "ROCE (Return on Capital Employed)",
+        "formula": "(Net Profit ÷ Capital Employed) × 100",
+        "answer_format": "Percentage (%)",
+        "common_errors": [
+          "Using gross profit instead of net profit",
+          "Not converting to percentage"
+        ]
+      },
+      {
+        "calculation": "Labour productivity",
+        "formula": "Total output ÷ Number of workers",
+        "answer_format": "Units per worker",
+        "common_errors": [
+          "Dividing output by variable cost per unit",
+          "Confusing productivity (output per worker) with production (total output)"
+        ]
+      }
+    ],
+    "tutor_bot_guidance": "For any calculation question, require the student to: (1) state the formula, (2) substitute the values, (3) state the answer with correct units. Reject answers that go straight to a number without showing working. Check that break-even answers are in units, not dollars. Check that ratios are expressed as ratios (X:1) not percentages."
+  },
+
+  {
+    "chunk_id": "BUS-ER-019",
+    "title": "Reading the Question: Focus Errors and Scope Errors",
+    "syllabus_ref": "All sections",
+    "source_reports": ["7115_s23_er", "7115_w22_er", "7115_s22_er"],
+    "examiner_pattern": "A significant number of marks are lost not from lack of knowledge but from failure to read and answer the specific question asked.",
+    "focus_errors_by_type": [
+      {
+        "error_type": "Wrong entity",
+        "description": "Answering from the perspective of the wrong party.",
+        "examples": [
+          "Question about benefits to the FRANCHISOR — candidates answer from the franchisee's perspective.",
+          "Question about impact on EMPLOYEES — candidates answer from the business's perspective.",
+          "Question about effect on the BUSINESS — candidates explain the effect on customers.",
+          "Question about benefits to a COUNTRY of hosting an MNC — candidates explain benefits to the MNC itself."
+        ]
+      },
+      {
+        "error_type": "Wrong concept",
+        "description": "Answering using a related but incorrect concept.",
+        "examples": [
+          "Question on GLOBALISATION — candidates answer about multinational companies.",
+          "Question on COMMUNICATION BARRIERS — candidates list features of effective communication.",
+          "Question on WHY MARKETS ARE MORE COMPETITIVE — candidates list factors affecting demand.",
+          "Question on BUSINESS CYCLE — candidates use product life cycle terms.",
+          "Question on ENVIRONMENTAL actions — candidates describe ETHICAL actions (e.g. no animal testing).",
+          "Question on BREAK-EVEN CHART changes due to higher price — candidates discuss marketing decisions.",
+          "Question on QUALITY CONTROL benefits — candidates explain importance of quality in general."
+        ]
+      },
+      {
+        "error_type": "Wrong direction",
+        "description": "Explaining the opposite of what the question requires.",
+        "examples": [
+          "Question on causes of a CASH-FLOW PROBLEM — candidates define cash-flow problem rather than its causes.",
+          "Question on DISADVANTAGE of a private limited company — candidates explain why a PLC would be better, not what the disadvantage is in itself.",
+          "Question on impact of currency APPRECIATION — candidates describe effects of depreciation."
+        ]
+      },
+      {
+        "error_type": "Wrong scope",
+        "description": "Answering more than or less than the question requires.",
+        "examples": [
+          "Question asks for two REASONS — candidates give one reason with multiple examples (counted as one).",
+          "Question on CONTENTS of a business plan — candidates explain benefits of having a business plan.",
+          "Question on BENEFITS of two sections of a business plan — candidates discuss drawbacks in the main body (only valid in conclusion).",
+          "Question on PROMOTION decisions at different product life cycle stages — candidates discuss pricing decisions instead."
+        ]
+      }
+    ],
+    "tutor_bot_guidance": "Before a student starts writing any answer, ask them three questions: (1) 'Who is the question asking about?' (2) 'What specific concept is being assessed?' (3) 'What exactly is being asked — reasons, benefits, impacts, recommendations?' Train students to underline the key words in every question."
+  },
+
+  {
+    "chunk_id": "BUS-ER-020",
+    "title": "How to Structure Answers for Maximum Marks — Paper 1 Parts (c), (d), (e)",
+    "syllabus_ref": "All sections — Paper 1 answer technique",
+    "source_reports": ["7115_s23_er", "7115_w22_er", "7115_s22_er"],
+    "part_c_structure": {
+      "marks": "4 marks (2K + 2A)",
+      "note": "Some part (c) questions are knowledge-only (4K). Check if the question references a specific business.",
+      "structure_for_KA_version": [
+        "Point 1: State a knowledge point relevant to the question.",
+        "Point 1 Application: Link it specifically to the business named in the stem using a detail from the stem (product, size, sector, specific data).",
+        "Point 2: State a DIFFERENT knowledge point.",
+        "Point 2 Application: Link it to a DIFFERENT detail about the business. Do not repeat the same application."
+      ],
+      "example": {
+        "question": "Explain two ways WLT could benefit from quality control. [4]",
+        "answer": "Quality control allows WLT to identify defective carpets before they reach customers [K], which means faulty products are caught at the factory rather than being returned after delivery, protecting WLT's reputation [A1]. Additionally, quality control reduces the proportion of carpets that need to be reworked or scrapped [K], saving WLT the cost of replacing materials and production time already spent on rejected items [A2 — different application detail]."
+      }
+    },
+    "part_d_structure": {
+      "marks": "6 marks (2K + 2A + 2An)",
+      "structure": [
+        "Point 1: State a knowledge point.",
+        "Point 1 Application: Link specifically to the business in the stem.",
+        "Point 1 Analysis: Explain the consequence — what happens as a RESULT of this for the business.",
+        "Point 2: State a DIFFERENT knowledge point.",
+        "Point 2 Application: Link to a DIFFERENT detail from the stem.",
+        "Point 2 Analysis: Explain the consequence — must be different from Point 1's analysis."
+      ],
+      "example": {
+        "question": "Explain two possible effects on VP's employees if VP expands to 600 restaurants. [6]",
+        "answer": "Expansion may create promotion opportunities for existing staff [K], as VP would need to appoint new restaurant managers to oversee the additional 100 restaurants [A1 — applied to VP's context], meaning that experienced employees could move into senior management roles, increasing their motivation and job satisfaction [An1]. However, expansion may also increase pressure and workload on current managers [K] who may temporarily oversee multiple sites during the transition period [A2 — different application], leading to increased stress and potentially higher staff turnover among managerial staff if the workload is not managed [An2]."
+      }
+    },
+    "part_e_structure": {
+      "marks": "6 marks (2K + 2An + 2Ev). NO application marks.",
+      "structure": [
+        "Point 1: State a knowledge point (general, not applied to the stem business).",
+        "Point 1 Analysis: Develop the consequence — WHY this matters or what it leads to.",
+        "Point 2: State a DIFFERENT knowledge point.",
+        "Point 2 Analysis: Develop the consequence. Must NOT be a mirror of Point 1.",
+        "Evaluation: Make a clear, justified decision. State which point/option is MORE significant, and WHY — using a reason not already given as analysis. Do NOT repeat the analysis."
+      ],
+      "evaluation_note": "The mark scheme provides one example of valid evaluation for each part (e). This is an example — other valid justified decisions are accepted."
+    },
+    "tutor_bot_guidance": "Drill students with the formula: K → A → An for parts (c) and (d). For part (e): K → An → K → An → Evaluate. Make students write these labels (K, A, An, Ev) in the margin as they write, to ensure they have included all required elements. Check that the evaluation does not repeat the analysis."
+  },
+
+  {
+    "chunk_id": "BUS-ER-021",
+    "title": "Paper 2 (b) Questions: How to Reach Level 3",
+    "syllabus_ref": "All sections — Paper 2 part (b)",
+    "source_reports": ["7115_s23_er", "7115_w22_er", "7115_s22_er"],
+    "levels_mark_scheme_explained": {
+      "Level_1": {
+        "characteristics": "Simple statements. Listed points without development. Description of options without explanation of consequences. Copying data from appendix without comment.",
+        "example": "VP could buy inventory from head office. This would be cheaper. Or managers could buy locally. This would be faster."
+      },
+      "Level_2": {
+        "characteristics": "Developed explanation. Both positive and negative consequences considered. Application to case study present. Data from appendix used with comment.",
+        "example": "If VP purchases from head office, bulk buying of ingredients across all 500 restaurants would reduce the unit cost of each item purchased, increasing profit margins. However, not all branches require the same quantities at the same time, so a central warehouse would be needed to store excess inventory, increasing storage costs."
+      },
+      "Level_3": {
+        "characteristics": "Justified recommendation or conclusion. Applies to the specific case. Compares options. States why the unchosen option is rejected. Does NOT merely repeat Level 2 analysis.",
+        "example": "Overall, central purchasing by head office is likely to be more beneficial for VP because the scale economies from buying for 500 restaurants simultaneously would deliver significant and consistent cost savings across the whole chain. While local purchasing offers fresher ingredients and faster response to demand, these benefits are less predictable and harder to standardise across such a large business. For a chain the size of VP, cost control and consistency are more important than local flexibility."
+      }
+    },
+    "common_reasons_for_not_reaching_level_3": [
+      "Conclusion simply repeats points already made in Level 2 body without new reasoning.",
+      "Recommendation made without explaining why the alternative is rejected.",
+      "Conclusion not applied to the specific case study business (generic recommendation).",
+      "Conclusion makes a choice but gives no reason for preferring it over the alternative.",
+      "Candidate states 'both options have advantages and disadvantages' without committing to a reasoned decision."
+    ],
+    "conclusion_writing_formula": {
+      "step_1": "State your recommended option clearly.",
+      "step_2": "Give the ONE most important reason why it is better for THIS specific business — using case study details (size, sector, specific data from appendix).",
+      "step_3": "Explain why the alternative option is less suitable — without repeating your earlier analysis word-for-word.",
+      "optional_step_4": "Acknowledge a condition under which the alternative might be preferable — this demonstrates the highest level of evaluative thinking."
+    },
+    "tutor_bot_guidance": "For Paper 2 (b) practice, after a student writes their conclusion, ask: 'Have you said something NEW in the conclusion, or have you just repeated what you said before? Have you explained why the OTHER option is worse? Have you used the case study details?' If the conclusion repeats the body, ask the student to identify the single most decisive reason for their choice and write only that."
+  },
+
+  {
+    "chunk_id": "BUS-ER-022",
+    "title": "Appendix Data Usage in Paper 2: Examiner Expectations",
+    "syllabus_ref": "All sections — Paper 2",
+    "source_reports": ["7115_s23_er", "7115_w22_er", "7115_s22_er"],
+    "examiner_pattern": "Using appendix data correctly is essential for Level 2 and Level 3 marks in Paper 2 (b) questions. Simply copying figures earns nothing. Calculating from data earns Level 2. Using calculations to justify a recommendation earns Level 3.",
+    "correct_usage_of_data": [
+      {
+        "type": "Reference to support a point",
+        "description": "Quote a figure from the appendix as evidence for a statement already made.",
+        "example": "Since unemployment in Country B is high (given in Appendix 2), VP could recruit staff easily at lower wage rates, reducing labour costs."
+      },
+      {
+        "type": "Calculation from data",
+        "description": "Perform a calculation using figures in the appendix to generate a new insight not directly stated in the data.",
+        "example": "Using Appendix 3: Vehicle A costs $0.60 per km × 12,000 km per year = $7,200 total loan cost. After selling for $10,000, the net gain is $2,800 — the highest of the three options."
+      },
+      {
+        "type": "Comparison between data points",
+        "description": "Compare two figures from the appendix to draw a conclusion.",
+        "example": "Option 2 generates a forecast profit of $X (calculated), whereas Option 1 generates a forecast loss of $Y — making Option 2 the financially stronger choice."
+      }
+    ],
+    "invalid_data_usage": [
+      "Copying a figure from the appendix without commenting on its significance.",
+      "Saying 'as shown in Appendix 2' without making a point about what the data means.",
+      "Stating 'the revenue is high' without explaining what this implies for the business decision."
+    ],
+    "session_specific_examples": {
+      "s23_VP": "Appendix showed average variable costs and wage rates for Country A and Country B. Candidates needed to compare these and calculate cost implications for VP's restaurant expansion decision.",
+      "w22_SA": "Appendix 3 showed forecast tourist numbers, prices and total costs for three expansion options. Candidates needed to calculate profit for each and use this to justify which option SA should choose.",
+      "w22_CC": "Appendix 1 showed product life cycle stage data for Tiabar and Choco bar. Candidates needed to identify each stage and use it to justify which product CC should stop producing.",
+      "s22_MB": "Appendix 2 showed monthly sales, fixed costs and gross profit margin for two bakery expansion options. Candidates needed to calculate profit and margin of safety for each before making a recommendation."
+    },
+    "tutor_bot_guidance": "Train students to always ask: 'Is there appendix data relevant to this question?' If yes, they must calculate or compare — not just copy. After they use a figure, prompt: 'So what does that number tell you about what the business should do?' Every data reference must end with a business implication."
+  },
+
+  {
+    "chunk_id": "BUS-ER-023",
+    "title": "Profitability and Liquidity Ratio Interpretation for Stakeholders",
+    "syllabus_ref": "5.5.3 and 5.5.4",
+    "source_reports": ["7115_w22_er"],
+    "examiner_pattern": "The weakest area in Paper 2 financial questions is connecting specific financial data to specific stakeholder decisions. General statements about what ratios measure are insufficient.",
+    "stakeholder_ratio_usage": [
+      {
+        "stakeholder": "Bank manager / lender",
+        "relevant_ratios": ["Current ratio", "Acid test ratio", "ROCE"],
+        "decision": "Whether to grant a loan or extend credit to the business.",
+        "correct_approach": "The bank manager would examine the current ratio to assess whether the business has sufficient current assets to cover its short-term debts — a ratio below 1:1 suggests the business may struggle to repay the loan. The acid test removes inventory (which may be difficult to convert to cash quickly) to give a more conservative measure of immediate liquidity.",
+        "weak_approach": "The bank manager would look at the accounts to see if the business is doing well."
+      },
+      {
+        "stakeholder": "Shareholder / potential investor",
+        "relevant_ratios": ["ROCE", "Profit margin", "Gross profit margin"],
+        "decision": "Whether to invest in or retain shares in the business.",
+        "correct_approach": "The shareholder would examine ROCE to assess how efficiently the business generates profit relative to capital invested — comparing this to alternative investments or industry benchmarks. A falling ROCE despite rising revenue signals declining efficiency.",
+        "weak_approach": "Shareholders look at profit to decide if they want dividends."
+      },
+      {
+        "stakeholder": "Manager (internal)",
+        "relevant_ratios": ["Gross profit margin", "Profit margin", "Current ratio"],
+        "decision": "Operational decision-making: pricing, cost control, cash management.",
+        "correct_approach": "A manager would use the gross profit margin to assess whether the cost of sales is being controlled effectively. A falling gross profit margin despite stable revenue signals rising production or purchase costs — prompting investigation into supplier pricing or production efficiency."
+      },
+      {
+        "stakeholder": "Supplier",
+        "relevant_ratios": ["Current ratio", "Acid test ratio"],
+        "decision": "Whether to offer credit terms to the business.",
+        "correct_approach": "A supplier would examine the current ratio to assess whether the business can pay its short-term debts — including trade payables — within the normal credit period. A low current ratio suggests risk of late or non-payment."
+      }
+    ],
+    "examiner_note": "Only the strongest candidates could identify WHICH piece of financial information was relevant to each stakeholder AND explain HOW it would inform a specific decision. Most responses made general statements only.",
+    "tutor_bot_guidance": "For each ratio question, ask the student: 'Who is using this ratio and what specific decision are they trying to make?' Then ask: 'What would a high/low value of this ratio tell THAT person about THIS decision?' Generic answers about 'seeing if the business is profitable' are insufficient."
+  },
+
+  {
+    "chunk_id": "BUS-ER-024",
+    "title": "Vocabulary Precision: Terms Often Used Incorrectly",
+    "syllabus_ref": "All sections",
+    "source_reports": ["7115_s23_er", "7115_w22_er", "7115_s22_er"],
+    "examiner_pattern": "Imprecise vocabulary consistently limits marks even where the underlying understanding is partially correct.",
+    "precision_guide": [
+      {
+        "imprecise_term": "Money",
+        "precise_alternatives": "Cash, revenue, profit, retained profit, capital, loan, overdraft — use the specific type.",
+        "context": "Cash-flow forecasting. 'Money coming in' = cash inflows or revenue. 'Money left over' = profit or net cash flow."
+      },
+      {
+        "imprecise_term": "Costs are lower",
+        "precise_alternatives": "Average costs (unit costs) fall; total costs increase but are spread over more units.",
+        "context": "Economies of scale. Total costs rise with output — it is unit/average costs that fall."
+      },
+      {
+        "imprecise_term": "More efficient",
+        "precise_alternatives": "Output per worker increases; unit costs fall; less waste generated; production time per unit decreases.",
+        "context": "Operations management — productivity and lean production."
+      },
+      {
+        "imprecise_term": "Increases profit",
+        "precise_alternatives": "Increases revenue (if sales rise); reduces costs (if input costs fall); improves profit margin (if both move favourably); increases retained profit (after tax and dividends).",
+        "context": "Any question on financial impact. Must specify the mechanism."
+      },
+      {
+        "imprecise_term": "Better motivated",
+        "precise_alternatives": "Increased labour productivity; reduced absenteeism; lower labour turnover; higher quality of output.",
+        "context": "Motivating employees. Examiner requires the business consequence, not just the claim."
+      },
+      {
+        "imprecise_term": "Easy to raise finance",
+        "precise_alternatives": "Can access equity finance by selling shares to the public; banks may offer larger loans at lower interest rates due to lower perceived risk; can use retained profit from previous profitable years.",
+        "context": "Sources of finance. Must specify which type of finance and why access is easier."
+      },
+      {
+        "imprecise_term": "Output increases",
+        "precise_alternatives": "Total output increases; output per worker (productivity) increases; capacity utilisation increases.",
+        "context": "Production — distinguish between total output and productivity."
+      },
+      {
+        "imprecise_term": "Sales increase",
+        "precise_alternatives": "Sales volume increases (more units sold); sales revenue increases (higher total value); market share increases.",
+        "context": "Marketing outcomes. Distinguish volume, revenue, and market share."
+      },
+      {
+        "imprecise_term": "Better image",
+        "precise_alternatives": "Stronger brand recognition; increased customer loyalty; positive reputation among ethically minded consumers; higher perceived quality.",
+        "context": "Brand, ethics, CSR questions. Must specify the type of image benefit and its business consequence."
+      },
+      {
+        "imprecise_term": "Investors",
+        "precise_alternatives": "Shareholders (equity investors); lenders / banks (debt finance); venture capitalists; crowd-funders.",
+        "context": "Sources of finance. 'Investors' alone is not a specific cash inflow and was noted as invalid in one session."
+      }
+    ],
+    "tutor_bot_guidance": "When a student uses any of the imprecise terms above, prompt them: 'Can you be more specific? Which type of cost? Which type of finance? What exactly increases — volume, revenue, or margin?' This precision habit directly translates into marks in definitions, analysis, and financial discussions."
+  }
+]

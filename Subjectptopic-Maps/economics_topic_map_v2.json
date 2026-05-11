@@ -1,0 +1,302 @@
+{
+  "subject": "Economics",
+  "syllabus_codes": ["2281", "0455"],
+  "system_note": "Covers both O-Level Economics (2281) and IGCSE Economics (0455). Content, Assessment Objectives, and paper structure are effectively identical. Both syllabuses assess the same core microeconomics and macroeconomics content with identical AO weightings.",
+  "papers": {
+    "O-Level 2281": ["Paper 1 (P1 - MCQ, 30 questions)", "Paper 2 (P2 - structured data response + extended essay)"],
+    "IGCSE 0455": ["Paper 1 (MCQ)", "Paper 2 (structured + essay)"]
+  },
+  "assessment_objectives": {
+    "AO1": "Recall and demonstrate knowledge and understanding of economic facts, concepts, and principles",
+    "AO2": "Apply economic knowledge — explain, analyse, interpret data, evaluate economic issues"
+  },
+  "topics": [
+    {
+      "topic_id": "E01",
+      "topic_name": "Basic Economic Problem",
+      "subtopics": [
+        "Scarcity — unlimited wants, limited resources",
+        "Factors of production — land, labour, capital, enterprise",
+        "Opportunity cost",
+        "Economic questions — what, how, for whom to produce",
+        "Production possibility curves (PPC/PPF)",
+        "Economic growth and PPC shifts",
+        "Free goods vs economic goods"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High" },
+      "frequency": "High",
+      "difficulty": "Low-Medium",
+      "risk": "Medium",
+      "risk_reason": "Opportunity cost confused with monetary cost. PPC — students do not distinguish between movement along the PPC (reallocation) and outward shift (economic growth). Factors of production — capital confused with money.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": []
+    },
+    {
+      "topic_id": "E02",
+      "topic_name": "Demand",
+      "subtopics": [
+        "Law of demand and demand curve",
+        "Conditions of demand — income, prices of substitutes/complements, tastes, population, expectations",
+        "Movement along vs shift of demand curve",
+        "Price elasticity of demand (PED) — calculation, interpretation",
+        "Income elasticity of demand (YED) — normal and inferior goods",
+        "Cross elasticity of demand (XED) — substitutes and complements",
+        "Applications of PED — tax incidence, total revenue"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High" },
+      "frequency": "Very High",
+      "difficulty": "High",
+      "risk": "Very High",
+      "risk_reason": "Movement along vs shift of demand curve is the highest-frequency error in Cambridge Economics. PED formula inverted. Elastic vs inelastic effect on total revenue reversed. YED sign misinterpreted.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["E01"]
+    },
+    {
+      "topic_id": "E03",
+      "topic_name": "Supply",
+      "subtopics": [
+        "Law of supply and supply curve",
+        "Conditions of supply — costs of production, technology, number of firms, taxes/subsidies, prices of related goods",
+        "Movement along vs shift of supply curve",
+        "Price elasticity of supply (PES) — calculation, interpretation",
+        "Factors affecting PES — time period, spare capacity, ease of factor switching"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High" },
+      "frequency": "Very High",
+      "difficulty": "Medium",
+      "risk": "High",
+      "risk_reason": "Supply shift direction errors — subsidy vs tax effect on supply misidentified. PES time period distinction (instantaneous, short run, long run) not applied. Supply confused with quantity supplied.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["E01"]
+    },
+    {
+      "topic_id": "E04",
+      "topic_name": "Market Equilibrium and Price Mechanism",
+      "subtopics": [
+        "Equilibrium price and quantity — where demand = supply",
+        "Disequilibrium — shortages and surpluses",
+        "Effect of demand and supply shifts on equilibrium",
+        "Price rationing function",
+        "Price signalling function",
+        "Producer and consumer surplus",
+        "Allocative efficiency in markets"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High" },
+      "frequency": "Very High",
+      "difficulty": "Medium-High",
+      "risk": "High",
+      "risk_reason": "Combined demand and supply shifts where the effect on price or quantity is indeterminate — students force a definitive answer. Surplus and shortage confused (surplus = supply > demand, excess supply; shortage = demand > supply, excess demand).",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["E02", "E03"]
+    },
+    {
+      "topic_id": "E05",
+      "topic_name": "Market Failure",
+      "subtopics": [
+        "Externalities — positive and negative, production and consumption",
+        "Public goods — non-excludable, non-rival",
+        "Merit and demerit goods",
+        "Information failure",
+        "Government responses — taxes (Pigouvian), subsidies, regulation, provision",
+        "Evaluation of government intervention"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High" },
+      "frequency": "High",
+      "difficulty": "High",
+      "risk": "High",
+      "risk_reason": "Externality diagrams drawn incorrectly — wrong shift direction for MSC/MSB vs MPC/MPB. Merit and demerit goods confused with public goods. Government failure as a counterargument consistently omitted.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["E04"]
+    },
+    {
+      "topic_id": "E06",
+      "topic_name": "Production and Costs",
+      "subtopics": [
+        "Short run and long run distinction",
+        "Fixed and variable costs",
+        "Total, average, and marginal costs",
+        "Economies and diseconomies of scale",
+        "Returns to scale",
+        "Revenue — total, average, marginal"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High" },
+      "frequency": "Medium",
+      "difficulty": "High",
+      "risk": "High",
+      "risk_reason": "Economies of scale examples confused with short-run cost changes. Average cost calculated incorrectly (dividing by wrong variable). Marginal cost concept applied to average cost questions.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["E01"]
+    },
+    {
+      "topic_id": "E07",
+      "topic_name": "Market Structures",
+      "subtopics": [
+        "Perfect competition — features, price taking, supernormal profit",
+        "Monopoly — features, barriers to entry, price setting",
+        "Oligopoly — features, interdependence, collusion",
+        "Monopolistic competition",
+        "Comparing market structures — efficiency, consumer welfare",
+        "Advantages and disadvantages of monopoly"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High" },
+      "frequency": "High",
+      "difficulty": "High",
+      "risk": "High",
+      "risk_reason": "Students list features of market structures without applying them to evaluation. Monopoly advantages (economies of scale, R&D funding) omitted — only disadvantages mentioned. Perfect competition's allocative efficiency not explained mechanistically.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["E06"]
+    },
+    {
+      "topic_id": "E08",
+      "topic_name": "National Income and Macroeconomic Indicators",
+      "subtopics": [
+        "GDP, GNP, GNI — definitions and differences",
+        "Nominal vs real GDP",
+        "GDP per capita",
+        "Measuring economic growth",
+        "Limitations of GDP as a welfare measure",
+        "Human Development Index (HDI)",
+        "Living standards — income vs quality of life indicators"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High" },
+      "frequency": "High",
+      "difficulty": "Medium",
+      "risk": "Medium",
+      "risk_reason": "Nominal vs real GDP confusion — students use nominal values to compare growth across time without adjusting for inflation. HDI components — students name only income, omitting education and life expectancy.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": []
+    },
+    {
+      "topic_id": "E09",
+      "topic_name": "Economic Growth and the Business Cycle",
+      "subtopics": [
+        "Business cycle — boom, recession, slump, recovery",
+        "Actual vs potential economic growth",
+        "Causes of economic growth",
+        "Benefits and costs of economic growth",
+        "Output gap — positive and negative",
+        "Long-run aggregate supply (LRAS)"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High" },
+      "frequency": "High",
+      "difficulty": "Medium",
+      "risk": "Medium",
+      "risk_reason": "Business cycle stage descriptions incomplete. Actual vs potential growth distinction lost — students describe all growth as the same. Benefits of growth (higher living standards) listed without mentioning costs (pollution, inequality).",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["E08"]
+    },
+    {
+      "topic_id": "E10",
+      "topic_name": "Inflation",
+      "subtopics": [
+        "Definition and measurement (CPI, RPI)",
+        "Demand-pull inflation — causes",
+        "Cost-push inflation — causes",
+        "Effects of inflation on different groups",
+        "Hyperinflation",
+        "Deflation — causes and effects",
+        "Government policies to control inflation"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High" },
+      "frequency": "Very High",
+      "difficulty": "Medium-High",
+      "risk": "High",
+      "risk_reason": "Demand-pull and cost-push causes confused. Effect of inflation — students describe only negative effects without considering debtors benefiting and creditors losing. CPI weighting system not understood.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["E04"]
+    },
+    {
+      "topic_id": "E11",
+      "topic_name": "Employment and Unemployment",
+      "subtopics": [
+        "Types of unemployment — frictional, structural, cyclical, seasonal",
+        "Causes of each type",
+        "Consequences of unemployment",
+        "Policies to reduce unemployment — demand-side and supply-side",
+        "Full employment — definition",
+        "Natural rate of unemployment"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High" },
+      "frequency": "Very High",
+      "difficulty": "Medium",
+      "risk": "High",
+      "risk_reason": "Unemployment types confused — structural vs cyclical most commonly mixed up. Policy matched to wrong type of unemployment. Consequences described from government perspective only, not the unemployed individual.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": []
+    },
+    {
+      "topic_id": "E12",
+      "topic_name": "Fiscal and Monetary Policy",
+      "subtopics": [
+        "Fiscal policy — government spending and taxation",
+        "Expansionary and contractionary fiscal policy",
+        "Budget — surplus, deficit, balanced",
+        "Monetary policy — interest rates, money supply",
+        "Effect of interest rate changes on consumption, investment, exchange rate",
+        "Supply-side policies — education, training, deregulation, privatisation",
+        "Policy conflicts and trade-offs"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High" },
+      "frequency": "Very High",
+      "difficulty": "High",
+      "risk": "Very High",
+      "risk_reason": "Interest rate effect on exchange rate — the chain of reasoning is incomplete. Expansionary fiscal policy effect on inflation omitted. Supply-side policy timeframe (long-run effects) not recognised. Policy conflicts not evaluated.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["E10", "E11"]
+    },
+    {
+      "topic_id": "E13",
+      "topic_name": "International Trade",
+      "subtopics": [
+        "Absolute and comparative advantage",
+        "Benefits of free trade",
+        "Protectionism — tariffs, quotas, subsidies, exchange controls",
+        "Arguments for and against protectionism",
+        "Balance of payments — current account, capital account",
+        "Current account deficit and surplus — causes and effects",
+        "Exchange rates — floating and fixed",
+        "Effect of exchange rate changes on imports, exports, inflation"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High" },
+      "frequency": "Very High",
+      "difficulty": "High",
+      "risk": "Very High",
+      "risk_reason": "Comparative advantage numerical calculations frequently wrong — students compare absolute rather than opportunity cost. Exchange rate effect on exports — students say 'depreciation reduces exports' (incorrect — depreciation makes exports cheaper, increasing quantity demanded). Balance of payments components confused.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["E02", "E03"]
+    },
+    {
+      "topic_id": "E14",
+      "topic_name": "Development Economics",
+      "subtopics": [
+        "Characteristics of developing economies",
+        "Barriers to development",
+        "Policies to promote development — aid, FDI, trade, microfinance",
+        "Advantages and disadvantages of foreign aid",
+        "Sustainability and environmental concerns",
+        "Role of international organisations (IMF, World Bank, WTO)"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High" },
+      "frequency": "High",
+      "difficulty": "Medium",
+      "risk": "Medium",
+      "risk_reason": "Development strategies evaluated only from one perspective. Aid advantages listed without criticisms (dependency, corruption). Role of international organisations confused — World Bank vs IMF functions mixed up.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["E08"]
+    }
+  ]
+}

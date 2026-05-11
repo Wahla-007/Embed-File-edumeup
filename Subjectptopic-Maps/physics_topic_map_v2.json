@@ -1,0 +1,407 @@
+{
+  "subject": "Physics",
+  "syllabus_codes": ["5054", "0625"],
+  "system_note": "Covers both O-Level Physics (5054) and IGCSE Physics (0625). Syllabus content and Assessment Objectives are effectively identical. IGCSE 0625 has a Supplement (Extended) tier covering additional depth on certain topics, marked tier: Extended. O-Level 5054 Paper 4 (Alternative to Practical) and IGCSE 0625 Paper 6 (Alternative to Practical) have identical skill requirements.",
+  "papers": {
+    "O-Level 5054": ["Paper 1 (P1 - MCQ)", "Paper 2 (P2 - structured theory)", "Paper 4 (P4 - Alternative to Practical)"],
+    "IGCSE 0625": ["Paper 1 (Core MCQ)", "Paper 2 (Core structured)", "Paper 3 (Extended MCQ)", "Paper 4 (Extended structured)", "Paper 6 (Alternative to Practical)"]
+  },
+  "assessment_objectives": {
+    "AO1": "Recall and demonstrate knowledge and understanding of scientific concepts, principles and techniques",
+    "AO2": "Handle and apply scientific information and ideas — analyse, interpret, explain, evaluate, calculate",
+    "AO3": "Experimental skills — plan, observe, record, analyse, evaluate experimental data"
+  },
+  "topics": [
+    {
+      "topic_id": "P01",
+      "topic_name": "Measurement and Units",
+      "subtopics": [
+        "SI units and prefixes (kilo, centi, milli, micro, nano)",
+        "Measuring length, mass, time",
+        "Measuring instruments — vernier calipers, micrometer screw gauge",
+        "Scalars and vectors",
+        "Significant figures and decimal places in physics context",
+        "Estimating physical quantities"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Medium", "AO3": "High" },
+      "frequency": "High",
+      "difficulty": "Low",
+      "risk": "Medium",
+      "risk_reason": "Students confuse scalar and vector quantities, and make unit conversion errors (e.g. cm to m, g to kg) in calculations throughout the paper",
+      "paper_appearance": ["P1", "P2", "P4"],
+      "tier": "Both",
+      "prerequisites": []
+    },
+    {
+      "topic_id": "P02",
+      "topic_name": "Motion — Kinematics",
+      "subtopics": [
+        "Distance, displacement, speed, velocity, acceleration (definitions)",
+        "Equations of uniformly accelerated motion (SUVAT)",
+        "Distance-time graphs — gradient = speed",
+        "Speed-time graphs — gradient = acceleration, area = distance",
+        "Free fall and acceleration due to gravity (g = 10 m/s²)",
+        "Determining g from free fall experiments"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High", "AO3": "High" },
+      "frequency": "Very High",
+      "difficulty": "Medium-High",
+      "risk": "Very High",
+      "risk_reason": "SUVAT equation selection errors, graph gradient/area confusion, and failing to distinguish distance from displacement are consistent high-mark-loss areas",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["P01"]
+    },
+    {
+      "topic_id": "P03",
+      "topic_name": "Forces and Newton's Laws",
+      "subtopics": [
+        "Types of forces (weight, normal reaction, friction, tension, upthrust)",
+        "Newton's First Law — inertia and balanced forces",
+        "Newton's Second Law — F = ma",
+        "Newton's Third Law — action-reaction pairs",
+        "Free body diagrams",
+        "Weight vs mass (W = mg)",
+        "Terminal velocity",
+        "Friction — static and kinetic",
+        "Hooke's Law and elastic behaviour",
+        "Turning effect of forces — moments",
+        "Principle of moments (equilibrium)",
+        "Centre of gravity and stability"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High", "AO3": "High" },
+      "frequency": "Very High",
+      "difficulty": "High",
+      "risk": "Very High",
+      "risk_reason": "Newton's Third Law pairs are chronically misidentified. Moment calculations lose marks when units or pivot are incorrect. Terminal velocity explanations are incomplete in more than half of candidate responses.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["P02"]
+    },
+    {
+      "topic_id": "P04",
+      "topic_name": "Momentum and Impulse",
+      "subtopics": [
+        "Linear momentum (p = mv)",
+        "Principle of conservation of momentum",
+        "Collisions — elastic and inelastic",
+        "Impulse (F × t = change in momentum)",
+        "Newton's Second Law as rate of change of momentum",
+        "Explosions and recoil"
+      ],
+      "ao_coverage": { "AO1": "Medium", "AO2": "Very High", "AO3": "Medium" },
+      "frequency": "High",
+      "difficulty": "High",
+      "risk": "High",
+      "risk_reason": "Direction signs in momentum calculations are routinely omitted. Students confuse elastic with inelastic collision definitions and apply conservation of kinetic energy (only for elastic) to all collisions.",
+      "paper_appearance": ["P2"],
+      "tier": "Both",
+      "prerequisites": ["P03"]
+    },
+    {
+      "topic_id": "P05",
+      "topic_name": "Energy, Work, and Power",
+      "subtopics": [
+        "Forms of energy and energy conversions",
+        "Principle of conservation of energy",
+        "Gravitational potential energy (GPE = mgh)",
+        "Kinetic energy (KE = ½mv²)",
+        "Work done (W = Fd cosθ)",
+        "Power (P = W/t = Fv)",
+        "Efficiency (useful output / total input × 100%)",
+        "Energy resources — renewable and non-renewable"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High", "AO3": "Medium" },
+      "frequency": "Very High",
+      "difficulty": "Medium",
+      "risk": "High",
+      "risk_reason": "Efficiency calculations where students fail to identify which energy is 'useful output'. Confusing power with energy. GPE-KE conversion errors when g is used inconsistently (9.8 vs 10).",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["P03"]
+    },
+    {
+      "topic_id": "P06",
+      "topic_name": "Pressure",
+      "subtopics": [
+        "Pressure definition (P = F/A)",
+        "Pressure in fluids (P = hρg)",
+        "Atmospheric pressure",
+        "Manometers and barometers",
+        "Hydraulic systems (pressure transmission)",
+        "Upthrust and Archimedes' Principle",
+        "Floating and sinking conditions"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High", "AO3": "Medium" },
+      "frequency": "High",
+      "difficulty": "Medium",
+      "risk": "Medium",
+      "risk_reason": "Students confuse pressure with force. hρg formula applied with incorrect units (cm instead of m, g/cm³ instead of kg/m³). Archimedes principle explanation incomplete.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["P03"]
+    },
+    {
+      "topic_id": "P07",
+      "topic_name": "Thermal Properties of Matter",
+      "subtopics": [
+        "Temperature scales (Celsius and Kelvin conversion)",
+        "Thermal expansion of solids, liquids, gases",
+        "Specific heat capacity (Q = mcΔT)",
+        "Specific latent heat (Q = mL)",
+        "Melting, boiling, evaporation — differences",
+        "Heating and cooling curves",
+        "Gas laws (Boyle's, Charles', Pressure law)",
+        "Ideal gas equation (pV/T = constant)"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High", "AO3": "High" },
+      "frequency": "Very High",
+      "difficulty": "High",
+      "risk": "Very High",
+      "risk_reason": "Gas law calculations using Celsius instead of Kelvin. Specific heat capacity and latent heat confusion (students apply Q=mcΔT during a phase change where ΔT=0). Heating curve plateau explanation is consistently incomplete.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["P01"]
+    },
+    {
+      "topic_id": "P08",
+      "topic_name": "Kinetic Particle Theory",
+      "subtopics": [
+        "Particle model of solids, liquids, gases",
+        "Brownian motion as evidence for kinetic theory",
+        "Explaining pressure in terms of particle collisions",
+        "Explaining temperature in terms of mean kinetic energy",
+        "Absolute zero — zero kinetic energy",
+        "Diffusion and its explanation"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High", "AO3": "Medium" },
+      "frequency": "High",
+      "difficulty": "Medium",
+      "risk": "Medium",
+      "risk_reason": "Particle explanation answers are vague — students write 'particles move faster' without explaining the cause-and-effect chain. Cambridge requires mechanistic, stepwise explanations.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": []
+    },
+    {
+      "topic_id": "P09",
+      "topic_name": "Thermal Energy Transfer",
+      "subtopics": [
+        "Conduction — mechanism in metals and non-metals",
+        "Convection — mechanism in fluids, convection currents",
+        "Radiation — infrared, emission and absorption",
+        "Factors affecting rate of each transfer method",
+        "Applications and consequences of thermal transfer",
+        "Vacuum flasks — explaining all three mechanisms"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High", "AO3": "Medium" },
+      "frequency": "Very High",
+      "difficulty": "Medium",
+      "risk": "High",
+      "risk_reason": "Mechanism explanations are insufficiently detailed. 'Conduction is when heat moves through a solid' scores zero — the electron/vibration mechanism must be stated. Convection explanation without density change gets no mark.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["P08"]
+    },
+    {
+      "topic_id": "P10",
+      "topic_name": "Waves — General Properties",
+      "subtopics": [
+        "Transverse and longitudinal waves",
+        "Wave properties — amplitude, wavelength, frequency, period, wave speed",
+        "Wave equation (v = fλ)",
+        "Wavefronts and rays",
+        "Reflection, refraction, diffraction of waves",
+        "Electromagnetic spectrum — order, properties, uses",
+        "Electromagnetic wave speed in vacuum"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High", "AO3": "Medium" },
+      "frequency": "Very High",
+      "difficulty": "Medium",
+      "risk": "High",
+      "risk_reason": "v = fλ is well-known but students substitute incorrectly when period is given instead of frequency. EM spectrum order errors (confusing UV with infrared). Distinguishing transverse from longitudinal with correct direction descriptions.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": []
+    },
+    {
+      "topic_id": "P11",
+      "topic_name": "Light and Optics",
+      "subtopics": [
+        "Reflection — laws, plane mirrors, ray diagrams",
+        "Refraction — Snell's Law (n = sin i / sin r)",
+        "Refractive index and optical density",
+        "Total internal reflection and critical angle",
+        "Applications of TIR (optical fibres, prisms)",
+        "Converging lenses — principal focus, focal length",
+        "Ray diagrams for converging lenses",
+        "Real and virtual images",
+        "Dispersion of white light"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High", "AO3": "High" },
+      "frequency": "Very High",
+      "difficulty": "High",
+      "risk": "Very High",
+      "risk_reason": "Snell's Law — students swap sin i and sin r. Critical angle formula (sin c = 1/n) misapplied. Ray diagram errors (rays not passing through focal point, construction lines missing, image not drawn where rays converge).",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["P10"]
+    },
+    {
+      "topic_id": "P12",
+      "topic_name": "Sound",
+      "subtopics": [
+        "Sound as a longitudinal wave",
+        "Compression and rarefaction",
+        "Speed of sound in different media",
+        "Hearing range (20 Hz – 20 000 Hz)",
+        "Ultrasound — properties and applications",
+        "Echoes and reflection of sound",
+        "Pitch and frequency, loudness and amplitude"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Medium", "AO3": "Low" },
+      "frequency": "Medium",
+      "difficulty": "Low",
+      "risk": "Low",
+      "risk_reason": "Generally well-handled. Errors mainly in confusing pitch with loudness, or incorrectly describing sound as transverse.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["P10"]
+    },
+    {
+      "topic_id": "P13",
+      "topic_name": "Magnetism",
+      "subtopics": [
+        "Magnetic materials and non-magnetic materials",
+        "Properties of magnets — poles, field lines",
+        "Magnetic field patterns (bar magnet, two magnets)",
+        "Methods of magnetisation and demagnetisation",
+        "Earth's magnetic field",
+        "Magnetic effect of a current — field around a wire, solenoid",
+        "Right-hand grip rule",
+        "Uses of electromagnets"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Medium", "AO3": "Low" },
+      "frequency": "Medium",
+      "difficulty": "Medium",
+      "risk": "Medium",
+      "risk_reason": "Magnetic field line direction errors (from N to S outside magnet). Right-hand grip rule applied to wrong component. Distinguishing induced magnetism from permanent magnetism.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": []
+    },
+    {
+      "topic_id": "P14",
+      "topic_name": "Static Electricity",
+      "subtopics": [
+        "Charging by friction — electron transfer explanation",
+        "Conductors and insulators",
+        "Induced charges",
+        "Electric field lines — direction and pattern",
+        "Dangers and uses of static electricity",
+        "Lightning and earthing"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Medium", "AO3": "Low" },
+      "frequency": "Medium",
+      "difficulty": "Low-Medium",
+      "risk": "Low",
+      "risk_reason": "Students say 'electricity is transferred' instead of 'electrons are transferred'. Positive charge explained as proton movement (incorrect — positive charge arises from electron removal, not proton addition).",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": []
+    },
+    {
+      "topic_id": "P15",
+      "topic_name": "Current Electricity and Circuits",
+      "subtopics": [
+        "Electric current, charge, and time (Q = It)",
+        "Potential difference (voltage) and EMF",
+        "Resistance and Ohm's Law (V = IR)",
+        "Factors affecting resistance of a wire",
+        "Series circuits — current, voltage, resistance rules",
+        "Parallel circuits — current, voltage, resistance rules",
+        "Combined series-parallel circuits",
+        "Electrical power (P = IV = I²R = V²/R)",
+        "Electrical energy (E = Pt = IVt)",
+        "Domestic electricity — live, neutral, earth, fuse, circuit breaker",
+        "I-V characteristics (ohmic and non-ohmic: filament lamp, diode)"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High", "AO3": "High" },
+      "frequency": "Very High",
+      "difficulty": "High",
+      "risk": "Very High",
+      "risk_reason": "Parallel resistance formula errors (using 1/R formula correctly but final answer not inverted). Series vs parallel voltage/current rules swapped. I-V graphs for non-ohmic components incorrectly described. Highest mark-yield and highest mark-loss topic in Physics.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["P01", "P03"]
+    },
+    {
+      "topic_id": "P16",
+      "topic_name": "Electromagnetic Induction and Motors",
+      "subtopics": [
+        "Motor effect — force on a current-carrying conductor",
+        "Fleming's Left-Hand Rule (motor effect)",
+        "Simple DC motor — structure and function",
+        "Electromagnetic induction — Faraday's and Lenz's Laws",
+        "Fleming's Right-Hand Rule (generator effect)",
+        "AC generator — structure and output waveform",
+        "Transformers — step-up and step-down",
+        "Transformer equation (Vp/Vs = Np/Ns)",
+        "Power transmission and high voltage"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High", "AO3": "Medium" },
+      "frequency": "Very High",
+      "difficulty": "High",
+      "risk": "Very High",
+      "risk_reason": "Left-hand vs right-hand rule confusion is the most common error in this topic. Transformer equation rearrangement errors. Lenz's Law direction reasoning is rarely complete. Explaining why high voltage reduces power loss in transmission is poorly answered.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["P13", "P15"]
+    },
+    {
+      "topic_id": "P17",
+      "topic_name": "Radioactivity and Nuclear Physics",
+      "subtopics": [
+        "Structure of the atom — nucleus, protons, neutrons, electrons",
+        "Nuclide notation (mass number, atomic number)",
+        "Isotopes",
+        "Types of radiation — alpha, beta, gamma (properties, penetration, ionisation)",
+        "Nuclear equations — alpha decay, beta decay",
+        "Half-life — definition, calculation, graph",
+        "Background radiation",
+        "Uses of radioactive isotopes",
+        "Safety precautions with radioactive sources",
+        "Nuclear fission and fusion (Extended)"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High", "AO3": "Medium" },
+      "frequency": "High",
+      "difficulty": "Medium-High",
+      "risk": "High",
+      "risk_reason": "Nuclear equation mass/atomic number balancing errors. Half-life graph reading errors (reading half-life from wrong starting point). Alpha/beta/gamma property confusion, especially ionising ability order.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["P01"]
+    },
+    {
+      "topic_id": "P18",
+      "topic_name": "Alternative to Practical (ATP)",
+      "subtopics": [
+        "Recording measurements in tables with correct units and significant figures",
+        "Drawing best-fit straight lines through plotted points",
+        "Calculating gradient from a graph",
+        "Identifying anomalous results",
+        "Sources of error and improvements to experiments",
+        "Precautions to increase accuracy",
+        "Planning investigations — variables, control, method"
+      ],
+      "ao_coverage": { "AO1": "Low", "AO2": "Medium", "AO3": "Very High" },
+      "frequency": "Very High",
+      "difficulty": "Medium",
+      "risk": "Very High",
+      "risk_reason": "ATP marks are highly accessible but students under-prepare. Gradient calculated from two points on the line (not data points), but students pick data points. 'Human error' is not accepted as a source of error by Cambridge — specific errors must be named. Best-fit line drawn through all points including anomalous ones.",
+      "paper_appearance": ["P4"],
+      "tier": "Both",
+      "prerequisites": []
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "subject": "Business Studies",
+  "syllabus_codes": ["7115", "0450"],
+  "system_note": "Covers both O-Level Business Studies (7115) and IGCSE Business Studies (0450). Content and Assessment Objectives are effectively identical. Both syllabuses use a case study approach to application. Paper 2 requires extended writing with evaluation.",
+  "papers": {
+    "O-Level 7115": ["Paper 1 (P1 - short answer and data response)", "Paper 2 (P2 - case study, structured response)"],
+    "IGCSE 0450": ["Paper 1 (short answer)", "Paper 2 (case study, structured + extended)"]
+  },
+  "assessment_objectives": {
+    "AO1": "Recall and demonstrate knowledge and understanding of business facts, concepts, and principles",
+    "AO2": "Apply knowledge to business contexts — explain, analyse, interpret",
+    "AO3": "Evaluate — assess business decisions, recommend with justified reasoning"
+  },
+  "topics": [
+    {
+      "topic_id": "BS01",
+      "topic_name": "Business Activity and the Economic Problem",
+      "subtopics": [
+        "Purpose of business activity — satisfying needs and wants",
+        "Types of business activity — primary, secondary, tertiary, quaternary",
+        "Factors of production — land, labour, capital, enterprise",
+        "Opportunity cost in business decisions",
+        "Added value — definition and importance",
+        "Business objectives — profit, growth, survival, social responsibility"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Medium", "AO3": "Low" },
+      "frequency": "Medium",
+      "difficulty": "Low",
+      "risk": "Low",
+      "risk_reason": "Generally introductory. Errors occur in distinguishing business objectives and in defining added value. Capital confused with money.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": []
+    },
+    {
+      "topic_id": "BS02",
+      "topic_name": "Types of Business Organisation",
+      "subtopics": [
+        "Sole trader — features, advantages, disadvantages",
+        "Partnership — features, advantages, disadvantages",
+        "Private limited company (Ltd) — features, shares, limited liability",
+        "Public limited company (PLC) — features, stock exchange listing",
+        "Franchise — franchisor and franchisee",
+        "Joint venture",
+        "Public sector organisations",
+        "Co-operatives and social enterprises",
+        "Unlimited vs limited liability",
+        "Choosing the appropriate legal structure"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High", "AO3": "High" },
+      "frequency": "Very High",
+      "difficulty": "Medium",
+      "risk": "High",
+      "risk_reason": "Limited liability definition incorrect — students say 'owners are not liable for debts' instead of 'owners' liability is limited to the amount invested'. PLC and Ltd features confused. Franchise advantages from franchisee perspective confused with franchisor perspective.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": []
+    },
+    {
+      "topic_id": "BS03",
+      "topic_name": "Business Stakeholders",
+      "subtopics": [
+        "Internal and external stakeholders",
+        "Stakeholder interests — shareholders, employees, customers, suppliers, community, government",
+        "Stakeholder conflicts",
+        "Corporate Social Responsibility (CSR)",
+        "Balancing stakeholder needs"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High", "AO3": "High" },
+      "frequency": "High",
+      "difficulty": "Medium",
+      "risk": "Medium",
+      "risk_reason": "Stakeholder conflict questions answered from one stakeholder's perspective only. CSR evaluated without considering costs to the business. Shareholders identified as the only important stakeholder.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": []
+    },
+    {
+      "topic_id": "BS04",
+      "topic_name": "Business Size and Growth",
+      "subtopics": [
+        "Measuring business size — turnover, profit, employees, capital",
+        "Methods of business growth — organic and inorganic",
+        "Mergers and acquisitions — horizontal, vertical, conglomerate",
+        "Economies and diseconomies of scale",
+        "Globalisation and multinational businesses",
+        "Reasons for staying small",
+        "Advantages and disadvantages of growth"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High", "AO3": "High" },
+      "frequency": "High",
+      "difficulty": "Medium",
+      "risk": "Medium",
+      "risk_reason": "Horizontal vs vertical integration confused. Economies of scale examples generic and not business-specific. Diseconomies of scale explained as just 'too big' without specific causes.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": []
+    },
+    {
+      "topic_id": "BS05",
+      "topic_name": "Business Objectives and Strategy",
+      "subtopics": [
+        "Mission and vision statements",
+        "SMART objectives",
+        "Profit maximisation vs other objectives",
+        "Short-term vs long-term objectives",
+        "SWOT analysis",
+        "PEST/PESTLE analysis",
+        "Strategy and competitive advantage"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High", "AO3": "High" },
+      "frequency": "High",
+      "difficulty": "Medium",
+      "risk": "Medium",
+      "risk_reason": "SWOT analysis — students list strengths and weaknesses without applying them to a specific decision. SMART objectives defined but not assessed against a given objective. Strategy confused with tactics.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": []
+    },
+    {
+      "topic_id": "BS06",
+      "topic_name": "Human Resources",
+      "subtopics": [
+        "Organisational structure — hierarchy, span of control, delegation, centralisation",
+        "Recruitment and selection process",
+        "Training — on-the-job and off-the-job",
+        "Motivation theories — Taylor, Maslow, Herzberg",
+        "Financial and non-financial motivators",
+        "Leadership styles — autocratic, democratic, laissez-faire",
+        "Communication in business",
+        "Trade unions"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High", "AO3": "High" },
+      "frequency": "Very High",
+      "difficulty": "High",
+      "risk": "Very High",
+      "risk_reason": "Motivation theory application — students describe Maslow's hierarchy without applying it to the case study context. Herzberg's hygiene factors confused with motivators. Leadership style recommended without justifying why it suits the specific business context.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": []
+    },
+    {
+      "topic_id": "BS07",
+      "topic_name": "Marketing",
+      "subtopics": [
+        "Market research — primary and secondary, quantitative and qualitative",
+        "Market segmentation and targeting",
+        "Product — product life cycle, Boston Matrix",
+        "Price — pricing strategies (penetration, skimming, competitive, cost-plus)",
+        "Promotion — above and below the line, advertising, branding",
+        "Place — distribution channels",
+        "Marketing mix (4Ps) — integration",
+        "E-commerce and digital marketing"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High", "AO3": "High" },
+      "frequency": "Very High",
+      "difficulty": "High",
+      "risk": "Very High",
+      "risk_reason": "Pricing strategy selection — penetration and skimming confused for launch situations. Product life cycle stage identified incorrectly from data. Boston Matrix categorisation errors. Promotion methods described without linking to the target market. Most Cambridge Business Studies case study questions involve marketing.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": []
+    },
+    {
+      "topic_id": "BS08",
+      "topic_name": "Operations Management",
+      "subtopics": [
+        "Production methods — job, batch, flow (mass)",
+        "Lean production — Just-in-Time, Kaizen",
+        "Quality — quality control vs quality assurance",
+        "Stock control — buffer stock, re-order level",
+        "Supply chain management",
+        "Technology in production",
+        "Capacity utilisation"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High", "AO3": "High" },
+      "frequency": "High",
+      "difficulty": "Medium",
+      "risk": "Medium",
+      "risk_reason": "Job vs batch vs flow production selected without justification from case study context. Quality control and quality assurance confused — control is inspection at the end; assurance is built in throughout. JIT advantages listed without disadvantages (supply disruption risk).",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": []
+    },
+    {
+      "topic_id": "BS09",
+      "topic_name": "Finance",
+      "subtopics": [
+        "Sources of finance — internal and external",
+        "Short-term and long-term finance",
+        "Financial statements — income statement (profit and loss)",
+        "Balance sheet — assets, liabilities, capital",
+        "Cash flow — cash flow forecasts, cash flow problems",
+        "Profitability ratios — gross and net profit margins",
+        "Liquidity ratios — current ratio, acid test",
+        "Break-even analysis — calculation and interpretation",
+        "Investment appraisal — payback period, ARR"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High", "AO3": "High" },
+      "frequency": "Very High",
+      "difficulty": "High",
+      "risk": "Very High",
+      "risk_reason": "Break-even calculation errors (wrong formula or division in wrong direction). Cash flow confused with profit. Ratio formula inverted. Payback period calculated by summing rather than identifying when cumulative cash flow becomes positive.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": []
+    },
+    {
+      "topic_id": "BS10",
+      "topic_name": "External Influences on Business",
+      "subtopics": [
+        "Economic factors — interest rates, inflation, exchange rates, economic growth",
+        "Political and legal factors — employment law, consumer protection",
+        "Social factors — demographics, changing consumer tastes",
+        "Technological factors — automation, e-commerce",
+        "Environmental factors — sustainability, carbon footprint",
+        "Competitive environment",
+        "Business cycle effects on businesses"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High", "AO3": "High" },
+      "frequency": "High",
+      "difficulty": "Medium-High",
+      "risk": "High",
+      "risk_reason": "Interest rate and exchange rate effects on businesses explained without completing the chain (higher interest rates → higher borrowing costs → reduced investment → lower profitability). Environmental factors treated as optional rather than strategic. Effects stated without business-specific application.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": []
+    }
+  ]
+}

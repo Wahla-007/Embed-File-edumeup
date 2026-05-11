@@ -1,0 +1,406 @@
+{
+  "subject": "English Language",
+  "syllabus_codes": ["1123"],
+  "version": "2.0",
+  "system_note": "Cambridge O-Level English Language (1123). Two papers equally weighted. Source materials: EduMeUp complete learning system — ESL1 (A2), ESL2 (B1), Bridge Course (B1+→B2), Foundation Essay Courses F1 and F2, Band 3→1 Master Blueprint, Directed Writing Parts 1 and 2, Cambridge 1123 syllabus 2024-2026. This KB encodes the pedagogical intelligence of a full internationally developed Cambridge O-Level English preparation system.",
+  "papers": {
+    "Paper 1 Reading": {
+      "duration": "2 hours",
+      "marks": 50,
+      "ao_split": "80% AO1 Reading, 20% AO2 Writing",
+      "sections": {
+        "Section A Q1": "Comprehension — explicit and implicit meanings (R1, R2) — 16 marks. Short answer questions on Text A (narrative, ~900 words)",
+        "Section A Q2": "Use of Language — writer's effects (R4) — 9 marks. Short answer questions on Text A",
+        "Section B Q3a": "Summary task (R1, R5, W2, W3) — 20 marks. Write summary of no more than 150 words on Text B (~550-600 words)",
+        "Section B Q3b": "Short response — implicit meanings and attitudes (R2) — 5 marks. On Text B"
+      }
+    },
+    "Paper 2 Writing": {
+      "duration": "2 hours",
+      "marks": 50,
+      "ao_split": "80% AO2 Writing, 20% AO1 Reading",
+      "sections": {
+        "Section A": "Directed Writing (25 marks) — One compulsory question. Read 400-450 words stimulus. Write 250-350 words in specified format: speech, email, report, letter, or article. W1-W5 (15 marks) + R3, R5 (10 marks)",
+        "Section B": "Composition (25 marks) — Choice of 4: two descriptive, two narrative. Write 350-450 words. W1-W3, W5 (25 marks)"
+      }
+    }
+  },
+  "assessment_objectives": {
+    "AO1_Reading_sub-objectives": {
+      "R1": "Demonstrate understanding of explicit meanings — facts and details stated directly in the text",
+      "R2": "Demonstrate understanding of implicit meanings and attitudes — reading between the lines",
+      "R3": "Analyse, evaluate and develop facts, ideas and opinions, using appropriate support from the text",
+      "R4": "Demonstrate understanding of how writers achieve effects and influence readers — language and technique analysis",
+      "R5": "Select and use information for specific purposes — choosing and applying relevant content"
+    },
+    "AO2_Writing_sub-objectives": {
+      "W1": "Articulate experience and express what is thought, felt and imagined — ideas and content quality",
+      "W2": "Organise and structure ideas and opinions for deliberate effect — planning and coherence",
+      "W3": "Use a range of vocabulary and sentence structures appropriate to context — linguistic variety",
+      "W4": "Use register appropriate to context — formal/informal/semi-formal consistency",
+      "W5": "Make accurate use of spelling, punctuation and grammar — technical accuracy"
+    }
+  },
+  "topics": [
+    {
+      "topic_id": "ENG01",
+      "topic_name": "Reading — Literal Comprehension (R1)",
+      "subtopics": [
+        "Locating and selecting specific facts from the text",
+        "Paraphrasing in own words — not copying verbatim (lifting)",
+        "Identifying stated reasons, causes, effects, examples",
+        "Answering concisely — one point per mark, no extra information",
+        "Using own words while retaining the meaning accurately"
+      ],
+      "ao_coverage": { "R1": "Very High", "R5": "High" },
+      "frequency": "Very High",
+      "difficulty": "Low-Medium",
+      "risk": "High",
+      "risk_reason": "The most common error in R1 questions is verbatim copying (lifting). Cambridge penalises lifting by awarding zero for copied phrases even when the information is correct. A second error is adding irrelevant material — students include extra information not asked for, which does not gain marks and wastes word count.",
+      "paper_appearance": ["P1-Section A Q1", "P1-Section B Q3a"],
+      "prerequisites": [],
+      "course_source": "Course 3 Bridge Module 3 (Steps 1-5), Module 4 (Step 6 Summary rules), Directed Writing Part 1 Module 1"
+    },
+    {
+      "topic_id": "ENG02",
+      "topic_name": "Reading — Inference and Implicit Meaning (R2)",
+      "subtopics": [
+        "Reading between the lines — what is implied not stated",
+        "Identifying the writer's attitude, tone, and perspective",
+        "Using textual evidence to support an inference",
+        "Distinguishing inference questions from literal questions",
+        "Short response on implicit meanings (Q3b, 5 marks)",
+        "Explaining the reasoning — not just stating the conclusion"
+      ],
+      "ao_coverage": { "R2": "Very High" },
+      "frequency": "Very High",
+      "difficulty": "High",
+      "risk": "Very High",
+      "risk_reason": "Students answer inference questions with literal retrieval — they find and copy what the text says explicitly, earning R1 marks but failing the R2 requirement. The response must show the process of inference: what the text implies and why, using specific textual evidence as the basis for the interpretation.",
+      "paper_appearance": ["P1-Section A Q1", "P1-Section B Q3b"],
+      "prerequisites": ["ENG01"],
+      "course_source": "Course 3 Bridge Module 3 (L/I question annotations), Module 4 (Challenge Corner textual analysis)"
+    },
+    {
+      "topic_id": "ENG03",
+      "topic_name": "Reading — Writer's Effects and Language Analysis (R4)",
+      "subtopics": [
+        "Identifying language techniques: metaphor, simile, personification, alliteration, repetition, hyperbole",
+        "Explaining the effect of a technique on the reader — not just naming it",
+        "Analysing specific word choice — connotation, register, emotional impact",
+        "Evaluating effectiveness with textual reference",
+        "Connecting language choice to the writer's overall purpose",
+        "Structure as a technique — paragraphing, sentence length, opening and closing"
+      ],
+      "ao_coverage": { "R4": "Very High" },
+      "frequency": "Very High",
+      "difficulty": "Very High",
+      "risk": "Very High",
+      "risk_reason": "Q2 Use of Language (9 marks) is the most discriminating part of Paper 1. The systematic error is: student identifies the technique and receives zero marks because the effect on the reader is not explained. 'The writer uses a metaphor' is worth nothing without explaining what the metaphor creates in the reader's mind, why the writer chose it, and what it achieves.",
+      "paper_appearance": ["P1-Section A Q2"],
+      "prerequisites": ["ENG01", "ENG02"],
+      "course_source": "Course 3 Bridge Module 3 (evaluative questions), Module 4 (Step 7 Challenge Corner advanced analysis)"
+    },
+    {
+      "topic_id": "ENG04",
+      "topic_name": "Reading — Summary Writing (R1, R5, W2, W3)",
+      "subtopics": [
+        "Reading the summary question precisely — identifying what is specifically required",
+        "Selecting relevant points only (usually 8-10 from available 12-15)",
+        "Writing in own words — no lifting of phrases",
+        "Writing in continuous prose — no bullet points or numbered lists",
+        "Strict adherence to 150-word maximum",
+        "One clear point per sentence — not two points combined",
+        "Excluding irrelevant details: dates, names, statistics not asked for",
+        "Logical organisation of selected points"
+      ],
+      "ao_coverage": { "R1": "High", "R5": "Very High", "W2": "High", "W3": "Medium" },
+      "frequency": "Very High",
+      "difficulty": "High",
+      "risk": "Very High",
+      "risk_reason": "Q3a Summary (20 marks, the highest single mark allocation in Paper 1) is consistently underperformed. Four systematic errors occur: (1) lifting exact phrases from the passage, (2) including information not relevant to the specific question asked, (3) writing in bullet points instead of continuous prose, (4) cramming two points into one sentence, which Cambridge only awards one mark for.",
+      "paper_appearance": ["P1-Section B Q3a"],
+      "prerequisites": ["ENG01"],
+      "course_source": "Course 3 Bridge Module 4 (Step 6: Summary rules, point-selection table with ticks and crosses, 120-word model at Band 5)"
+    },
+    {
+      "topic_id": "ENG05",
+      "topic_name": "Directed Writing — Foundation Skills (W1-W5, R3, R5)",
+      "subtopics": [
+        "Understanding the task: identifying the format, audience, purpose, and bullet points required",
+        "Reading and using the stimulus text — selecting, developing, evaluating its content",
+        "Not ignoring the stimulus (R3, R5 marks depend entirely on using it)",
+        "Covering all required bullet points",
+        "Appropriate word count: 250-350 words",
+        "Planning before writing — 5-box planner approach",
+        "Opening paragraph that establishes format and purpose immediately"
+      ],
+      "ao_coverage": { "W1": "High", "W2": "High", "W3": "High", "W4": "Very High", "W5": "High", "R3": "High", "R5": "High" },
+      "frequency": "Very High",
+      "difficulty": "High",
+      "risk": "Very High",
+      "risk_reason": "10 of the 25 marks in Directed Writing (R3 and R5) depend entirely on using the stimulus text. Students who write from general knowledge alone — ignoring the passage — automatically forfeit these marks before the marker reads a single sentence of their response. A second systemic error is using the wrong format, losing the W4 register and structure marks.",
+      "paper_appearance": ["P2-Section A"],
+      "prerequisites": [],
+      "course_source": "Directed Writing Part 1 Module 1 (foundation — what directed writing is, how it is marked), Module 2 onwards (all formats)"
+    },
+    {
+      "topic_id": "ENG06",
+      "topic_name": "Directed Writing — Speech Format",
+      "subtopics": [
+        "Compulsory opening: 'Good morning / afternoon / evening, everyone.' or context-appropriate salutation",
+        "Direct address to the audience throughout — 'you', 'we', 'us'",
+        "Rhetorical devices: rhetorical questions, rule of three, repetition, anaphora",
+        "First person throughout — personal experience and perspective",
+        "Compulsory closing: 'Thank you.' — single sentence, always present",
+        "Conversational but formal register — not casual, not bureaucratic",
+        "Signposting transitions between points"
+      ],
+      "ao_coverage": { "W2": "High", "W4": "Very High", "W3": "High" },
+      "frequency": "Very High",
+      "difficulty": "Medium",
+      "risk": "High",
+      "risk_reason": "The speech format has two non-negotiable marks: the opening salutation and the closing 'Thank you.' — both must appear exactly as required. A speech without these loses format marks regardless of content quality. The rhetorical question in the opening is the single most effective Band 4-5 technique for speeches and is frequently absent in lower-band responses.",
+      "paper_appearance": ["P2-Section A"],
+      "prerequisites": ["ENG05"],
+      "course_source": "Directed Writing Part 1 Module 2 (speech — full format rules, model answer Band 1, annotated version, common mistakes)"
+    },
+    {
+      "topic_id": "ENG07",
+      "topic_name": "Directed Writing — Formal Letter Format",
+      "subtopics": [
+        "Sender's address (top right) followed by date below it",
+        "Recipient's designation and address (left side)",
+        "Salutation: 'Dear Sir/Madam' (name unknown) or 'Dear Mr/Ms [Name]' (name known)",
+        "Subject line (optional but recommended) — specific and informative",
+        "Five-paragraph body: introduction, three bullet point paragraphs, closing",
+        "Sign-off rule: 'Yours faithfully' (name unknown) / 'Yours sincerely' (name known)",
+        "Full name below the sign-off",
+        "Opening sentence templates for different purposes",
+        "Closing paragraph: summarise, state what you want, look forward"
+      ],
+      "ao_coverage": { "W2": "High", "W4": "Very High", "W5": "Medium" },
+      "frequency": "Very High",
+      "difficulty": "Medium",
+      "risk": "High",
+      "risk_reason": "The 'Yours faithfully' vs 'Yours sincerely' rule is the most commonly violated letter convention in Cambridge 1123. Students who address the letter 'Dear Sir' and sign off 'Yours sincerely' (wrong — they have not used the recipient's name) lose the format mark. The rule is absolute: if you know the name, use sincerely; if you do not, use faithfully.",
+      "paper_appearance": ["P2-Section A"],
+      "prerequisites": ["ENG05"],
+      "course_source": "Directed Writing Part 2 Module 1 (formal letter master framework — complete structure, sign-off rules, 5 opening templates, 3 closing templates, model letters)"
+    },
+    {
+      "topic_id": "ENG08",
+      "topic_name": "Directed Writing — Report Format",
+      "subtopics": [
+        "Heading: 'Report on [Topic]' — specific, informative title",
+        "Recipient and author identification: 'Prepared for: / Prepared by:'",
+        "Subheadings for each section — label each point clearly",
+        "Formal, impersonal register — third person, passive voice",
+        "Findings presented objectively — no personal opinion in findings section",
+        "Recommendations section (if required) — use 'It is recommended that...'",
+        "Numbered points acceptable in reports (unlike summary)"
+      ],
+      "ao_coverage": { "W2": "High", "W4": "Very High", "W3": "High" },
+      "frequency": "High",
+      "difficulty": "Medium",
+      "risk": "Medium",
+      "risk_reason": "Students write reports in a personal, informal style — expressing opinions throughout rather than presenting findings objectively in the body. The report is the most formally structured format in directed writing. Missing the heading and subheadings immediately signals to the examiner that the student has not understood the format requirements.",
+      "paper_appearance": ["P2-Section A"],
+      "prerequisites": ["ENG05"],
+      "course_source": "Directed Writing Part 1 (report format module — heading conventions, subheadings, formal register, model report)"
+    },
+    {
+      "topic_id": "ENG09",
+      "topic_name": "Directed Writing — Article Format",
+      "subtopics": [
+        "Headline — engaging, specific, typically in bold",
+        "Opening hook — rhetorical question, striking statistic, vivid anecdote",
+        "Byline optional: 'By [Name]'",
+        "Semi-formal to formal register — accessible but not casual",
+        "Varied paragraph lengths for visual engagement",
+        "Quotations or examples to support points",
+        "Closing that creates a memorable final impression",
+        "Audience awareness — who reads this publication?"
+      ],
+      "ao_coverage": { "W1": "High", "W2": "High", "W4": "High", "W3": "High" },
+      "frequency": "High",
+      "difficulty": "Medium",
+      "risk": "Medium",
+      "risk_reason": "Articles are often confused with reports (too formal, too impersonal) or with essays (no headline, no journalistic structure). The article must begin with a headline that engages the reader, then an opening that draws them in. Articles without headlines often receive reduced format marks.",
+      "paper_appearance": ["P2-Section A"],
+      "prerequisites": ["ENG05"],
+      "course_source": "Directed Writing Part 1 (article format module)"
+    },
+    {
+      "topic_id": "ENG10",
+      "topic_name": "Directed Writing — Email Format",
+      "subtopics": [
+        "Subject line — specific and informative (not just 'Hello')",
+        "Salutation: 'Dear [Name/Sir/Madam]'",
+        "Semi-formal register — more conversational than a letter but not casual",
+        "Paragraphed body — not one continuous block of text",
+        "Direct and concise — emails are purposeful",
+        "Closing: 'Kind regards' / 'Best regards' / 'Yours sincerely'",
+        "Sender's name below closing"
+      ],
+      "ao_coverage": { "W2": "Medium", "W4": "High", "W3": "Medium" },
+      "frequency": "Medium",
+      "difficulty": "Low",
+      "risk": "Low",
+      "risk_reason": "Email is the most accessible format for most students but still requires a subject line and appropriate register. Students sometimes write emails as text messages — too casual, no subject line, no salutation. The subject line is a distinct format requirement that signals understanding of the email medium.",
+      "paper_appearance": ["P2-Section A"],
+      "prerequisites": ["ENG05"],
+      "course_source": "Directed Writing Part 1 (email format module)"
+    },
+    {
+      "topic_id": "ENG11",
+      "topic_name": "Composition — Narrative Writing (W1-W3, W5)",
+      "subtopics": [
+        "Story Mountain: Introduction → Build-up → Climax → Resolution → Reflection",
+        "Show Don't Tell — physical actions and sensory details instead of stated emotions",
+        "Strong opening hooks: in medias res, rhetorical question, vivid scene",
+        "Dialogue to reveal character and advance plot (not decorative)",
+        "Varied sentence structures for pacing: short sentences at climax, longer in build-up",
+        "Specific sensory details — sight, sound, smell, touch, taste",
+        "Effective closing: circular structure, reflection, wider implication",
+        "Word count: 350-450 words — quality over quantity"
+      ],
+      "ao_coverage": { "W1": "Very High", "W2": "High", "W3": "High", "W5": "High" },
+      "frequency": "Very High",
+      "difficulty": "High",
+      "risk": "High",
+      "risk_reason": "Narrative Band 3 writing is characterised by telling emotions ('He was scared') rather than showing them through physical detail ('His hands trembled; he pressed his back against the cold wall'). The Band 3 narrative lists events chronologically without tension — the Story Mountain structure with a clear climax is absent. Opening with 'One day' or 'It was a sunny day' signals Band 2-3 immediately.",
+      "paper_appearance": ["P2-Section B"],
+      "prerequisites": [],
+      "course_source": "F1-Foundation1 (Lecture F1.1: Story Mountain, Show Don't Tell), Revized-F2 Days 1-3 (narrative), BAND3to1 Module 3 (Narrative Mastery), Course 3 Bridge Module 5 (opening/closing techniques, Band 4-5 model essays)"
+    },
+    {
+      "topic_id": "ENG12",
+      "topic_name": "Composition — Descriptive Writing (W1-W3, W5)",
+      "subtopics": [
+        "Describing a person, place, or atmosphere — not telling a story",
+        "Integrating all five senses — not only sight",
+        "Creating atmosphere through word choice — not just listing adjectives",
+        "Zooming technique: broad scene → specific detail → deeper meaning",
+        "Precise vocabulary: strong verbs, specific nouns, unexpected adjectives",
+        "Avoiding generic language: 'beautiful', 'amazing', 'nice', 'good'",
+        "Figurative language integrated naturally — metaphor, simile, personification",
+        "Sentence variety for descriptive rhythm"
+      ],
+      "ao_coverage": { "W1": "Very High", "W2": "Medium", "W3": "Very High", "W5": "High" },
+      "frequency": "Very High",
+      "difficulty": "High",
+      "risk": "High",
+      "risk_reason": "Descriptive writing Band 3 errors: (1) producing a catalogue of adjectives ('The park was beautiful, big, green, and peaceful') without integrated atmosphere; (2) relying on sight only, ignoring sound, smell, touch, and taste; (3) using generic vocabulary that any student would use ('nice', 'lovely', 'wonderful'). Band 4-5 descriptive writing uses specific, unexpected vocabulary that creates an experience rather than a description.",
+      "paper_appearance": ["P2-Section B"],
+      "prerequisites": [],
+      "course_source": "BAND3to1 Module 4 (Descriptive Mastery), Revized-F2 Days 8-10 (descriptive writing), F1-Foundation1 (Lecture F1.2: Descriptive essay)"
+    },
+    {
+      "topic_id": "ENG13",
+      "topic_name": "Composition — Argumentative Writing (W1-W3, W5)",
+      "subtopics": [
+        "Taking and sustaining a clear one-sided position throughout",
+        "Strong thesis statement in the opening paragraph",
+        "Each paragraph develops one argument with evidence and reasoning",
+        "Acknowledging and refuting the counter-argument (does not mean agreeing with it)",
+        "Persuasive techniques: rhetorical questions, rule of three, anaphora, statistics, anecdote",
+        "Formal register throughout",
+        "Concluding paragraph: restates position with elevated language, not new arguments"
+      ],
+      "ao_coverage": { "W1": "High", "W2": "Very High", "W3": "High", "W5": "High" },
+      "frequency": "High",
+      "difficulty": "Very High",
+      "risk": "High",
+      "risk_reason": "Argumentative writing errors: (1) presenting both sides equally (this is a discursive essay, not argumentative — the student has misidentified the task); (2) stating opinions without reasoning or evidence; (3) abandoning the thesis in the conclusion rather than restating it with conviction. Band 1 argumentative writing sustains a single compelling position with persuasive techniques and acknowledges the counter-argument only to refute it decisively.",
+      "paper_appearance": ["P2-Section B"],
+      "prerequisites": [],
+      "course_source": "BAND3to1 Module 5 (Argumentative Mastery), Revized-F2 Days 4-7 (argumentative writing), Course 3 Bridge Module 5 (Band 4-5 argumentative model essay)"
+    },
+    {
+      "topic_id": "ENG14",
+      "topic_name": "Composition — Discursive Writing (W1-W3, W5)",
+      "subtopics": [
+        "Exploring multiple perspectives — genuine balance required",
+        "Acknowledging merit in opposing views — not dismissing them",
+        "Logical paragraph structure: point → explanation → evidence → link",
+        "Transitional language: 'However', 'On the other hand', 'Despite this', 'Conversely'",
+        "Balanced conclusion: weighing the arguments, qualified judgment",
+        "Formal register throughout — no colloquialisms",
+        "Distinguishing discursive from argumentative: discussion not persuasion"
+      ],
+      "ao_coverage": { "W1": "High", "W2": "Very High", "W3": "High", "W5": "High" },
+      "frequency": "High",
+      "difficulty": "Very High",
+      "risk": "Very High",
+      "risk_reason": "Discursive and argumentative essays are the two most frequently confused composition types at O-Level. Students asked to 'discuss' produce a one-sided argument (losing the balance marks), and students asked to 'argue' produce a balanced discussion (losing the conviction marks). The command words 'discuss', 'consider' = discursive; 'do you agree?', 'argue for or against' = argumentative. Misidentifying the type is the most damaging single error in the composition section.",
+      "paper_appearance": ["P2-Section B"],
+      "prerequisites": [],
+      "course_source": "Course 3 Bridge Module 5 (four essay types table, discursive model essay Band 4-5), F1-Foundation1 (Lecture F1.4), BAND3to1 Module 5"
+    },
+    {
+      "topic_id": "ENG15",
+      "topic_name": "Writing — Band Level Progression (W1-W5)",
+      "subtopics": [
+        "Band 5: Compelling content, sophisticated vocabulary, varied structures, near-perfect accuracy",
+        "Band 4: Well-developed, clear argument/narrative, varied vocabulary, minor errors only",
+        "Band 3: Addresses title, adequate development, competent but limited language",
+        "Band 2: Some relevant content, underdeveloped, limited vocabulary, some errors obscure meaning",
+        "Band 1: Barely relevant, very limited language, frequent serious errors",
+        "Key Band 3→4 transition: vocabulary precision and sentence structure variety",
+        "Key Band 4→5 transition: stylistic control, originality, sustained sophistication"
+      ],
+      "ao_coverage": { "W1": "High", "W2": "High", "W3": "Very High", "W5": "High" },
+      "frequency": "Very High",
+      "difficulty": "High",
+      "risk": "High",
+      "risk_reason": "Students plateau at Band 3 because they understand the task but produce competent rather than impressive language. The Band 3→4 leap requires: (1) replacing generic vocabulary with precise, specific word choices; (2) varying sentence structures from predominantly simple/compound to include complex and compound-complex; (3) using punctuation deliberately for effect — colons, semicolons, dashes. These are teachable, predictable improvements.",
+      "paper_appearance": ["P2"],
+      "prerequisites": [],
+      "course_source": "BAND3to1 Module 1 (Art of the Upgrade — weak→strong transformations), Module 2 (Band Progression Engine), Course 3 Bridge Module 5 (O-Level marking bands table)"
+    },
+    {
+      "topic_id": "ENG16",
+      "topic_name": "Writing — Vocabulary and Language Range (W3)",
+      "subtopics": [
+        "Replacing Band 3 vocabulary with Band 1 equivalents",
+        "Precise verbs: 'murmured' not 'said', 'stumbled' not 'walked', 'scrutinised' not 'looked'",
+        "Abstract nouns for sophisticated argumentation",
+        "Collocations — words that naturally appear together in formal English",
+        "Figurative language used functionally not decoratively",
+        "Avoiding repetition — pronoun substitution, synonym variation",
+        "High-impact vocabulary banks by essay type"
+      ],
+      "ao_coverage": { "W3": "Very High" },
+      "frequency": "Very High",
+      "difficulty": "Medium",
+      "risk": "High",
+      "risk_reason": "Vocabulary is the most visible marker of band level. Generic verbs ('said', 'walked', 'saw', 'felt'), repeated adjectives ('nice', 'good', 'bad'), and vague nouns ('things', 'stuff', 'people') immediately locate a response in Band 2-3. The BAND3to1 course documents the specific vocabulary substitutions that move writing up bands — this intelligence is encoded in the KB chunks.",
+      "paper_appearance": ["P1", "P2"],
+      "prerequisites": [],
+      "course_source": "BAND3to1 Module 1.5 (Vocabulary Arsenal — 60+ essential words), Revized-F2 (10 vocabulary words per day with collocations and examples), Course 3 Bridge Module 8 (Bridge Preview vocabulary bank)"
+    },
+    {
+      "topic_id": "ENG17",
+      "topic_name": "Writing — Sentence Structure and Grammar (W3, W5)",
+      "subtopics": [
+        "Simple, compound, complex, and compound-complex sentences — all four types used",
+        "Relative clauses (defining and non-defining) for embedded information",
+        "Conditional sentences — all types for argumentative and discursive writing",
+        "Reported speech with tense shifts for narrative",
+        "Gerunds and infinitives after specific verbs",
+        "Passive voice for formal register in reports and articles",
+        "Punctuation for effect: colon to introduce, semicolon to balance, dash for emphasis",
+        "Sentence length variation — short sentences at moments of impact"
+      ],
+      "ao_coverage": { "W3": "Very High", "W5": "Very High" },
+      "frequency": "Very High",
+      "difficulty": "High",
+      "risk": "High",
+      "risk_reason": "Grammar errors at O-Level cluster around: (1) using 'that' in non-defining relative clauses (requires 'which' or 'who'); (2) conditional tense sequence errors (mixing Type 2 and Type 3); (3) gerund/infinitive confusion after specific verbs. Sentence structure at Band 3 is predominantly simple and compound. Band 4-5 integrates complex and compound-complex sentences naturally, using subordination for nuance and effect.",
+      "paper_appearance": ["P1", "P2"],
+      "prerequisites": [],
+      "course_source": "Course 2 ESL2 B1 Modules 1-4 (perfect tenses, conditionals, reported speech, gerunds/infinitives), Course 3 Bridge Module 2 (advanced structures — relative clauses, conditionals, gerunds)"
+    }
+  ]
+}

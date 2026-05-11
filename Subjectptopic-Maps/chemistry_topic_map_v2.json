@@ -1,0 +1,351 @@
+{
+  "subject": "Chemistry",
+  "syllabus_codes": ["5070", "0620"],
+  "system_note": "Covers both O-Level Chemistry (5070) and IGCSE Chemistry (0620). Core content and AOs are effectively identical. IGCSE 0620 Supplement (Extended) adds additional depth on some topics, marked tier: Extended. Paper 4/6 (Alternative to Practical) requires the same experimental skills for both syllabuses.",
+  "papers": {
+    "O-Level 5070": ["Paper 1 (P1 - MCQ)", "Paper 2 (P2 - structured theory)", "Paper 4 (P4 - Alternative to Practical)"],
+    "IGCSE 0620": ["Paper 1 (Core MCQ)", "Paper 2 (Core structured)", "Paper 3 (Extended MCQ)", "Paper 4 (Extended structured)", "Paper 6 (Alternative to Practical)"]
+  },
+  "assessment_objectives": {
+    "AO1": "Recall and demonstrate knowledge and understanding of chemical concepts, facts, principles and techniques",
+    "AO2": "Handle and apply chemical information — analyse, interpret, explain, evaluate",
+    "AO3": "Experimental skills — plan, observe, record, interpret, evaluate"
+  },
+  "topics": [
+    {
+      "topic_id": "C01",
+      "topic_name": "Kinetic Particle Theory and States of Matter",
+      "subtopics": [
+        "Particle model of solids, liquids, gases",
+        "Properties explained using particle model",
+        "Changes of state — melting, boiling, condensing, freezing",
+        "Diffusion — definition and particle explanation",
+        "Brownian motion as evidence",
+        "Effect of temperature and molecular mass on diffusion rate"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High", "AO3": "Low" },
+      "frequency": "Medium",
+      "difficulty": "Low",
+      "risk": "Low",
+      "risk_reason": "Generally well understood. Errors arise when students explain diffusion without mentioning concentration gradient or when they confuse evaporation with boiling.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": []
+    },
+    {
+      "topic_id": "C02",
+      "topic_name": "Atomic Structure",
+      "subtopics": [
+        "Protons, neutrons, electrons — charges and masses",
+        "Atomic number and mass number",
+        "Electron configuration (shells, energy levels)",
+        "Isotopes — definition, same element different neutrons",
+        "Relative atomic mass (weighted average)",
+        "Simple ions — formation by electron loss/gain"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Medium", "AO3": "Low" },
+      "frequency": "High",
+      "difficulty": "Low-Medium",
+      "risk": "Medium",
+      "risk_reason": "Electron configuration errors for Period 3 elements. Isotope definition confused with allotrope. Relative atomic mass calculation with wrong weighting.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": []
+    },
+    {
+      "topic_id": "C03",
+      "topic_name": "Chemical Bonding",
+      "subtopics": [
+        "Ionic bonding — electron transfer, lattice structure",
+        "Covalent bonding — electron sharing, dot-and-cross diagrams",
+        "Simple molecular structures — low melting points, poor conductors",
+        "Giant covalent structures — diamond, graphite, silicon dioxide",
+        "Metallic bonding — sea of electrons model",
+        "Hydrogen bonding (Extended)",
+        "Relationship between structure, bonding, and properties"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High", "AO3": "Low" },
+      "frequency": "Very High",
+      "difficulty": "High",
+      "risk": "Very High",
+      "risk_reason": "Dot-and-cross diagram errors (wrong number of bonding pairs, lone pairs omitted). Ionic vs covalent confusion in explaining electrical conductivity. Giant covalent properties confused with ionic properties. One of the highest mark-loss areas in all Cambridge Chemistry papers.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["C02"]
+    },
+    {
+      "topic_id": "C04",
+      "topic_name": "Stoichiometry and Moles",
+      "subtopics": [
+        "Relative atomic and molecular masses (Ar, Mr)",
+        "The mole concept (n = m/Mr)",
+        "Molar volume of gases at r.t.p. (24 dm³/mol)",
+        "Empirical and molecular formulae",
+        "Percentage composition by mass",
+        "Balancing chemical equations",
+        "Mole calculations from equations (reacting masses, volumes, concentrations)",
+        "Limiting reagent and excess",
+        "Percentage yield and atom economy (Extended)"
+      ],
+      "ao_coverage": { "AO1": "Medium", "AO2": "Very High", "AO3": "Medium" },
+      "frequency": "Very High",
+      "difficulty": "Very High",
+      "risk": "Very High",
+      "risk_reason": "Mole calculations are the most heavily examined and most failed quantitative area in Cambridge Chemistry. Equation not balanced before mole ratio applied, molar volume errors, limiting reagent not identified — all consistent examiner-reported issues.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["C02"]
+    },
+    {
+      "topic_id": "C05",
+      "topic_name": "Electrochemistry",
+      "subtopics": [
+        "Electrolysis — definition, electrolyte, electrodes",
+        "Products at cathode and anode from ionic solutions",
+        "Electrolysis of molten ionic compounds",
+        "Electrolysis of aqueous solutions (with discharge preference rules)",
+        "Electrode equations (half-equations)",
+        "Industrial electrolysis — brine, aluminium extraction",
+        "Electroplating"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High", "AO3": "Medium" },
+      "frequency": "Very High",
+      "difficulty": "High",
+      "risk": "Very High",
+      "risk_reason": "Cathode vs anode product prediction errors for aqueous solutions (discharge order not applied). Half-equation balancing errors (wrong electron count, charge not balanced). Which electrode is positive/negative confusion.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["C03", "C04"]
+    },
+    {
+      "topic_id": "C06",
+      "topic_name": "Chemical Energetics",
+      "subtopics": [
+        "Exothermic and endothermic reactions",
+        "Energy profile diagrams (activation energy, enthalpy change)",
+        "Bond breaking (endothermic) and bond forming (exothermic)",
+        "Calculating energy change from bond energies (Extended)",
+        "Calorimetry experiments",
+        "Factors affecting activation energy — catalysts"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High", "AO3": "Medium" },
+      "frequency": "High",
+      "difficulty": "Medium-High",
+      "risk": "High",
+      "risk_reason": "Bond energy calculations — students add all bond energies instead of (bonds broken) − (bonds formed). Energy profile diagrams drawn with activation energy measured from wrong baseline. Exo vs endo sign convention reversed.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["C04"]
+    },
+    {
+      "topic_id": "C07",
+      "topic_name": "Rates of Reaction",
+      "subtopics": [
+        "Definition of rate of reaction",
+        "Factors affecting rate — concentration, temperature, surface area, catalyst, pressure (for gases)",
+        "Collision theory — explaining each factor",
+        "Measuring rate — gas collection, mass loss, colour change",
+        "Interpreting rate graphs",
+        "Catalysts — homogeneous and heterogeneous (Extended)"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High", "AO3": "High" },
+      "frequency": "Very High",
+      "difficulty": "Medium",
+      "risk": "High",
+      "risk_reason": "Collision theory explanations incomplete — students state 'more collisions' without stating 'more successful collisions with sufficient activation energy'. Temperature effect explained without mentioning energy increase, only frequency. Cambridge requires both frequency AND energy components.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["C06"]
+    },
+    {
+      "topic_id": "C08",
+      "topic_name": "Equilibrium",
+      "subtopics": [
+        "Reversible reactions and dynamic equilibrium",
+        "Le Chatelier's Principle",
+        "Effect of concentration change on equilibrium position",
+        "Effect of temperature change on equilibrium position",
+        "Effect of pressure change on equilibrium position (gaseous reactions)",
+        "Effect of catalyst on equilibrium (rate only, not position)",
+        "Haber Process as a case study"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High", "AO3": "Low" },
+      "frequency": "High",
+      "difficulty": "High",
+      "risk": "Very High",
+      "risk_reason": "Le Chatelier's Principle misapplied to catalysts (students say catalyst shifts equilibrium). Temperature changes on exothermic reactions — students say increasing temperature increases yield (incorrect — it decreases yield for exothermic forward reactions). Pressure effect applied to reactions with equal moles each side.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["C07"]
+    },
+    {
+      "topic_id": "C09",
+      "topic_name": "Acids, Bases, and Salts",
+      "subtopics": [
+        "Acids — definition (H⁺ ions), examples, pH < 7",
+        "Bases and alkalis — definition (OH⁻ ions), pH > 7",
+        "Neutralisation reactions",
+        "Reactions of acids (with metals, metal oxides, metal hydroxides, metal carbonates)",
+        "Preparing salts — neutralisation, displacement, direct combination",
+        "Titrations — calculations",
+        "pH scale and indicators",
+        "Strong and weak acids (Extended)",
+        "Buffer solutions (Extended)"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High", "AO3": "High" },
+      "frequency": "Very High",
+      "difficulty": "Medium-High",
+      "risk": "Very High",
+      "risk_reason": "Salt preparation method selection errors (wrong method for insoluble salt vs soluble salt). Titration calculation errors. Strong vs weak acid confusion with concentrated vs dilute. Ionic equations incomplete.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["C04"]
+    },
+    {
+      "topic_id": "C10",
+      "topic_name": "The Periodic Table",
+      "subtopics": [
+        "Structure — periods, groups, metals, non-metals",
+        "Trends across Period 3 (Na to Ar) — atomic radius, ionisation energy",
+        "Group I (alkali metals) — reactions, trends",
+        "Group VII (halogens) — reactions, trends, displacement reactions",
+        "Group 0 (noble gases) — properties and uses",
+        "Transition metals — properties, uses, coloured compounds, catalysts",
+        "Deducing properties from periodic table position"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High", "AO3": "Low" },
+      "frequency": "High",
+      "difficulty": "Medium",
+      "risk": "High",
+      "risk_reason": "Halogen displacement reactions confused with redox. Trend directions (reactivity, ionisation energy, atomic radius) reversed. Transition metal properties over-generalised ('all transition metals are catalysts' — but not with correct explanation of why).",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["C02", "C03"]
+    },
+    {
+      "topic_id": "C11",
+      "topic_name": "Metals and the Reactivity Series",
+      "subtopics": [
+        "Reactivity series — order and examples",
+        "Reactions of metals with water and acids",
+        "Displacement reactions between metals and solutions",
+        "Extraction of metals — carbon reduction, electrolysis",
+        "Corrosion — rusting conditions and prevention",
+        "Alloys — composition and properties",
+        "Oxidation and reduction in metal reactions"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High", "AO3": "Low" },
+      "frequency": "High",
+      "difficulty": "Medium",
+      "risk": "Medium",
+      "risk_reason": "Extraction method justification errors — students say aluminium is extracted by carbon reduction (incorrect; it must be electrolysis because it is above carbon in reactivity). Rust prevention methods described without linking to the mechanism.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["C05", "C10"]
+    },
+    {
+      "topic_id": "C12",
+      "topic_name": "Organic Chemistry",
+      "subtopics": [
+        "Homologous series — alkanes, alkenes, alkanols, alkanoic acids",
+        "Nomenclature — IUPAC naming (methane to decane)",
+        "Structural formulae and displayed formulae",
+        "Alkanes — properties, combustion, substitution reactions",
+        "Alkenes — properties, addition reactions, polymerisation",
+        "Ethanol — production by fermentation and hydration",
+        "Esters — formation from alcohol and acid (esterification)",
+        "Polymers — addition and condensation polymerisation",
+        "Fats and oils — structure, hydrogenation (Extended)",
+        "Benzene and aromatic compounds (Extended)"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High", "AO3": "Medium" },
+      "frequency": "Very High",
+      "difficulty": "High",
+      "risk": "Very High",
+      "risk_reason": "Structural formula errors (wrong carbon chain, wrong functional group position). Alkene vs alkane reaction type confusion (substitution vs addition). Esterification products (ester name and water molecule) frequently incomplete. Polymer repeat unit drawn incorrectly.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["C04"]
+    },
+    {
+      "topic_id": "C13",
+      "topic_name": "Redox Reactions",
+      "subtopics": [
+        "Oxidation and reduction in terms of oxygen and hydrogen transfer",
+        "Oxidation and reduction in terms of electron transfer",
+        "Oxidation numbers (states)",
+        "Identifying oxidising agents and reducing agents",
+        "Writing and balancing half-equations",
+        "Combining half-equations to form full ionic equations"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High", "AO3": "Low" },
+      "frequency": "High",
+      "difficulty": "High",
+      "risk": "High",
+      "risk_reason": "Oxidising agent vs reducing agent direction consistently confused. Half-equation electron count errors. Students confuse the agent with the substance that is oxidised (the reducing agent IS the substance that is oxidised — this counterintuitive point is a regular examination target).",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["C05"]
+    },
+    {
+      "topic_id": "C14",
+      "topic_name": "Qualitative Analysis",
+      "subtopics": [
+        "Tests for cations — flame tests (Li, Na, K, Ca, Ba, Cu)",
+        "Tests for cations — NaOH precipitation tests (Fe²⁺, Fe³⁺, Cu²⁺, NH₄⁺, Al³⁺, Ca²⁺)",
+        "Tests for anions — CO₃²⁻, SO₄²⁻, Cl⁻, Br⁻, I⁻, NO₃⁻",
+        "Tests for gases — H₂, O₂, CO₂, HCl, NH₃, Cl₂",
+        "Confirmatory tests — identifying unknowns in sequence",
+        "Reagents and observations — specific colour changes required"
+      ],
+      "ao_coverage": { "AO1": "Very High", "AO2": "High", "AO3": "Very High" },
+      "frequency": "Very High",
+      "difficulty": "Medium",
+      "risk": "Very High",
+      "risk_reason": "Qualitative analysis is highly mark-productive and highly recall-dependent. Vague observations ('colour change occurs') instead of specific colours ('white precipitate', 'pale blue precipitate') lose nearly all available marks. Cambridge requires exact colours and descriptions. See File 9 for prior examiner error data confirming this as a Very High risk area.",
+      "paper_appearance": ["P1", "P2", "P4"],
+      "tier": "Both",
+      "prerequisites": ["C02", "C03"]
+    },
+    {
+      "topic_id": "C15",
+      "topic_name": "Industrial Processes",
+      "subtopics": [
+        "Haber Process — conditions, catalyst, yield",
+        "Contact Process — sulphuric acid manufacture",
+        "Chlor-alkali industry — electrolysis of brine",
+        "Fractional distillation of crude oil",
+        "Cracking — thermal and catalytic",
+        "Uses of fractions from crude oil"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High", "AO3": "Low" },
+      "frequency": "High",
+      "difficulty": "Medium",
+      "risk": "Medium",
+      "risk_reason": "Haber Process conditions — students give the compromise conditions without explaining why higher pressure or lower temperature are not used commercially. Contact Process conditions frequently confused with Haber conditions.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["C08", "C12"]
+    },
+    {
+      "topic_id": "C16",
+      "topic_name": "Alternative to Practical (ATP)",
+      "subtopics": [
+        "Recording observations with precise language (colours, precipitates, gases)",
+        "Identifying unknowns from a series of test results",
+        "Drawing and interpreting results tables",
+        "Calculating from experimental data (concentration, percentage yield)",
+        "Sources of error and improvements in chemistry experiments",
+        "Planning simple investigations"
+      ],
+      "ao_coverage": { "AO1": "Low", "AO2": "Medium", "AO3": "Very High" },
+      "frequency": "Very High",
+      "difficulty": "Medium",
+      "risk": "Very High",
+      "risk_reason": "Observations described vaguely or incorrectly — the most penalised area in Chemistry ATP. 'A reaction occurred' instead of 'effervescence / bubbles of gas produced'. Colours not specified. 'Precipitate formed' acceptable but 'white precipitate' is required for full marks where applicable.",
+      "paper_appearance": ["P4"],
+      "tier": "Both",
+      "prerequisites": ["C14"]
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "subject": "Mathematics",
+  "syllabus_codes": ["4024", "0580"],
+  "system_note": "Covers both O-Level (4024) and IGCSE (0580). Content and AOs are identical across both. IGCSE 0580 adds Extended tier topics (marked tier: Extended). O-Level 4024 does not use Core/Extended split — all students attempt the same papers.",
+  "papers": {
+    "O-Level 4024": ["Paper 1 (P1 - short answer, no calculator)", "Paper 2 (P2 - structured, calculator allowed)"],
+    "IGCSE 0580": ["Paper 1 (Core, no calculator)", "Paper 2 (Extended, no calculator)", "Paper 3 (Core, calculator)", "Paper 4 (Extended, calculator)"]
+  },
+  "assessment_objectives": {
+    "AO1": "Demonstrate knowledge and understanding of mathematical techniques",
+    "AO2": "Apply mathematical techniques to solve problems in context",
+    "AO3": "Analyse, interpret, and communicate mathematical reasoning"
+  },
+  "topics": [
+    {
+      "topic_id": "T01",
+      "topic_name": "Number",
+      "subtopics": [
+        "Types of numbers (natural, integer, rational, irrational, prime, square, cube)",
+        "Fractions, decimals, and percentages",
+        "Standard form (scientific notation)",
+        "Ratio and proportion",
+        "Percentage calculations (increase, decrease, reverse percentage)",
+        "Estimation and rounding (decimal places, significant figures)",
+        "Surds and irrational numbers",
+        "Indices and laws of indices",
+        "Absolute value"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High", "AO3": "Medium" },
+      "frequency": "High",
+      "difficulty": "Low-Medium",
+      "risk": "High",
+      "risk_reason": "High-frequency topic where students lose easy marks through careless errors in rounding, standard form direction, and reverse percentage confusion",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": []
+    },
+    {
+      "topic_id": "T02",
+      "topic_name": "Algebra — Expressions and Equations",
+      "subtopics": [
+        "Algebraic notation and simplification",
+        "Expanding single and double brackets",
+        "Factorisation (common factor, grouping, quadratic)",
+        "Linear equations (one and two variables)",
+        "Simultaneous equations (elimination, substitution, graphical)",
+        "Quadratic equations (factorisation, completing the square, formula)",
+        "Linear and quadratic inequalities",
+        "Algebraic fractions",
+        "Formulae — constructing, substituting, rearranging",
+        "Laws of indices applied to algebra"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High", "AO3": "High" },
+      "frequency": "Very High",
+      "difficulty": "High",
+      "risk": "Very High",
+      "risk_reason": "Most heavily examined topic. Sign errors in expansion, wrong factorisation method, and quadratic formula errors are the top mark-loss areas across all past papers",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["T01"]
+    },
+    {
+      "topic_id": "T03",
+      "topic_name": "Functions",
+      "subtopics": [
+        "Function notation f(x), g(x)",
+        "Domain and range",
+        "Composite functions fg(x)",
+        "Inverse functions f⁻¹(x)",
+        "Graphs of functions and their properties"
+      ],
+      "ao_coverage": { "AO1": "Medium", "AO2": "High", "AO3": "High" },
+      "frequency": "High",
+      "difficulty": "High",
+      "risk": "High",
+      "risk_reason": "Domain confusion and incorrect order of operations in composite functions are persistent errors. Students confuse f⁻¹(x) with 1/f(x).",
+      "paper_appearance": ["P2"],
+      "tier": "Extended",
+      "prerequisites": ["T02"]
+    },
+    {
+      "topic_id": "T04",
+      "topic_name": "Sequences and Series",
+      "subtopics": [
+        "Identifying and extending number sequences",
+        "nth term of linear (arithmetic) sequences",
+        "nth term of quadratic sequences",
+        "Geometric sequences and common ratio",
+        "Practical sequence problems"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Medium", "AO3": "Medium" },
+      "frequency": "High",
+      "difficulty": "Medium",
+      "risk": "Medium",
+      "risk_reason": "Students find linear nth term manageable but quadratic nth term is frequently incorrect — the second difference method is poorly understood.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["T02"]
+    },
+    {
+      "topic_id": "T05",
+      "topic_name": "Graphs and Graphical Techniques",
+      "subtopics": [
+        "Straight line graphs — gradient, y-intercept, equation y=mx+c",
+        "Parallel and perpendicular lines",
+        "Quadratic graphs — shape, roots, vertex, line of symmetry",
+        "Cubic graphs",
+        "Reciprocal graphs (y=k/x)",
+        "Exponential graphs (y=aˣ)",
+        "Distance-time graphs",
+        "Speed-time graphs (area = distance, gradient = acceleration)",
+        "Graph transformations — translation, reflection, stretch",
+        "Graphical solution of equations"
+      ],
+      "ao_coverage": { "AO1": "Medium", "AO2": "High", "AO3": "High" },
+      "frequency": "Very High",
+      "difficulty": "High",
+      "risk": "Very High",
+      "risk_reason": "Speed-time graph area calculations and graph transformation descriptions are the two highest mark-loss areas. Students describe transformations incorrectly (wrong vector, wrong centre of enlargement).",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["T02"]
+    },
+    {
+      "topic_id": "T06",
+      "topic_name": "Geometry — Angles, Lines, and Polygons",
+      "subtopics": [
+        "Angle facts (straight line, vertically opposite, angles at a point)",
+        "Parallel lines — corresponding, alternate, co-interior angles",
+        "Triangle properties and angle sum",
+        "Quadrilateral properties",
+        "Interior and exterior angles of polygons",
+        "Congruence conditions (SSS, SAS, ASA, RHS)",
+        "Similarity — identifying similar triangles, scale factor",
+        "Constructions and loci"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Medium", "AO3": "Medium" },
+      "frequency": "High",
+      "difficulty": "Medium",
+      "risk": "Medium",
+      "risk_reason": "Students often apply correct angle rules but fail to provide geometric justification — losing AO3 marks. Similarity scale factor errors are frequent.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": []
+    },
+    {
+      "topic_id": "T07",
+      "topic_name": "Circle Theorems",
+      "subtopics": [
+        "Angle at centre = 2 × angle at circumference",
+        "Angles in the same segment are equal",
+        "Angle in a semicircle = 90°",
+        "Opposite angles of a cyclic quadrilateral sum to 180°",
+        "Tangent–radius relationship (perpendicular)",
+        "Tangent from external point (equal length)",
+        "Alternate segment theorem",
+        "Multi-step circle theorem proofs"
+      ],
+      "ao_coverage": { "AO1": "Medium", "AO2": "High", "AO3": "Very High" },
+      "frequency": "High",
+      "difficulty": "High",
+      "risk": "Very High",
+      "risk_reason": "Students get the numerical answer but fail to name the theorem correctly. Cambridge requires the theorem stated by name. Alternate segment theorem is the most frequently confused.",
+      "paper_appearance": ["P2"],
+      "tier": "Both",
+      "prerequisites": ["T06"]
+    },
+    {
+      "topic_id": "T08",
+      "topic_name": "Mensuration",
+      "subtopics": [
+        "Perimeter and area of 2D shapes (triangle, rectangle, parallelogram, trapezium)",
+        "Arc length and sector area",
+        "Surface area of prisms, cylinders, pyramids, cones, spheres",
+        "Volume of prisms, cylinders, pyramids, cones, spheres",
+        "Similar shapes — area ratio (k²) and volume ratio (k³)"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High", "AO3": "Medium" },
+      "frequency": "Very High",
+      "difficulty": "Medium-High",
+      "risk": "High",
+      "risk_reason": "Formulae confusion (e.g. mixing up area of sector with arc length formula), missing π or leaving answer in terms of π when decimal required. Similar shapes ratio errors are very frequent.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["T06"]
+    },
+    {
+      "topic_id": "T09",
+      "topic_name": "Trigonometry",
+      "subtopics": [
+        "Right-angled triangles — SOH-CAH-TOA",
+        "Finding angles using inverse trig",
+        "Sine rule (including ambiguous case)",
+        "Cosine rule",
+        "Area of triangle using ½ab sinC",
+        "Bearings (3-digit notation, North reference)",
+        "Angles of elevation and depression",
+        "3D trigonometry and Pythagoras"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High", "AO3": "Medium" },
+      "frequency": "Very High",
+      "difficulty": "High",
+      "risk": "Very High",
+      "risk_reason": "Choosing wrong rule (sine vs cosine), bearing direction errors (mixing clockwise/anticlockwise), and failing to draw a clear diagram are the top error patterns. 3D problems are consistently poorly answered.",
+      "paper_appearance": ["P2"],
+      "tier": "Both",
+      "prerequisites": ["T06", "T08"]
+    },
+    {
+      "topic_id": "T10",
+      "topic_name": "Vectors",
+      "subtopics": [
+        "Vector notation (bold, underline, arrow)",
+        "Addition and subtraction of vectors",
+        "Scalar multiplication",
+        "Column vector representation",
+        "Magnitude (modulus) of a vector",
+        "Vector geometry proofs — midpoints, parallel lines, collinear points",
+        "Position vectors"
+      ],
+      "ao_coverage": { "AO1": "Medium", "AO2": "High", "AO3": "Very High" },
+      "frequency": "High",
+      "difficulty": "High",
+      "risk": "High",
+      "risk_reason": "Vector route errors (wrong direction, wrong starting point) and failing to prove collinearity correctly are persistent. Multi-step proofs lose marks when working is unclear.",
+      "paper_appearance": ["P2"],
+      "tier": "Both",
+      "prerequisites": ["T06"]
+    },
+    {
+      "topic_id": "T11",
+      "topic_name": "Transformations",
+      "subtopics": [
+        "Reflection — mirror line identification and equation",
+        "Rotation — centre, angle, direction",
+        "Translation — vector notation",
+        "Enlargement — centre, positive and negative scale factor",
+        "Combined transformations",
+        "Describing transformations fully",
+        "Invariant points"
+      ],
+      "ao_coverage": { "AO1": "Medium", "AO2": "High", "AO3": "High" },
+      "frequency": "High",
+      "difficulty": "Medium-High",
+      "risk": "High",
+      "risk_reason": "Students describe transformations incompletely — missing the centre of rotation, omitting direction, or giving insufficient information for enlargement. 'Fully describe' requires all components or full marks are not awarded.",
+      "paper_appearance": ["P2"],
+      "tier": "Both",
+      "prerequisites": ["T06"]
+    },
+    {
+      "topic_id": "T12",
+      "topic_name": "Matrices",
+      "subtopics": [
+        "Matrix addition, subtraction, multiplication",
+        "Determinant of 2×2 matrix",
+        "Inverse of 2×2 matrix",
+        "Solving simultaneous equations using matrices",
+        "Transformation matrices (reflection, rotation, enlargement)",
+        "Combined transformation matrices"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High", "AO3": "Medium" },
+      "frequency": "Medium-High",
+      "difficulty": "High",
+      "risk": "High",
+      "risk_reason": "Matrix multiplication order errors (AB ≠ BA) and incorrect inverse formula (swapping diagonals without sign change on off-diagonals) are the most common errors.",
+      "paper_appearance": ["P2"],
+      "tier": "Extended",
+      "prerequisites": ["T02"]
+    },
+    {
+      "topic_id": "T13",
+      "topic_name": "Statistics",
+      "subtopics": [
+        "Data types (discrete, continuous, categorical)",
+        "Mean, median, mode, range from raw data and frequency tables",
+        "Grouped frequency tables — modal class, estimated mean",
+        "Bar charts, pie charts, frequency diagrams",
+        "Histograms with frequency density",
+        "Stem-and-leaf diagrams",
+        "Cumulative frequency tables and curves",
+        "Median, quartiles, interquartile range from cumulative frequency",
+        "Box-and-whisker plots",
+        "Scatter diagrams, correlation, line of best fit"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High", "AO3": "High" },
+      "frequency": "Very High",
+      "difficulty": "Medium",
+      "risk": "High",
+      "risk_reason": "Histogram frequency density errors (plotting frequency instead of frequency density), incorrect median position on cumulative frequency, and misinterpreting box plots are consistent problem areas.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": []
+    },
+    {
+      "topic_id": "T14",
+      "topic_name": "Probability",
+      "subtopics": [
+        "Basic probability (single event)",
+        "Mutually exclusive events (P(A or B) = P(A) + P(B))",
+        "Independent events (P(A and B) = P(A) × P(B))",
+        "Sample space diagrams",
+        "Tree diagrams (with and without replacement)",
+        "Conditional probability",
+        "Combined events (AND/OR rules)",
+        "Relative frequency and experimental probability"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "Very High", "AO3": "Medium" },
+      "frequency": "Very High",
+      "difficulty": "Medium-High",
+      "risk": "Very High",
+      "risk_reason": "With replacement vs without replacement is the single most failed distinction in O-Level Mathematics across all Cambridge marking reports. Tree diagram branch probabilities are frequently miscalculated.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": []
+    },
+    {
+      "topic_id": "T15",
+      "topic_name": "Sets and Venn Diagrams",
+      "subtopics": [
+        "Set notation — listing elements, describing sets",
+        "Subsets, universal set, empty set",
+        "Union (∪) and intersection (∩)",
+        "Complement (A')",
+        "Venn diagrams with two sets",
+        "Venn diagrams with three sets",
+        "Shading and describing regions",
+        "Set problems using Venn diagrams"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High", "AO3": "Medium" },
+      "frequency": "High",
+      "difficulty": "Medium",
+      "risk": "Medium",
+      "risk_reason": "Three-set Venn diagrams with overlapping regions cause errors when students fill in intersection regions incorrectly. Notation errors (using ∩ when ∪ is required) are common.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": []
+    },
+    {
+      "topic_id": "T16",
+      "topic_name": "Coordinate Geometry",
+      "subtopics": [
+        "Midpoint of a line segment",
+        "Length/distance between two points",
+        "Gradient of a line",
+        "Equation of a straight line",
+        "Perpendicular bisector",
+        "Intersection of two lines"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High", "AO3": "Medium" },
+      "frequency": "High",
+      "difficulty": "Medium",
+      "risk": "Medium",
+      "risk_reason": "Students substitute gradient correctly but make substitution errors when finding the y-intercept. Perpendicular gradient (negative reciprocal) is frequently forgotten.",
+      "paper_appearance": ["P1", "P2"],
+      "tier": "Both",
+      "prerequisites": ["T02", "T05"]
+    },
+    {
+      "topic_id": "T17",
+      "topic_name": "Calculus (Differentiation)",
+      "subtopics": [
+        "Differentiation of polynomials (power rule)",
+        "Gradient of curve at a point",
+        "Stationary points — maximum and minimum",
+        "Second derivative test",
+        "Practical optimisation problems",
+        "Kinematics — velocity and acceleration from displacement"
+      ],
+      "ao_coverage": { "AO1": "High", "AO2": "High", "AO3": "High" },
+      "frequency": "Medium",
+      "difficulty": "High",
+      "risk": "High",
+      "risk_reason": "Students confuse gradient at a point with gradient of chord. Failing to verify nature of stationary point (max vs min) is the top mark-loss in calculus questions.",
+      "paper_appearance": ["P4"],
+      "tier": "Extended",
+      "prerequisites": ["T02", "T05"]
+    }
+  ]
+}

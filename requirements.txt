@@ -1,0 +1,6 @@
+supabase
+langchain
+langchain-openai
+langchain-community
+docx2txt
+python-dotenv

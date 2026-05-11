@@ -1,0 +1,1171 @@
+[
+  {
+    "id": "ECO-ER-001",
+    "title": "Economics 2281 Examiner KB — Overview and Navigation Guide",
+    "subject": "O-Level Economics",
+    "syllabus_code": "2281",
+    "source_sessions": ["June 2022", "November 2022", "June 2023"],
+    "chunk_type": "meta",
+    "content": {
+      "purpose": "This knowledge base distils examiner insights from three consecutive Cambridge O-Level Economics 2281 Principal Examiner Reports (June 2022, November 2022, June 2023). It is designed for use by the EduMeUp AI Tutor Bot to give students examiner-calibrated feedback, explain mark scheme logic, flag common errors, and guide structured responses to Paper 2 questions.",
+      "structure": {
+        "ECO-ER-001": "Overview and navigation",
+        "ECO-ER-002": "Paper structure, timing and exam strategy",
+        "ECO-ER-003": "Command words — examiner definitions and application",
+        "ECO-ER-004": "Section A compulsory question — strategy and source material use",
+        "ECO-ER-005": "Section B level descriptors — L1 to L4 guidance for (d) questions",
+        "ECO-ER-006": "Syllabus Section 1 — Basic economic problem (PPC, opportunity cost)",
+        "ECO-ER-007": "Syllabus Section 2 — Demand and supply (movements vs shifts, equilibrium)",
+        "ECO-ER-008": "Syllabus Section 2 — Elasticity (PED and PES)",
+        "ECO-ER-009": "Syllabus Section 2 — Market failure and mixed economy",
+        "ECO-ER-010": "Syllabus Section 3 — Money, banking and households",
+        "ECO-ER-011": "Syllabus Section 3 — Firms: costs, revenue, objectives",
+        "ECO-ER-012": "Syllabus Section 3 — Firms: growth, mergers, economies of scale",
+        "ECO-ER-013": "Syllabus Section 3 — Workers, wages, trade unions, specialisation",
+        "ECO-ER-014": "Syllabus Section 4 — Government macroeconomic aims and fiscal policy",
+        "ECO-ER-015": "Syllabus Section 4 — Monetary and supply-side policy",
+        "ECO-ER-016": "Syllabus Section 4 — Unemployment (causes, consequences, policies)",
+        "ECO-ER-017": "Syllabus Section 4 — Inflation and deflation",
+        "ECO-ER-018": "Syllabus Section 4 — Economic growth and recession",
+        "ECO-ER-019": "Syllabus Section 5 — Living standards, HDI, poverty, population",
+        "ECO-ER-020": "Syllabus Section 6 — International trade and protection",
+        "ECO-ER-021": "Syllabus Section 6 — Foreign exchange rates",
+        "ECO-ER-022": "Syllabus Section 6 — Balance of payments (current account)",
+        "ECO-ER-023": "Diagram drawing — examiner requirements and common errors",
+        "ECO-ER-024": "Recurring terminology confusions — examiner priority list"
+      },
+      "how_to_use": "Retrieve relevant chunk(s) by syllabus section or question type before generating tutor feedback. Always cross-reference ECO-ER-024 for terminology traps. For Paper 2 Section B (d) questions always load ECO-ER-005."
+    }
+  },
+
+  {
+    "id": "ECO-ER-002",
+    "title": "Paper Structure, Timing and Exam Strategy",
+    "subject": "O-Level Economics",
+    "syllabus_code": "2281",
+    "source_sessions": ["June 2022", "November 2022", "June 2023"],
+    "chunk_type": "exam_strategy",
+    "content": {
+      "paper_1": {
+        "format": "Multiple Choice, 45 minutes, 30 questions, 30 marks (30% of total)",
+        "coverage": "All six syllabus sections",
+        "AOs_tested": ["AO1 Knowledge and understanding", "AO2 Analysis"],
+        "calculator": "Permitted",
+        "examiner_advice": [
+          "Read each item very carefully before selecting an answer — many errors arise from hasty reading.",
+          "Numerical and diagrammatic questions require particular care with economic analysis.",
+          "Distinguish between similar-looking options (e.g. movement along a curve vs shift of a curve)."
+        ],
+        "mean_marks_observed": {
+          "June_2023_paper11": "18.6 out of 30",
+          "June_2023_paper12": "20.0 out of 30",
+          "June_2022": "Not stated — high pass rates on most questions"
+        }
+      },
+      "paper_2": {
+        "format": "Structured Questions, 2 hours 15 minutes, 90 marks (70% of total)",
+        "sections": {
+          "Section_A": "One compulsory question worth 30 marks — based on previously unseen source material. Candidates MUST refer to the source material.",
+          "Section_B": "Answer THREE questions from a choice of FOUR. Each question worth 20 marks, with four part-questions (a)(b)(c)(d)."
+        },
+        "AOs_tested": ["AO1 Knowledge and understanding", "AO2 Analysis", "AO3 Evaluation"],
+        "calculator": "Permitted in both sections",
+        "critical_strategy_points": [
+          "Do NOT answer all four Section B optional questions — this wastes time and reduces depth on three required questions.",
+          "Spend approximately 12 minutes on each (d) part — these carry the most marks.",
+          "Number every question clearly so the examiner can follow the script.",
+          "Do not cross out work unless replacing it — crossed-out work that scores well cannot be credited.",
+          "Leave gaps between question answers for clarity.",
+          "For Section A: every part question requires reference to source material. This is explicitly stated in the rubric.",
+          "For Section B: stimulus material gives context but answers may go beyond it — do not restrict to stimulus only.",
+          "Spend a few minutes at the start selecting which three Section B questions to answer — focus on (d) parts to decide."
+        ]
+      }
+    }
+  },
+
+  {
+    "id": "ECO-ER-003",
+    "title": "Command Words — Examiner Definitions and Application",
+    "subject": "O-Level Economics",
+    "syllabus_code": "2281",
+    "source_sessions": ["June 2022", "November 2022", "June 2023"],
+    "chunk_type": "command_words",
+    "content": {
+      "official_definitions": {
+        "Analyse": "Examine in detail to show meaning, identify elements and the relationship between them.",
+        "Calculate": "Work out from given facts, figures or information.",
+        "Define": "Give precise meaning.",
+        "Describe": "State the points of a topic / give characteristics and main features.",
+        "Discuss": "Write about issue(s) or topic(s) in depth in a structured way.",
+        "Explain": "Set out purposes or reasons / make the relationships between things evident / provide why and/or how and support with relevant evidence.",
+        "Give": "Produce an answer from a given source or recall/memory.",
+        "Identify": "Name/select/recognise.",
+        "State": "Express in clear terms."
+      },
+      "examiner_application_notes": [
+        {
+          "command": "Define",
+          "note": "Give a precise meaning only. A lengthier explanation is not needed and wastes time. Diagrams are not a definition — do not substitute a diagram for a definition.",
+          "example": "'Define production possibility curve' — state its meaning in words; do not draw it."
+        },
+        {
+          "command": "Identify",
+          "note": "Name or select only. Do not explain unless the question adds 'and explain'. Identifies earn one mark each.",
+          "example": "'Identify two substitutes for coal' — name them from the source; no explanation needed."
+        },
+        {
+          "command": "Explain",
+          "note": "Must include a reason or mechanism, not just a statement. 'Why and/or how' is essential. A correct identification without the explanation link will not earn full marks.",
+          "example": "'Explain why death rates vary between countries' — name a factor AND explain the mechanism (e.g. better healthcare → lower death rates)."
+        },
+        {
+          "command": "Analyse",
+          "note": "May not require a two-sided answer. Examines a relationship in depth. Identifying a factor scores less than explaining the chain of consequences.",
+          "example": "'Analyse the relationship between an increase in income tax and the rate of inflation' — trace the full chain (higher tax → lower disposable income → lower demand → lower demand-pull inflation)."
+        },
+        {
+          "command": "Discuss",
+          "note": "Requires both sides of an argument with depth on at least one side (Level 3). One-sided answers are capped at Level 2. 'It depends' conclusions earn credit only if supported by economic reasoning.",
+          "example": "'Discuss whether a government should encourage firms to merge' — arguments for AND against, with development."
+        },
+        {
+          "command": "Calculate",
+          "note": "Show the formula and working. Common errors include using wrong denominator in percentage calculations. Always check units (e.g. births per 1000, not per 100).",
+          "example": "Unemployment rate = (unemployed / labour force) × 100. Many candidates divided by total population instead of labour force."
+        }
+      ]
+    }
+  },
+
+  {
+    "id": "ECO-ER-004",
+    "title": "Section A Compulsory Question — Strategy and Source Material Use",
+    "subject": "O-Level Economics",
+    "syllabus_code": "2281",
+    "source_sessions": ["June 2022", "November 2022", "June 2023"],
+    "chunk_type": "section_A_strategy",
+    "content": {
+      "overview": "Section A is worth 30 marks and is compulsory. All part-questions require reference to previously unseen source material (text, tables, diagrams). This is explicitly required in the rubric — failure to use source material results in low or zero marks on many parts.",
+      "examiner_key_messages": [
+        "Every answer in Section A must draw on the source material. This is different from Section B where candidates may use other examples.",
+        "When asked to identify something from source material, only name items explicitly in the source — do not substitute your own examples (e.g. if source gives three substitutes, do not name a fourth).",
+        "When asked to analyse a table or figure, identify the expected relationship, provide at least two pieces of supporting evidence with data, and identify any exception.",
+        "Do not merely describe data — analyse the relationship (e.g. 'the higher the GDP per head, the higher the internet access percentage, as shown by Iceland having both the highest GDP per head and the highest internet access').",
+        "For calculation questions, use the correct formula. Show working. Many marks are lost through wrong denominators or misreading units."
+      ],
+      "data_analysis_structure": {
+        "step_1": "State the expected relationship (positive / negative / inverse).",
+        "step_2": "Provide two specific data points from the table/figure to support the relationship.",
+        "step_3": "Identify at least one exception (a country or data point that does not fit the pattern) and explain it.",
+        "common_error": "Candidates describe data row by row (e.g. 'Senegal has 4% car ownership') rather than identifying the trend across all rows."
+      },
+      "source_based_question_errors_by_session": {
+        "June_2023_Q1f": "Most candidates did not use Table 1.1 at all. They wrote generic answers without referencing any country in the table.",
+        "June_2023_Q1g": "Candidates focused too narrowly on one aspect (e.g. tax from coal) and ignored the broader range of data in the fact file.",
+        "June_2022_Q1f": "Many candidates described inflation and current account percentages without identifying the inverse relationship or the surplus/deficit status.",
+        "November_2022_Q1f": "Good improvement — most correctly identified the inverse relationship, provided two data points, and identified the exception."
+      },
+      "calculation_errors_by_session": {
+        "June_2023_Q1a": "Unemployment rate: many divided by total population (25.8m) instead of working population (14m), giving 2.17% instead of 4%.",
+        "June_2022_Q1a": "Birth rate calculation: candidates multiplied by 100 instead of dividing by 1000, giving 122,240 instead of 12,240.",
+        "November_2022_Q1a": "Percentage calculation: some gave 27,650 instead of 276,500 (decimal point error).",
+        "November_2022_paper23_Q1a": "PED calculation: many inverted the formula (put price change over quantity change instead of quantity over price)."
+      }
+    }
+  },
+
+  {
+    "id": "ECO-ER-005",
+    "title": "Section B Level Descriptors — L1 to L4 for (d) Questions",
+    "subject": "O-Level Economics",
+    "syllabus_code": "2281",
+    "source_sessions": ["June 2022", "November 2022", "June 2023"],
+    "chunk_type": "mark_scheme",
+    "content": {
+      "overview": "Section B (d) questions carry the most marks (typically 8 marks). They require 'Discuss' or extended evaluation. Examiners apply a four-level mark scheme. Understanding what separates each level is essential for targeted teaching.",
+      "level_descriptors": {
+        "Level_0": {
+          "marks": "0",
+          "description": "Nothing creditworthy. Answer is irrelevant, completely wrong, or blank.",
+          "example": "'No, because when rate of interest decrease, business in the country would also decrease which means the GDP would also decrease.' (November 2022 Q5d — incorrect reasoning, no creditworthy economics.)"
+        },
+        "Level_1": {
+          "marks": "1–2",
+          "description": "States relevant points but does not explain or develop them. May be one-sided or list points without economic reasoning.",
+          "example": "'Small firms are more likely to go out of business than large firms. Small firms are easier to manage than large firms.' — Points stated without explanation. (June 2023 Q4d)"
+        },
+        "Level_2": {
+          "marks": "3–5",
+          "description": "Two-sided answer but with limited depth on both sides. OR one side explored in reasonable depth. Uses some economic concepts but chains of reasoning are incomplete.",
+          "example_june2023": "Answer on economic growth and current account: correctly identifies that exports increase AD and GDP, and that MNCs bring income — but does not explain why consumers import more or why MNCs specifically affect the current account.",
+          "example_nov2022": "Fall in unemployment: 'more people employed → higher incomes → can buy more' — one side; 'more employment → higher demand → price rises (demand-pull inflation)' — other side. Both present but limited depth."
+        },
+        "Level_3": {
+          "marks": "6–7",
+          "description": "Strong on at least one side, at least limited on the other. Uses relevant economic concepts and terminology. Develops points with clear chains of reasoning. Avoids simple reverse-reasoning.",
+          "example_june2023": "Q3d on unemployment: explains demand-pull inflation from government training spending; notes conflict between aims; explains frictional unemployment is natural; notes opportunity cost of spending. Strong one side, adequate the other.",
+          "example_nov2022": "Q5d on interest rate decrease: explains firms borrowing → investment → GDP increase; consumers borrowing → spending → GDP; then notes borrowing for imports reduces net exports component — both sides with depth."
+        },
+        "Level_4": {
+          "marks": "8",
+          "description": "Strong on both sides. Comprehensive use of economic analysis. Shows understanding of uncertainty and conditionality (e.g. 'it depends on price elasticity of demand'). Logical structure with a justified conclusion.",
+          "example_nov2022_Q5d": "On decrease in interest rates: explains investment component of GDP via lower borrowing cost; consumers spending rising; savings discouraged → more spending; THEN notes imports may rise reducing net exports; savings fall → less bank lending available; low confidence may prevent response. Concludes with a reasoned position.",
+          "example_jun2022_Q4d": "On birth rate fall: distinguishes short-run vs long-run effects; notes dependency ratio; considers immigration as offsetting factor; discusses optimum population concept; concludes conditionally."
+        }
+      },
+      "key_examiner_warnings": [
+        "Simple reverse reasoning is NOT Level 3 — e.g. 'advantages of merger: lower costs; disadvantages: higher costs' is not two-sided analysis.",
+        "Stating consequences without explaining why they occur does not go beyond Level 1.",
+        "Answering a different question (e.g. writing about BOP when asked about budget deficit) scores zero for those points even if economically correct.",
+        "Spending too long on (a) or (b) parts means insufficient time for (d) — candidates must pace themselves."
+      ]
+    }
+  },
+
+  {
+    "id": "ECO-ER-006",
+    "title": "Syllabus Section 1 — Basic Economic Problem: PPC and Opportunity Cost",
+    "subject": "O-Level Economics",
+    "syllabus_code": "2281",
+    "syllabus_reference": ["1.1", "1.2", "1.3", "1.4"],
+    "source_sessions": ["June 2022", "November 2022", "June 2023"],
+    "chunk_type": "topic_examiner_guidance",
+    "content": {
+      "PPC_diagrams": {
+        "examiner_requirements": [
+          "Candidates must know how to draw, label and interpret a PPC accurately.",
+          "A point inside the PPC means resources are not fully used AND output is lower than potentially achievable — both components must be stated for full marks.",
+          "A point on the PPC means resources are fully employed AND output is at maximum potential — both components required.",
+          "A point beyond the PPC is unattainable with current resources.",
+          "Shifts of the PPC: caused by changes in the quantity or quality of factors of production, advances in technology, or changes in investment — NOT by changes in consumer preferences or by using previously idle resources (the latter moves the economy toward the PPC, not beyond it)."
+        ],
+        "common_errors": [
+          "Stating a point inside a PPC means 'shortage of natural resources' — incorrect; it means underemployment of existing resources.",
+          "Confusing a movement along (toward) the PPC with a rightward shift of the PPC.",
+          "Drawing a PPC to answer a question that asked for a written explanation — a diagram without a definition is not a definition.",
+          "Stating bad weather causes a PPC to shift — incorrect; bad weather affects actual output (movement inside the PPC) not productive capacity (the PPC boundary itself).",
+          "June 2022 Paper12 Q3: 31% correct — many said consumer preference changes shift the PPC (wrong) or that using idle resources moves the economy beyond the PPC (wrong).",
+          "June 2022 Paper11 Q21: 31% correct — many chose option B which shows a different economy at full employment rather than the correct option A showing underemployed labour."
+        ],
+        "teaching_implication": "Drill the three distinct concepts: inside = inefficient (underemployed resources + output below potential); on = efficient (fully employed + maximum output); shift = permanent change in productive capacity from factor changes."
+      },
+      "opportunity_cost": {
+        "examiner_requirements": [
+          "Must state the next best alternative foregone, not just 'the cost of a decision'.",
+          "Application to consumers, workers, producers and governments all required.",
+          "For PPC questions: movements along the PPC show opportunity cost — producing more of one good requires giving up some of the other."
+        ],
+        "common_errors": [
+          "November 2022 paper23 Q2b: Candidates explained opportunity cost correctly but did not apply it to apple farming — they did not name an alternative crop or explain why the choice depended on relative costs, revenue and profit.",
+          "June 2023 Q5a: Most knew saving is the opportunity cost of spending. But many said the opportunity cost of Chinese firms exporting is importing — incorrect; it is selling on the home market."
+        ]
+      },
+      "factors_of_production": {
+        "examiner_requirements": [
+          "Define land, labour, capital and enterprise with examples of each.",
+          "Know the rewards: rent (land), wages (labour), interest (capital), profit (enterprise).",
+          "Know causes of changes in quantity and quality of each factor."
+        ],
+        "common_errors": [
+          "June 2023 Q3b: Candidates wrote about causes of changes in the use of land rather than changes in its quantity or quality. Many wrote about the discovery of new natural resources and use of fertilisers — these are acceptable; general statements about 'use of land' are not."
+        ]
+      }
+    }
+  },
+
+  {
+    "id": "ECO-ER-007",
+    "title": "Syllabus Section 2 — Demand and Supply: Movements vs Shifts, Equilibrium",
+    "subject": "O-Level Economics",
+    "syllabus_code": "2281",
+    "syllabus_reference": ["2.2", "2.3", "2.4", "2.5", "2.6"],
+    "source_sessions": ["June 2022", "November 2022", "June 2023"],
+    "chunk_type": "topic_examiner_guidance",
+    "content": {
+      "movements_vs_shifts": {
+        "rule": "A change in the price of the good itself causes a MOVEMENT along the curve (extension or contraction). A change in any other factor (income, price of related goods, tastes, etc.) causes a SHIFT of the curve (increase or decrease in demand/supply).",
+        "examiner_language": "Use precise terminology: 'extension' or 'contraction' for movements; 'increase' or 'decrease' for shifts.",
+        "critical_MCQ_errors": [
+          "June 2023 Paper11 Q5 (34% correct): Many chose option D — confused a shift of demand with a movement. An increase in demand = outward shift, not a movement.",
+          "June 2023 Paper11 Q9 (29% correct): An increase in consumers' incomes → outward shift of demand curve AND movement along supply curve. Many chose option D (farm workers' wages rise) which shifts the supply curve — this is NOT a movement along supply.",
+          "June 2022 Paper12 Q6 (33% correct): A decrease in the price of a complementary good → shift of demand curve for the original good (more complements demanded → more of original demanded), NOT a movement along its curve.",
+          "November 2022 Paper12 Q6 (39% correct): At price P with quantity demanded Q2 but quantity supplied Q1 — this shows a shortage (demand exceeds supply). Candidates confused which diagram showed shortage vs surplus."
+        ]
+      },
+      "equilibrium_and_disequilibrium": {
+        "examiner_requirements": [
+          "Draw and interpret demand and supply schedules and curves to establish equilibrium price and quantity.",
+          "Identify and show shortages (demand > supply) and surpluses (supply > demand) at disequilibrium prices.",
+          "Distinguish between a market reaching a new equilibrium vs a market in disequilibrium."
+        ],
+        "common_errors": [
+          "November 2022 Paper13 Q8 (33% correct): When market forces operate, the market comes to an equilibrium — even under market failure this is an equilibrium (though not the social optimum). Many chose 'disequilibrium' which is incorrect.",
+          "November 2022 paper23 Q2a: Weak answers defined disequilibrium as 'prices and quantities keep changing' — correct answer is excess demand OR excess supply (shortage or surplus)."
+        ]
+      },
+      "maximum_and_minimum_prices": {
+        "examiner_requirements": [
+          "Maximum price: must be set BELOW equilibrium to create a shortage (excess demand). Draw the gap between demand and supply at the maximum price.",
+          "Minimum price: must be set ABOVE equilibrium to create a surplus (excess supply)."
+        ],
+        "common_errors": [
+          "June 2023 Q1e: Most candidates drew demand and supply correctly but then shifted the supply or demand curve rather than drawing a horizontal price ceiling below equilibrium. Only a few correctly showed the surplus demand (gap between D and S at the maximum price).",
+          "November 2022 paper22 Q1h: Candidates confused minimum price (floor above equilibrium) with maximum price (ceiling below equilibrium) — a recurring issue across multiple sessions."
+        ]
+      },
+      "price_changes": {
+        "examiner_requirements": [
+          "Use demand and supply diagrams to illustrate causes and consequences of price changes.",
+          "Link changing market conditions to shifts in D or S and show new equilibrium."
+        ],
+        "common_errors": [
+          "June 2023 Paper11 Q9: Candidates who chose the wrong option confused which curve shifts when conditions of demand change vs conditions of supply change."
+        ]
+      }
+    }
+  },
+
+  {
+    "id": "ECO-ER-008",
+    "title": "Syllabus Section 2 — Elasticity: PED and PES",
+    "subject": "O-Level Economics",
+    "syllabus_code": "2281",
+    "syllabus_reference": ["2.7", "2.8"],
+    "source_sessions": ["June 2022", "November 2022", "June 2023"],
+    "chunk_type": "topic_examiner_guidance",
+    "content": {
+      "PED": {
+        "formula": "PED = % change in quantity demanded ÷ % change in price",
+        "examiner_requirements": [
+          "Calculate PED using the formula and interpret the result (elastic > 1, inelastic < 1, unit elastic = 1).",
+          "Link PED to total revenue/spending: elastic demand → price increase reduces revenue; inelastic → price increase raises revenue.",
+          "Know key determinants: availability of substitutes, proportion of income, necessity vs luxury, time period, habit/addiction."
+        ],
+        "common_errors": [
+          "November 2022 paper23 Q1a: Many inverted the formula — put price change in numerator over quantity change in denominator. Correct answer was 0.16; many gave '16%' (forgot to treat as a ratio not a percentage).",
+          "June 2023 Q4c: Strong analysis of milk price rise on soft drinks revenue required PED — most candidates identified the substitute relationship and rising soft drink revenue, but strong analysis of milk revenue impact required PED application, which most missed.",
+          "November 2022 paper22 Q4a: Candidates wrote about what elasticity is rather than what DETERMINES it. Common wrong answers: 'wants and needs' (too vague), factors affecting elasticity of supply (wrong concept).",
+          "November 2022 paper23 Q4a: Many answers described price elasticity rather than naming its determinants."
+        ],
+        "teaching_implication": "Students must distinguish between the formula application, the determinants, the revenue relationship, and the decision-making implications — four distinct knowledge points that examiners test separately."
+      },
+      "PES": {
+        "formula": "PES = % change in quantity supplied ÷ % change in price",
+        "examiner_requirements": [
+          "Calculate PES and interpret the result.",
+          "Know determinants of PES: time period (short-run vs long-run), storability of product, spare capacity, mobility of factors, ease of entering the industry.",
+          "State whether the determinant makes supply more elastic or more inelastic — identification alone is not enough."
+        ],
+        "common_errors": [
+          "June 2023 Q1d: Candidates correctly identified storage and construction of new mine as PES influences but FAILED to state that these made supply more or less elastic. Not completing the development step cost marks significantly.",
+          "November 2022 Paper13 Q7 (34% correct): Question asked about a factor influencing PES — most wrong options given by candidates were PED determinants (substitutes, proportion of income, etc.).",
+          "November 2022 paper23 Q4a: Answers about PED determinants were given for a PES question."
+        ],
+        "teaching_implication": "Explicitly train students to distinguish PED determinants from PES determinants. Drill the completion step: 'This makes supply more [elastic/inelastic] because...'"
+      }
+    }
+  },
+
+  {
+    "id": "ECO-ER-009",
+    "title": "Syllabus Section 2 — Market Failure and Mixed Economy",
+    "subject": "O-Level Economics",
+    "syllabus_code": "2281",
+    "syllabus_reference": ["2.9", "2.10", "2.11"],
+    "source_sessions": ["June 2022", "November 2022", "June 2023"],
+    "chunk_type": "topic_examiner_guidance",
+    "content": {
+      "public_goods": {
+        "definition": "Non-rival (use by one person does not reduce availability to others) and non-excludable (cannot prevent anyone from consuming it) — private sector will not provide because it cannot charge a price.",
+        "examples": ["National defence", "Street lighting", "Flood defences"],
+        "NOT_public_goods": ["Education", "Healthcare", "Roads — these are merit goods or publicly-provided goods"],
+        "common_errors": [
+          "June 2023 Q4b: Most candidates explained merit goods correctly but very few correctly explained public goods. Common wrong answers: 'goods provided by the government' (too vague); describing free goods; examples of public services (education, healthcare) rather than true public goods.",
+          "November 2022 Paper13 Q23 (28% correct): Many chose option A — 'public goods are always used by everyone' — this is incorrect. Public goods CAN be used by everyone but need not be used by everyone.",
+          "November 2022 paper22 Q4b: Many confused public goods with merit goods and free goods; most answers showed awareness that public goods would not generate profit but lacked the non-rival/non-excludable characteristics.",
+          "June 2022 Paper12 Q16 (33% correct): Candidates added health and education as government spending on public goods — incorrect. Only law and order and defence are true public goods in this list.",
+          "November 2022 paper23 Q2d: Many candidates confused a competitive market with a market economic system and incorrectly said competition means lack of public and merit goods."
+        ]
+      },
+      "merit_and_demerit_goods": {
+        "examiner_requirements": [
+          "Merit good: beneficial to consumer and society, but under-consumed because individuals underestimate benefits — government should encourage consumption.",
+          "Demerit good: harmful, over-consumed because individuals underestimate costs — government should discourage consumption.",
+          "Policy responses: taxes on demerit goods (explain mechanism: higher price → less affordable → lower quantity demanded); subsidies on merit goods; government provision; regulation; advertising campaigns."
+        ],
+        "common_errors": [
+          "June 2022 Q3b: Some candidates said 'give subsidies to merit goods as an alternative to demerit goods' — incorrect reasoning; merit goods and demerit goods are not necessarily substitutes for each other.",
+          "June 2023 Q2b: Strong performance — most correctly explained that improved education reduces cigarette demand (demerit) and raises fruit demand (merit). Common omission: forgetting to state that demand for cigarettes FALLS."
+        ]
+      },
+      "government_intervention": {
+        "examiner_requirements": [
+          "Draw and interpret diagrams for: maximum price, minimum price, indirect taxation, subsidies.",
+          "Know effects of: regulation, privatisation/nationalisation, direct provision.",
+          "Evaluate effectiveness of intervention."
+        ],
+        "common_errors": [
+          "June 2023 Q1e: Candidates drew a new lower equilibrium instead of a price ceiling with excess demand shown — confusing a price ceiling with a demand/supply shift.",
+          "June 2022 Q4d: Many candidates incorrectly described supply-side policies; wrote about fiscal and monetary policies instead. Supply-side specifically includes education/training, labour market reform, lower direct taxes, deregulation, privatisation."
+        ]
+      },
+      "market_economy_system": {
+        "examiner_requirements": [
+          "Market economy: private sector, price mechanism, little government intervention.",
+          "Advantages: allocative efficiency, profit motive drives innovation, consumer sovereignty.",
+          "Disadvantages: market failure — under-provision of public and merit goods, over-provision of demerit goods, monopoly abuse, inequality."
+        ],
+        "common_errors": [
+          "June 2022 Q5d: Many candidates included government intervention when discussing a market economic system — by definition, a market economy has little government intervention.",
+          "June 2023 Q2d: A small number confused a market economy with a mixed or planned economy."
+        ]
+      }
+    }
+  },
+
+  {
+    "id": "ECO-ER-010",
+    "title": "Syllabus Section 3 — Money, Banking and Households",
+    "subject": "O-Level Economics",
+    "syllabus_code": "2281",
+    "syllabus_reference": ["3.1", "3.2"],
+    "source_sessions": ["June 2022", "November 2022", "June 2023"],
+    "chunk_type": "topic_examiner_guidance",
+    "content": {
+      "money": {
+        "forms": ["Notes and coins (cash)", "Bank deposits", "Digital/electronic money"],
+        "functions": ["Medium of exchange", "Store of value", "Unit of account / measure of value", "Standard of deferred payment"],
+        "characteristics": ["Acceptable", "Durable", "Divisible", "Portable", "Scarce", "Homogeneous"],
+        "common_errors": [
+          "June 2023 Q2a: Many candidates knew 'medium of exchange' or 'measure of value' but used imprecise language (e.g. 'means of exchange'). Some gave characteristics (portable) rather than functions. Some gave a function and a characteristic as two functions.",
+          "June 2022 Q2a: Many candidates identified ways of transferring money (e.g. cheques) rather than forms of money."
+        ]
+      },
+      "banking": {
+        "central_bank_functions": ["Acts as banker to the government", "Issues banknotes", "Operates monetary policy", "Acts as lender of last resort", "Regulates commercial banks"],
+        "commercial_bank_functions": ["Accepts deposits", "Makes loans to households and firms", "Facilitates payments"],
+        "common_errors": [
+          "June 2022 Q2b: Many confused central bank functions with commercial bank functions — stated 'providing loans to households and firms' as a central bank function.",
+          "November 2022 paper22 Q1c: Most correctly identified a horizontal merger between two commercial banks (same sector, tertiary, same service). Good performance on this point."
+        ]
+      },
+      "households_spending_saving_borrowing": {
+        "influences": {
+          "income": "Higher income → more spending capacity",
+          "rate_of_interest": "Higher interest → more incentive to save, more expensive to borrow → less borrowing and spending",
+          "confidence": "Higher confidence in future income → more spending, less saving"
+        },
+        "common_errors": [
+          "June 2022 Q2a: Some candidates thought an increase in savings was a disadvantage of lower income tax — incorrect; ability to save should be seen as positive.",
+          "June 2023 Q5a: Most knew saving is the opportunity cost of spending — well answered."
+        ]
+      }
+    }
+  },
+
+  {
+    "id": "ECO-ER-011",
+    "title": "Syllabus Section 3 — Firms: Costs, Revenue and Objectives",
+    "subject": "O-Level Economics",
+    "syllabus_code": "2281",
+    "syllabus_reference": ["3.7"],
+    "source_sessions": ["June 2022", "November 2022", "June 2023"],
+    "chunk_type": "topic_examiner_guidance",
+    "content": {
+      "costs": {
+        "definitions": {
+          "FC": "Fixed cost — does not change with output (e.g. rent, insurance)",
+          "VC": "Variable cost — changes with output (e.g. raw materials, piece-rate wages)",
+          "TC": "Total cost = FC + VC",
+          "AFC": "Average fixed cost = FC ÷ output",
+          "AVC": "Average variable cost = VC ÷ output",
+          "ATC": "Average total cost = TC ÷ output (Note: marginal cost NOT required)"
+        },
+        "diagram_reading_technique": "At zero output, TC = FC (the intercept). VC = TC − FC. AVC = VC ÷ units produced.",
+        "common_errors": [
+          "June 2023 Paper11 Q15 (33% correct): Total cost at 10 units = $50; TC at zero output = $10 (this is FC). VC = $50 − $10 = $40. AVC = $40 ÷ 10 = $4. Many chose option B (ATC = $5) or option C (total VC = $40) rather than AVC.",
+          "June 2022 Paper11 Q7 (49% correct) and Paper12 Q9 (30% correct): Both asked about a cost diagram. Fixed cost = horizontal line (RS). Variable cost without fixed cost starts at zero (line from O to Q). At output S, VC = QS. Many chose PS (total cost) or PQ (fixed cost).",
+          "June 2022 Paper22: High proportion confused productivity and production in cost analysis — production can rise without productivity rising (if more labour is added)."
+        ]
+      },
+      "revenue": {
+        "definitions": {
+          "TR": "Total revenue = price × quantity sold",
+          "AR": "Average revenue = TR ÷ quantity sold = price (Note: marginal revenue NOT required)"
+        },
+        "common_errors": [
+          "June 2022 Paper22 Q5d: Some stated higher output increases profits without considering what happens to costs. Must compare impact on both TR and TC. Higher output may lower ATC via economies of scale, but TC will always rise with output."
+        ]
+      },
+      "objectives_of_firms": {
+        "list": ["Profit maximisation", "Growth / sales maximisation", "Survival", "Social welfare / corporate social responsibility"],
+        "common_errors": [
+          "June 2023 Q3a: Most popular answers were profit maximisation and growth — well answered."
+        ]
+      }
+    }
+  },
+
+  {
+    "id": "ECO-ER-012",
+    "title": "Syllabus Section 3 — Firms: Growth, Mergers and Economies of Scale",
+    "subject": "O-Level Economics",
+    "syllabus_code": "2281",
+    "syllabus_reference": ["3.5", "3.8"],
+    "source_sessions": ["June 2022", "November 2022", "June 2023"],
+    "chunk_type": "topic_examiner_guidance",
+    "content": {
+      "types_of_merger": {
+        "horizontal": "Two firms in the same industry and stage of production merge.",
+        "vertical": "Firms at different stages of the same production chain merge.",
+        "conglomerate": "Firms in different industries merge.",
+        "common_errors": [
+          "November 2022 paper23 Q4b: Many described the merger process rather than explaining the advantages — description is not credited. Common wrong answer: a horizontal merger results in a wider range of goods — incorrect for horizontal mergers.",
+          "June 2023 Q5d: Some candidates spent too long explaining types of merger without linking to why governments would encourage them. The question asked about government rationale — link to macroeconomic benefits (exports, tax revenue, international competitiveness) required.",
+          "November 2022 paper22 Q2b: Some wrote about why firms like higher prices rather than how a merger results in higher prices. Key mechanism: merger → greater market power → less competition → ability to raise prices."
+        ]
+      },
+      "economies_of_scale": {
+        "internal_economies": {
+          "Technical": "Large-scale machinery and specialised equipment used more efficiently.",
+          "Managerial": "Employment of specialist managers improves efficiency.",
+          "Financial": "Access to cheaper loans.",
+          "Purchasing": "Bulk buying at discount.",
+          "Marketing": "Spreading advertising costs over larger output.",
+          "Risk-bearing": "Diversification reduces risk."
+        },
+        "external_economies": "Benefits to all firms in an industry as the industry grows (e.g. skilled labour pool, specialist suppliers).",
+        "diseconomies_of_scale": "Average costs rise as firm grows too large — communication problems, coordination difficulties, worker demotivation.",
+        "common_errors": [
+          "June 2023 Paper11 Q16 (41% correct): All factors of production doubled (long run). Output did NOT double — this represents diseconomies of scale. Many chose economies of scale incorrectly.",
+          "June 2023 Q1c: Candidates could identify technical and managerial economies from source material but could not name the specific economy — e.g. 'use of specialist staff' identified but 'managerial economy' not stated.",
+          "November 2022 paper22 Q1d: Good answers linked large size to market power and skilled staff to high prices. Weak answers just stated 'it's large therefore expensive' without mechanism."
+        ]
+      },
+      "small_firms": {
+        "advantages": "Personal service, niche markets, flexibility, owner motivation, lower overheads.",
+        "disadvantages": "Limited access to finance, no economies of scale, vulnerability to competition.",
+        "reasons_for_survival": "Personal service, local monopoly, subcontracting to large firms, niche market."
+      },
+      "market_structure": {
+        "competitive_markets": "Many firms → lower prices, more choice, better quality, lower profits for firms.",
+        "monopoly": "One dominant firm → potential for higher prices, reduced choice, but possible investment and economies of scale.",
+        "note": "Diagrams for monopoly and perfect competition are NOT required at O-Level."
+      }
+    }
+  },
+
+  {
+    "id": "ECO-ER-013",
+    "title": "Syllabus Section 3 — Workers, Wages, Trade Unions and Specialisation",
+    "subject": "O-Level Economics",
+    "syllabus_code": "2281",
+    "syllabus_reference": ["3.3", "3.4"],
+    "source_sessions": ["June 2022", "November 2022", "June 2023"],
+    "chunk_type": "topic_examiner_guidance",
+    "content": {
+      "wage_determination": {
+        "factors": ["Demand for labour (derived from demand for product)", "Supply of labour (number qualified and willing to work)", "Relative bargaining power", "Government policy (minimum wage)"],
+        "labour_market_diagram": "Demand and supply of labour; equilibrium wage rate. Shift of demand curve (if demand for product changes); shift of supply curve (if number of workers changes).",
+        "common_errors": [
+          "November 2022 paper22 Q3: Key issue was explaining why wages of ALL teachers rise (not just specialists). Must consider demand for and supply of teachers generally, plus trade union power.",
+          "November 2022 paper22 Q3d: Students who did well discussed how specialisation increases qualifications → higher demand from schools → higher wages. Weaker answers just stated 'specialised = more money' without mechanism.",
+          "June 2023 Q5b: Analysing top sportspeople's earnings — many noted years of training required but did not link this to LOW SUPPLY of top sportspeople, which explains high wages."
+        ]
+      },
+      "reasons_for_differences_in_earnings": {
+        "factors": [
+          "Skill level — more skilled workers are in shorter supply and earn more",
+          "Sector — primary/secondary/tertiary",
+          "Gender discrimination",
+          "Public/private sector",
+          "Trade union strength",
+          "Productivity",
+          "Danger or unpleasantness of job"
+        ],
+        "common_errors": [
+          "June 2022 Q3d: Weakest answers were one-sided (only explaining why tertiary workers earn more) or reversed the argument. Strong answers gave reasons why primary sector workers might earn MORE (danger, oil/mining, high commodity prices). Some confused primary sector with secondary sector.",
+          "June 2022 Q5b: Many thought higher income simply means 'working faster' or 'greater job satisfaction' — missed the link to labour mobility (geographical and occupational)."
+        ]
+      },
+      "trade_unions": {
+        "definition": "An organisation of workers that represents members in pay negotiations and working condition disputes.",
+        "role": ["Collective bargaining on wages, hours and conditions", "Protecting employment (job security)", "Influencing government policy"],
+        "factors_affecting_strength": ["Proportion of workforce unionised", "Profitability of firm", "Availability of substitute labour", "Government legislation"],
+        "advantages_disadvantages": {
+          "for_workers": "Higher wages, better conditions, job security",
+          "for_firms": "Reduced labour turnover, structured negotiations",
+          "disadvantages": "Higher labour costs for firms, possible industrial action, potential unemployment if wages pushed above equilibrium"
+        },
+        "common_errors": [
+          "November 2022 paper12 Q22 (23% correct): An increase in trade union power → demand for wage increases → increased spending → higher prices. Many chose options relating to unemployment or lower prices.",
+          "November 2022 paper13 Q13 (32% correct): A rise in income tax rates alone does not necessarily reduce real income (wages may also have risen, or prices may have fallen). The only factor that MUST cause a fall in real income is if wages rise by less than the rise in prices. Many chose income tax rise as the definitive cause."
+        ]
+      },
+      "division_of_labour_specialisation": {
+        "advantages": ["Higher productivity", "Better quality from practice", "Economies of scale"],
+        "disadvantages": ["Boredom and demotivation", "Structural unemployment if skill becomes obsolete", "Over-dependence on one product/market"],
+        "common_errors": [
+          "June 2023 Q2b: Well answered when applied to education and cigarettes — most correctly traced the mechanism.",
+          "November 2022 paper22 Q2c: Most wrote about wages of specialised teachers; fewer addressed why ALL teachers' wages may rise (general shift in demand for teachers or supply reduction)."
+        ]
+      }
+    }
+  },
+
+  {
+    "id": "ECO-ER-014",
+    "title": "Syllabus Section 4 — Government Macroeconomic Aims and Fiscal Policy",
+    "subject": "O-Level Economics",
+    "syllabus_code": "2281",
+    "syllabus_reference": ["4.1", "4.2", "4.3"],
+    "source_sessions": ["June 2022", "November 2022", "June 2023"],
+    "chunk_type": "topic_examiner_guidance",
+    "content": {
+      "macroeconomic_aims": {
+        "list": [
+          "Economic growth (rising real GDP)",
+          "Full employment / low unemployment",
+          "Stable prices / low inflation",
+          "Balance of payments stability",
+          "Redistribution of income (reduced inequality)"
+        ],
+        "conflicts": [
+          "Full employment vs stable prices: policies to reduce unemployment (e.g. lower interest rates) may cause demand-pull inflation.",
+          "Economic growth vs BOP stability: faster growth increases incomes → more spending on imports → BOP deficit widens.",
+          "Full employment vs BOP: measures to increase employment increase demand for imports."
+        ]
+      },
+      "fiscal_policy": {
+        "definition": "Government policy involving changes in government spending and taxation to influence aggregate demand.",
+        "expansionary": "Increase spending or cut taxes → budget deficit → stimulates demand",
+        "contractionary": "Cut spending or raise taxes → budget surplus → reduces demand",
+        "budget_calculation": "Budget balance = tax revenue − government expenditure. Deficit = spending > revenue; surplus = revenue > spending.",
+        "tax_classification": {
+          "direct": "Levied on income or profit (e.g. income tax, corporation tax) — paid directly to government",
+          "indirect": "Levied on goods and services (e.g. VAT, sales tax, excise duty) — passed on to consumer in price",
+          "progressive": "Higher income → higher tax rate (income tax in most countries)",
+          "regressive": "Higher income → lower proportion paid in tax (most indirect taxes)",
+          "proportional": "Same percentage of income paid at all income levels"
+        },
+        "common_errors": [
+          "June 2023 Paper12 Q17 (36% correct): Increasing indirect taxes → increased government revenue → reduces budget deficit. Many chose option D (reduces inflation) — incorrect; higher indirect taxes are likely to RAISE prices.",
+          "June 2023 Q2c: Many wrote about consequences of tax increase rather than causes of increased tax revenue. Causes include: higher employment → more income tax; higher consumer spending → more VAT; higher profits → more corporation tax; more imports → more tariff revenue.",
+          "June 2022 Paper21: Candidates confused income tax (direct) with taxes on goods (indirect). Income tax rise → lower disposable income → lower demand → lower demand-pull inflation. This is not the same as an indirect tax rise.",
+          "November 2022 paper22 Q1e: Some candidates confused government budget with current account of BOP — a persistent and critical confusion (see ECO-ER-024).",
+          "November 2022 paper22 Q3b: Key distinction between progressive (rate rises with income) and proportional (rate stays the same) tax was frequently confused."
+        ]
+      }
+    }
+  },
+
+  {
+    "id": "ECO-ER-015",
+    "title": "Syllabus Section 4 — Monetary Policy and Supply-Side Policy",
+    "subject": "O-Level Economics",
+    "syllabus_code": "2281",
+    "syllabus_reference": ["4.4", "4.5"],
+    "source_sessions": ["June 2022", "November 2022", "June 2023"],
+    "chunk_type": "topic_examiner_guidance",
+    "content": {
+      "monetary_policy": {
+        "definition": "Government/central bank policy involving changes in interest rates, money supply and/or foreign exchange rates to influence the economy.",
+        "measures": ["Change in interest rates (most common)", "Change in money supply", "Foreign exchange rate management"],
+        "NOT_monetary_policy": "Changes in government spending and taxation — these are FISCAL policy",
+        "interest_rate_mechanism": {
+          "decrease": "Lower interest rates → cheaper borrowing → more investment by firms + more consumer borrowing and spending → GDP rises. ALSO: saving less attractive → more spending. BUT: may increase spending on imports → reduces net exports; low confidence may prevent firms and consumers from responding.",
+          "increase": "Higher interest rates → more expensive borrowing → less investment + less consumer spending → lower demand-pull inflation. May attract foreign capital → higher exchange rate → cheaper imports."
+        },
+        "common_errors": [
+          "June 2023 Paper11 Q18 (36% correct): Question asked for TWO monetary policy measures to increase employment. Only option B has two genuine monetary policy examples. Candidates confused fiscal and monetary measures — a common and significant error.",
+          "November 2022 paper12 Q18 (28% correct): Question asked what would NOT be a consequence of a reduction in interest rates. A reduction in interest rates increases borrowing/spending → likely causes price RISES, so it would NOT cause a reduction in inflation (option C). Many candidates missed the 'not' in the question.",
+          "November 2022 paper23 Q5d (Level 0 example): 'When rate of interest decrease, business decreases' — completely wrong direction of effect.",
+          "November 2022 paper22 Q5d: Strong Level 4 answer demonstrated: lower interest → firm borrowing → investment → GDP rise; consumer loans → spending → GDP; BUT also noted imports rise → net exports fall; AND noted savings fall → less bank lending available; AND noted low confidence prevents response. All dimensions covered."
+        ]
+      },
+      "supply_side_policy": {
+        "definition": "Government policies aimed at increasing the productive capacity and efficiency of the economy.",
+        "measures": [
+          "Education and training (increase human capital)",
+          "Labour market reforms (increase flexibility)",
+          "Lower direct taxes (increase incentive to work and invest)",
+          "Deregulation (reduce barriers to entry)",
+          "Privatisation (improve efficiency through competition)",
+          "Subsidies to encourage investment"
+        ],
+        "common_errors": [
+          "June 2022 Q4d: Many wrote about fiscal or monetary policies rather than supply-side policies. Supply-side policies are specifically about increasing the SUPPLY side of the economy — productive capacity, not short-term demand.",
+          "June 2023 Paper11 Q20 (45% correct): Increased government spending on education when economy already at full employment. Short run: extra spending on full-employment economy → demand-pull inflation (NOT lower inflation). Long run: more skilled labour → more productive → supply increases → lower inflationary pressure. The question asked about LOWER inflation — many chose option C (likely inflation increases) instead of option B (unlikely short-run, likely long-run)."
+        ]
+      }
+    }
+  },
+
+  {
+    "id": "ECO-ER-016",
+    "title": "Syllabus Section 4 — Unemployment: Causes, Consequences and Policies",
+    "subject": "O-Level Economics",
+    "syllabus_code": "2281",
+    "syllabus_reference": ["4.7"],
+    "source_sessions": ["June 2022", "November 2022", "June 2023"],
+    "chunk_type": "topic_examiner_guidance",
+    "content": {
+      "definition_and_measurement": {
+        "unemployment_rate_formula": "Unemployment rate (%) = (number unemployed ÷ labour force) × 100",
+        "labour_force": "Those employed PLUS those actively seeking employment (NOT total population)",
+        "methods": ["Claimant count (those claiming unemployment benefit)", "Labour force survey (ILO definition — actively seeking work)"],
+        "common_errors": [
+          "June 2023 Q1a: Most common error was dividing by TOTAL POPULATION (25.8m) instead of WORKING POPULATION / LABOUR FORCE (14m) → answer of 2.17% instead of 4%.",
+          "June 2022 Paper22: Candidates confused the labour force with those in employment — the unemployed ARE part of the labour force (they are seeking work)."
+        ]
+      },
+      "types_of_unemployment": {
+        "frictional": "Short-term unemployment between jobs — natural and unavoidable; not a major concern.",
+        "structural": "Long-term unemployment caused by a mismatch between workers' skills and available jobs (e.g. decline of an industry).",
+        "cyclical": "Caused by a fall in aggregate demand during a recession."
+      },
+      "causes_of_changes_in_labour_force": {
+        "valid_causes": ["Higher birth rate (long-run effect)", "Immigration of workers", "Rise in retirement age", "Fall in school leaving age", "More women entering workforce"],
+        "common_errors": [
+          "June 2023 Q3b: Candidates stated 'people getting a job who were previously unemployed' increases the labour force — incorrect; the unemployed are already IN the labour force (they are seeking work).",
+          "June 2023 Q3b: 'Improved education improves skills → more likely to get a job' — this affects employment, not the SIZE of the labour force."
+        ]
+      },
+      "consequences_of_unemployment": {
+        "individual": "Loss of income, psychological harm, skill deterioration, reduced confidence.",
+        "firms": "Lower consumer demand, reduced profits.",
+        "economy": "Lower GDP, higher government spending on benefits, lower tax revenue, budget deficit."
+      },
+      "evaluating_consequences": {
+        "examiner_notes": [
+          "June 2023 Q5c: Strong answers recognised: skill deterioration over time; qualifications becoming outdated; retraining cost deters employers; mental health impact on motivation; macroeconomic recession reducing labour demand; age of worker affects re-employment chances. Weak answers used the same point multiple times.",
+          "June 2023 Q3d: High-scoring answer explained: unemployment → lower consumption → lower firm profits → lower investment → lower tax revenue → budget deficit → higher benefit expenditure. Then balanced with: frictional unemployment is natural; opportunity cost of reducing it (e.g. education spending conflicts with other aims).",
+          "November 2022 paper22 Q3d: Common confusion — thinking more people employed means each works fewer hours (incorrect). More workers employed = firms expanding output, not sharing fixed work. Also: NOT a fixed number of jobs — if some find jobs it does not mean others lose theirs."
+        ]
+      }
+    }
+  },
+
+  {
+    "id": "ECO-ER-017",
+    "title": "Syllabus Section 4 — Inflation and Deflation",
+    "subject": "O-Level Economics",
+    "syllabus_code": "2281",
+    "syllabus_reference": ["4.8"],
+    "source_sessions": ["June 2022", "November 2022", "June 2023"],
+    "chunk_type": "topic_examiner_guidance",
+    "content": {
+      "definition_and_measurement": {
+        "inflation": "A sustained rise in the general price level over time.",
+        "deflation": "A sustained fall in the general price level over time.",
+        "measurement": "Consumer Prices Index (CPI) — a weighted index of prices of a basket of goods and services."
+      },
+      "causes": {
+        "demand_pull": "Aggregate demand rises faster than aggregate supply → firms raise prices. Often caused by: lower interest rates, higher government spending, tax cuts, higher consumer confidence, higher exports.",
+        "cost_push": "Rising costs of production (e.g. higher wages, raw material prices, import prices) → firms raise prices to maintain profit margins.",
+        "link_to_exchange_rate": "A falling exchange rate → imported raw materials cost more → cost-push inflation; also imported consumer goods cost more."
+      },
+      "consequences": {
+        "consumers_and_savers": "Real value of savings falls; purchasing power erodes; uncertainty about future prices.",
+        "borrowers": "Benefit — real value of debt falls.",
+        "lenders": "Lose — real value of loans falls.",
+        "firms": {
+          "benefits": "Revenue rises if demand is inelastic; real debt burden falls; possible to expand.",
+          "costs": "Higher input costs; menu costs; planning difficulties; wage demands increase (wage-price spiral); international competitiveness falls if inflation higher than trading partners."
+        },
+        "government": "Higher tax revenue (fiscal drag); but may also face higher spending demands."
+      },
+      "common_errors": [
+        "June 2022 Paper21 Q1c: Candidates analysed income tax rise → lower disposable income → lower demand-pull inflation correctly. But many confused micro and macro — referred to 'lower demand for a good' instead of lower aggregate demand.",
+        "June 2023 Q3d: Many explained inflation causes and characteristics rather than WHY DIFFERENT COUNTRIES have different inflation rates. Rates differ due to: different levels of demand relative to supply, different exchange rate changes, different commodity price exposure, different monetary and fiscal policies.",
+        "November 2022 paper22 Q2d: Strong answer correctly distinguished demand-pull vs cost-push inflation effects on producers. Noted: if inflation lower than competitors → exports gain competitiveness; if cost-push → input costs rise → profit margins squeezed. Also noted wage-price spiral risk.",
+        "November 2022 paper23 Q5c: Strong answers linked lower foreign exchange rate → higher import prices → cost-push inflation. Weaker answers said 'imported inflation' without explaining why prices rise."
+      ]
+    }
+  },
+
+  {
+    "id": "ECO-ER-018",
+    "title": "Syllabus Section 4 — Economic Growth and Recession",
+    "subject": "O-Level Economics",
+    "syllabus_code": "2281",
+    "syllabus_reference": ["4.6"],
+    "source_sessions": ["June 2022", "November 2022", "June 2023"],
+    "chunk_type": "topic_examiner_guidance",
+    "content": {
+      "definitions": {
+        "economic_growth": "A rise in a country's real GDP over time.",
+        "GDP": "The total value of all goods and services produced within a country in a given time period.",
+        "GDP_per_capita": "GDP divided by population — used to compare living standards across countries.",
+        "recession": "A period of negative economic growth — typically two consecutive quarters of falling real GDP."
+      },
+      "measurement_interpretation": {
+        "growth_rate_chart": {
+          "key_rule": "Whenever the growth rate is POSITIVE, GDP is INCREASING (even if the rate itself is slowing).",
+          "common_error": "November 2022 Paper12 Q19 (9% correct): A chart showing positive but declining growth rates — many said GDP had fallen. GDP was still rising (the growth rate was positive throughout, just decelerating)."
+        }
+      },
+      "causes_of_economic_growth": [
+        "Increase in aggregate demand (consumer spending, investment, government spending, exports minus imports)",
+        "Increase in investment → more capital → higher productive capacity",
+        "Technological advances → higher productivity",
+        "Increase in quantity or quality of factors of production (rightward shift of PPC)"
+      ],
+      "consequences": {
+        "benefits": ["Higher output and income", "More employment", "Better living standards", "More tax revenue for government"],
+        "costs": ["Possible inflation (demand-pull)", "Resource depletion", "Environmental pollution", "Worsening BOP if higher incomes increase imports"]
+      },
+      "link_to_BOP": {
+        "examiner_key_insight": "Economic growth tends to worsen the current account of the BOP because higher incomes increase spending on imports. But growth can also improve BOP if driven by export growth or increased productivity improving competitiveness.",
+        "common_errors": [
+          "June 2023 Paper12 Q21 (27% correct): From a table showing real GDP rising over time — cannot deduce rate of inflation (no price data) or GDP per capita (no population data). CAN conclude there was economic growth. The growth rate did not rise at an increasing rate — it rose but not necessarily at an accelerating rate.",
+          "June 2022 Paper22 general: Candidates confused productivity (output per unit of input) with production (total output). Higher output does not mean higher productivity — if more workers produce more output but output per worker is unchanged, productivity has not risen."
+        ]
+      },
+      "recession": {
+        "PPC_link": "During a recession, actual output moves further inside the PPC (resources underused).",
+        "policies": ["Expansionary fiscal policy (increase spending / cut taxes)", "Lower interest rates (monetary policy)", "Supply-side policies for long-run growth"]
+      }
+    }
+  },
+
+  {
+    "id": "ECO-ER-019",
+    "title": "Syllabus Section 5 — Living Standards, HDI, Poverty and Population",
+    "subject": "O-Level Economics",
+    "syllabus_code": "2281",
+    "syllabus_reference": ["5.1", "5.2", "5.3", "5.4"],
+    "source_sessions": ["June 2022", "November 2022", "June 2023"],
+    "chunk_type": "topic_examiner_guidance",
+    "content": {
+      "living_standards_indicators": {
+        "real_GDP_per_head": {
+          "advantages": "Comparable across time periods; internationally recognised.",
+          "disadvantages": "Does not account for income distribution; ignores non-monetary factors (health, freedom, environment); may not reflect purchasing power parity."
+        },
+        "HDI": {
+          "components": ["Life expectancy at birth", "Education (mean and expected years of schooling)", "GNI per capita (PPP)"],
+          "advantages": "Broader measure — captures health, education and income.",
+          "disadvantages": "Ignores inequality, gender differences, political freedom, environmental quality."
+        },
+        "NOT_a_valid_indicator": "GDP alone (not per head) — a country with a large population may have high GDP but low individual living standards.",
+        "common_errors": [
+          "June 2022 Paper21 Q1b: Some candidates stated 'GDP' as an indicator — incorrect; it must be GDP PER HEAD.",
+          "June 2022 Paper21 Q1b: Some quoted 'highly qualified workers' and 'income' from source material — these are not recognised indicators of living standards.",
+          "November 2022 paper23 Q5b: Education identified as a factor but development weak — must explain: more education → higher skills → higher wages → more disposable income → better living standards. 'High GDP' without 'per head' not accepted."
+        ]
+      },
+      "poverty": {
+        "absolute_poverty": "Inability to afford basic necessities required to sustain life (food, shelter, clothing).",
+        "relative_poverty": "Standard of living below that of others in the same society — measured relative to median income.",
+        "distinction_required": "Examiners look for both terms defined with the key difference (absolute = cannot survive; relative = below social norms). Many candidates knew one but not both.",
+        "policies_to_reduce": ["Higher minimum wage", "Progressive taxation", "More generous state benefits", "Subsidies on necessities", "Improved access to education", "Economic growth policies"],
+        "common_errors": [
+          "June 2022 Q4b: Relative poverty less understood. 'Less income than others' correct but 'measured relative to median income' rarely stated.",
+          "November 2022 Paper12 Q26 (38% correct): Options A, B, D affect RELATIVE poverty; option C affects ABSOLUTE poverty. Many confused the two.",
+          "June 2023 Q2d: Strong answers distinguished absolute from relative poverty when discussing unemployment benefits."
+        ]
+      },
+      "population": {
+        "birth_rate": "Number of live births per 1,000 of the population per year.",
+        "death_rate": "Number of deaths per 1,000 of the population per year.",
+        "population_growth": "Birth rate − death rate + net migration.",
+        "factors_affecting_death_rate": ["Level of healthcare", "Standard of living", "Conflict/war", "Age structure of population"],
+        "NOT_a_death_rate_factor": "Total population size — death rate is already calculated per 1,000 so population size is irrelevant.",
+        "optimum_population": "The population size that maximises output per head given available resources.",
+        "common_errors": [
+          "June 2023 Q3a: Some stated population size affects death rate — incorrect because death rate is already per 1,000 of population.",
+          "June 2022 Q4d: Strong answer used optimum population concept; noted immigration could offset a falling birth rate; distinguished between short-run (smaller labour force) and long-run effects. Key confusion: candidates assumed a fall in birth rate must always harm an economy.",
+          "November 2022 paper23 Q1h: A few candidates thought emigration meant workers ENTERING the country — confused immigration and emigration."
+        ]
+      }
+    }
+  },
+
+  {
+    "id": "ECO-ER-020",
+    "title": "Syllabus Section 6 — International Trade and Protection",
+    "subject": "O-Level Economics",
+    "syllabus_code": "2281",
+    "syllabus_reference": ["6.1", "6.2"],
+    "source_sessions": ["June 2022", "November 2022", "June 2023"],
+    "chunk_type": "topic_examiner_guidance",
+    "content": {
+      "specialisation_and_free_trade": {
+        "basis_for_specialisation": "Countries specialise in goods/services they can produce at lower opportunity cost (comparative advantage) — better resource allocation and/or cheaper production methods.",
+        "benefits_of_free_trade": ["Lower prices for consumers", "Greater variety", "Increased competition → more efficiency", "Access to larger markets for producers", "Economic growth"],
+        "common_errors": [
+          "June 2023 Q5a: Most knew saving is opportunity cost of spending; but many said the opportunity cost of exporting is importing — incorrect; it is selling on the domestic market."
+        ]
+      },
+      "protection": {
+        "methods": {
+          "tariff": "Tax on imported goods — raises import price, protects domestic producers, generates government revenue.",
+          "quota": "Limit on quantity of imports allowed.",
+          "subsidy": "Payment to domestic producers to reduce their costs and improve price competitiveness.",
+          "embargo": "Complete ban on imports from a specific country or of a specific product."
+        },
+        "quota_direction_note": "REDUCING a quota restricts imports further. INCREASING a quota allows more imports. Confusion over direction is common.",
+        "reasons_for_protection": ["Infant industry argument", "Declining industry protection", "Strategic industry", "Avoid dumping", "Reduce BOP deficit", "Raise government revenue"],
+        "common_errors": [
+          "June 2023 Paper12 Q30 (30% correct): Reducing a quota means fewer goods allowed in → less import expenditure → reduces BOP deficit. Many confused reducing a quota with removing it or expanding it.",
+          "June 2023 Q5c: Well answered overall — candidates showed good awareness of infant and declining industries, and a relatively high proportion understood dumping.",
+          "November 2022 paper22 Q5a: Most gave tariffs and quotas correctly; but some gave vague answers ('taxes' without specifying on what).",
+          "November 2022 paper23 Q3c: Common reasons: protecting infant industries, raising government revenue, reducing BOP deficit. Weak answers did not explain the mechanism — just stated the reason."
+        ]
+      },
+      "globalisation_and_MNCs": {
+        "definition": "Globalisation: increasing economic integration and interdependence of the world economy.",
+        "MNCs_in_host_country": {
+          "benefits": ["Employment creation", "Technology transfer", "Tax revenue for government", "Improved BOP (exports)", "Infrastructure development"],
+          "costs": ["Repatriation of profits reduces benefit", "May employ few local workers (bring own staff)", "Environmental damage", "Crowding out of domestic firms", "Cultural impact"]
+        },
+        "MNCs_in_home_country": {
+          "benefits": ["Profits repatriated back", "Access to cheaper inputs reduces costs", "International market expansion"],
+          "costs": ["Job losses at home if production moves abroad"]
+        },
+        "common_errors": [
+          "November 2022 paper23 Q3b: Most answered with HOST country benefits rather than HOME country benefits. Key distinction: home country = country where MNC is headquartered; host country = country where MNC operates.",
+          "June 2022 Paper22 Q4c: Some wrote about BOP impact of MNC without linking to poverty reduction — must connect each economic effect to the specific question asked."
+        ]
+      }
+    }
+  },
+
+  {
+    "id": "ECO-ER-021",
+    "title": "Syllabus Section 6 — Foreign Exchange Rates",
+    "subject": "O-Level Economics",
+    "syllabus_code": "2281",
+    "syllabus_reference": ["6.3"],
+    "source_sessions": ["June 2022", "November 2022", "June 2023"],
+    "chunk_type": "topic_examiner_guidance",
+    "content": {
+      "definition": "The price of one currency expressed in terms of another currency.",
+      "determination": {
+        "floating_rate": "Determined by demand and supply of the currency in the foreign exchange market.",
+        "fixed_rate": "Set by the government/central bank; maintained by buying/selling currency reserves."
+      },
+      "causes_of_exchange_rate_change": {
+        "appreciation_causes": [
+          "Higher interest rates → hot money inflow → increased demand for currency",
+          "Higher export demand → increased demand for currency",
+          "Speculation that currency will rise",
+          "MNC investment inflows → demand for currency"
+        ],
+        "depreciation_causes": [
+          "Lower interest rates → capital outflow",
+          "Lower export demand or higher import demand",
+          "Speculation of falling currency"
+        ]
+      },
+      "consequences_of_exchange_rate_changes": {
+        "appreciation_effects": {
+          "exports": "More expensive for foreign buyers → export volume may fall → export revenue falls (if demand elastic)",
+          "imports": "Cheaper for domestic buyers → import volume rises",
+          "domestic_consumers": "Benefit from cheaper imported goods",
+          "domestic_firms": "Lower cost of imported raw materials; BUT lose sales to cheaper imports",
+          "inflation": "Lower as import prices fall (cost-push reduces)"
+        },
+        "depreciation_effects": {
+          "exports": "Cheaper for foreign buyers → export volume may rise → depends on PED",
+          "imports": "More expensive → cost-push inflation",
+          "BOP": "May improve if demand for exports is elastic"
+        }
+      },
+      "common_errors": [
+        "June 2023 Q4d: Many stated a RISE in exchange rate makes exports CHEAPER — WRONG. A rise makes exports MORE EXPENSIVE for foreign buyers. Imports become cheaper. Candidates then drew incorrect consequences from this error.",
+        "June 2022 Paper22 Q2a: Candidates who confused foreign exchange rate with the BOP wrote 'it's when a country exchanges goods and services at a particular rate' — this is trade, not the exchange rate.",
+        "June 2022 Paper22 Q2b: Candidates explained why exports are more expensive than imports (price comparison) rather than explaining why total value of exports exceeds total value of imports.",
+        "June 2022 Q4b: Many candidates confused a depreciation with an appreciation of the exchange rate — wrote about effects of the WRONG direction of change.",
+        "November 2022 paper23 Q4d: Many wrote about increase in interest rate rather than decrease — read the question direction carefully."
+      ],
+      "PED_link": "The impact of exchange rate changes on export/import revenue depends on price elasticity of demand. If demand for exports is inelastic, a depreciation may reduce export revenue (price rises but volume barely falls). If elastic, revenue rises."
+    }
+  },
+
+  {
+    "id": "ECO-ER-022",
+    "title": "Syllabus Section 6 — Current Account of Balance of Payments",
+    "subject": "O-Level Economics",
+    "syllabus_code": "2281",
+    "syllabus_reference": ["6.4"],
+    "source_sessions": ["June 2022", "November 2022", "June 2023"],
+    "chunk_type": "topic_examiner_guidance",
+    "content": {
+      "structure": {
+        "components": [
+          "Trade in goods (visible balance): exports of goods minus imports of goods",
+          "Trade in services (invisible balance): exports of services minus imports of services",
+          "Primary income: investment income (dividends, interest) and employee compensation",
+          "Secondary income: transfers (remittances, foreign aid)"
+        ],
+        "deficit": "Total credits (inflows) < total debits (outflows)",
+        "surplus": "Total credits > total debits"
+      },
+      "causes_of_deficit": [
+        "High consumer incomes → more spending on imports",
+        "Loss of international price competitiveness (domestic inflation higher than competitors)",
+        "Overvalued exchange rate → exports expensive, imports cheap",
+        "Weak domestic supply / low productivity"
+      ],
+      "policies_to_achieve_stability": [
+        "Expenditure-reducing: contractionary fiscal or monetary policy → reduce incomes → less import spending",
+        "Expenditure-switching: devaluation of currency, tariffs, quotas, subsidies → redirect spending from imports to domestic goods",
+        "Supply-side policies: improve productivity and competitiveness → more competitive exports"
+      ],
+      "critical_distinction": {
+        "government_budget": "Tax revenue vs government expenditure — a BUDGET deficit occurs when government spends more than it collects in taxes.",
+        "current_account_BOP": "Value of exports vs imports of goods, services and income flows — a BOP DEFICIT occurs when the country pays more to the rest of the world than it receives.",
+        "these_are_different": "A budget deficit does not mean a BOP deficit and vice versa."
+      },
+      "common_errors": [
+        "PERSISTENT CROSS-SESSION ERROR: Candidates regularly confuse government budget deficit with current account BOP deficit. This appeared in June 2022, November 2022 and June 2023 reports. See ECO-ER-024 for full treatment.",
+        "June 2023 Q5d: Some candidates wrote about budget deficit when asked about BOP. A country with economic growth may have rising tax revenue (reducing budget deficit) but also rising imports (worsening BOP).",
+        "November 2022 paper22 Q5b: Some stated import quotas reduce amount spent on imports without explaining the mechanism → reducing a quota reduces volume allowed in → less foreign exchange spent → BOP improves.",
+        "November 2022 paper23 Q5a: Many candidates gave 'imports and exports' as two components of the current account — this conflates goods and services. Separate components are: trade in goods, trade in services, primary income, secondary income.",
+        "June 2022 Paper21: Candidates did not understand that a negative percentage for BOP means a deficit; positive means surplus. Many described the numbers without recognising this."
+      ]
+    }
+  },
+
+  {
+    "id": "ECO-ER-023",
+    "title": "Diagram Drawing — Examiner Requirements and Common Errors",
+    "subject": "O-Level Economics",
+    "syllabus_code": "2281",
+    "source_sessions": ["June 2022", "November 2022", "June 2023"],
+    "chunk_type": "diagram_guidance",
+    "content": {
+      "general_requirements": [
+        "All diagrams must be clearly labelled: both axes (Price and Quantity), curves (D, D1, S, S1), equilibrium points (P*, Q*), and new equilibriums after shifts (P1, Q1).",
+        "Show both original and new equilibrium clearly.",
+        "Arrows indicating direction of shift are helpful.",
+        "Diagrams are required for: demand/supply, labour market, PPC, maximum/minimum prices, taxation, subsidies.",
+        "Diagrams are NOT required for: monopoly analysis, market failure (demand/supply diagrams for market failure not required at O-Level)."
+      ],
+      "demand_and_supply_diagrams": {
+        "axis_labels": "Vertical = Price (P); Horizontal = Quantity (Q). Never label axes as 'demand' and 'supply'.",
+        "curve_shift_rule": "Shift the DEMAND curve if a condition of demand changes. Shift the SUPPLY curve if a condition of supply changes. Do NOT shift both unless specifically required.",
+        "labelling_errors": [
+          "June 2022 Q5c: Some mislabelled demand curves as supply curves and supply curves as demand curves.",
+          "November 2022 paper23 Q4c: Some candidates shifted the supply curve instead of the demand curve when asked about population growth increasing demand for toothpaste.",
+          "November 2022 paper22 Q1c: Candidates confused demand and supply curves in basic diagram."
+        ]
+      },
+      "maximum_price_diagram": {
+        "rule": "Maximum price must be drawn BELOW equilibrium price — creates a shortage (excess demand shown as horizontal gap between D and S at the maximum price line).",
+        "common_error": "June 2023 Q1e: Most candidates drew a new lower equilibrium (shifted D or S) rather than a price ceiling below equilibrium. The gap between D and S at the ceiling price must be clearly shown as the shortage.",
+        "step_by_step": [
+          "1. Draw D and S curves with equilibrium at P* and Q*.",
+          "2. Draw a horizontal line BELOW P* — label it Pmax.",
+          "3. At Pmax: read off Qs (where S intersects Pmax) and Qd (where D intersects Pmax).",
+          "4. Show Qd > Qs — label the gap as 'shortage' or 'excess demand'."
+        ]
+      },
+      "minimum_price_diagram": {
+        "rule": "Minimum price must be drawn ABOVE equilibrium — creates a surplus (excess supply).",
+        "common_error": "November 2022 paper22 Q1h: Some confused minimum price with maximum price — set the line below equilibrium."
+      },
+      "labour_market_diagrams": {
+        "axes": "Vertical = Wage rate (W); Horizontal = Number of workers / Quantity of labour (L).",
+        "shift_triggers": "Demand for labour shifts if: demand for the product changes, productivity changes, technology changes. Supply of labour shifts if: number qualified changes, immigration/emigration, retirement age changes.",
+        "common_errors": [
+          "November 2022 paper22 Q3: Some drew product market diagrams rather than labour market diagrams.",
+          "November 2022 paper23 Q4d: Did not show minimum wage as a horizontal line above equilibrium wage — drew new equilibrium instead."
+        ]
+      },
+      "subsidy_and_tax_diagrams": {
+        "indirect_tax": "Shifts supply curve LEFTWARD (upward) — new S curve is parallel and above original by the amount of tax per unit. New equilibrium: higher price, lower quantity.",
+        "subsidy": "Shifts supply curve RIGHTWARD (downward) — new S curve is parallel and below original by the subsidy amount. New equilibrium: lower price, higher quantity."
+      },
+      "PPC_diagrams": {
+        "drawing_rules": "Concave curve from one axis to the other. Label axes as Good X and Good Y (or specific goods). Show points inside, on and beyond the curve with labels.",
+        "shift_rule": "Rightward shift = economic growth (more resources or better technology). Leftward shift = decrease in productive capacity."
+      }
+    }
+  },
+
+  {
+    "id": "ECO-ER-024",
+    "title": "Recurring Terminology Confusions — Examiner Priority List",
+    "subject": "O-Level Economics",
+    "syllabus_code": "2281",
+    "source_sessions": ["June 2022", "November 2022", "June 2023"],
+    "chunk_type": "terminology_warnings",
+    "content": {
+      "overview": "These are the most frequently cited terminology confusions across all three exam sessions. The AI Tutor Bot should actively check for these in student responses and flag them with corrections.",
+      "confusion_1": {
+        "confusion": "Productivity vs Production",
+        "production": "Total output produced by a firm or economy.",
+        "productivity": "Output per unit of input (e.g. output per worker per hour).",
+        "why_it_matters": "More workers producing more output = higher production. But if output per worker stays the same, productivity has NOT changed. Examiners flagged this confusion in EVERY session report.",
+        "sessions_flagged": ["June 2022 (multiple questions)", "November 2022 (multiple questions)", "June 2023"],
+        "example": "A factory hires 10 more workers and total output rises. Production has increased. If output per worker is the same as before, productivity is unchanged."
+      },
+      "confusion_2": {
+        "confusion": "Government budget deficit vs Current account BOP deficit",
+        "budget_deficit": "Government SPENDS more than it COLLECTS in taxes in a given year.",
+        "BOP_current_account_deficit": "A country IMPORTS more (in value) than it EXPORTS — total outflows of money exceed inflows from trade and income.",
+        "why_it_matters": "A budget deficit does not imply a BOP deficit. They have different causes and different policy responses. Mixing them up results in zero marks for the confused section.",
+        "sessions_flagged": ["June 2022", "November 2022", "June 2023"],
+        "trigger_test": "When a question says 'government budget' → think tax revenue vs spending. When it says 'current account' → think export vs import values."
+      },
+      "confusion_3": {
+        "confusion": "Movement along a curve vs Shift of a curve",
+        "movement_along": "Caused by a change in the PRICE OF THE GOOD ITSELF. Called extension (demand rises) or contraction (demand falls).",
+        "shift_of_curve": "Caused by a change in any OTHER factor (income, related goods prices, tastes, etc.). Called increase or decrease in demand/supply.",
+        "sessions_flagged": ["June 2022", "November 2022", "June 2023"],
+        "example": "If the price of coal falls → movement along demand curve (extension). If incomes rise → shift of demand curve (increase)."
+      },
+      "confusion_4": {
+        "confusion": "Unemployment rate denominator",
+        "correct": "Unemployment rate = (unemployed ÷ LABOUR FORCE) × 100",
+        "labour_force": "Employed + actively seeking work",
+        "wrong": "Using total population as the denominator gives an incorrect and much lower percentage.",
+        "sessions_flagged": ["June 2023"]
+      },
+      "confusion_5": {
+        "confusion": "Exchange rate direction and its effects on exports",
+        "rising_exchange_rate": "Exports become MORE EXPENSIVE for foreign buyers (not cheaper). Imports become CHEAPER for domestic buyers.",
+        "falling_exchange_rate": "Exports become CHEAPER for foreign buyers. Imports become MORE EXPENSIVE.",
+        "sessions_flagged": ["June 2022", "June 2023"],
+        "common_wrong_statement": "'A rise in the exchange rate makes exports cheaper' — this is incorrect."
+      },
+      "confusion_6": {
+        "confusion": "Public goods vs Merit goods vs Government-provided goods",
+        "public_goods": "Non-rival AND non-excludable — private sector will not provide (e.g. national defence, street lighting).",
+        "merit_goods": "Beneficial but under-consumed — private sector can and does provide, but government encourages more (e.g. education, healthcare, vaccinations).",
+        "government_provided": "Goods provided by the public sector but not necessarily public goods (e.g. state schools are merit goods, not public goods).",
+        "sessions_flagged": ["June 2022", "November 2022", "June 2023"]
+      },
+      "confusion_7": {
+        "confusion": "Fiscal policy vs Monetary policy",
+        "fiscal": "Government spending and taxation changes — operated by government/treasury.",
+        "monetary": "Interest rates, money supply, exchange rate management — operated by central bank.",
+        "common_error": "Naming government spending or tax changes as monetary policy measures.",
+        "sessions_flagged": ["June 2022", "June 2023"]
+      },
+      "confusion_8": {
+        "confusion": "Absolute poverty vs Relative poverty",
+        "absolute": "Cannot afford basic necessities to sustain life — fixed threshold.",
+        "relative": "Income or living standards below the average or median of society — threshold moves with society's wealth.",
+        "sessions_flagged": ["November 2022", "June 2022"]
+      },
+      "confusion_9": {
+        "confusion": "Immigration vs Emigration",
+        "immigration": "People ENTERING a country (inflow).",
+        "emigration": "People LEAVING a country (outflow).",
+        "sessions_flagged": ["November 2022 (paper23 — candidates described effects of emigration as if workers were entering)"]
+      },
+      "confusion_10": {
+        "confusion": "Minimum price vs Maximum price direction",
+        "minimum_price": "Set ABOVE equilibrium to protect producers → creates surplus (excess supply).",
+        "maximum_price": "Set BELOW equilibrium to protect consumers → creates shortage (excess demand).",
+        "sessions_flagged": ["June 2023", "November 2022"],
+        "memory_tip": "Maximum price ceiling — below equilibrium like a ceiling you can't reach from above. Minimum price floor — above equilibrium like a floor you stand above."
+      }
+    }
+  }
+]

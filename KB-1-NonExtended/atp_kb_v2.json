@@ -1,0 +1,218 @@
+{
+  "subject": "Alternative to Practical (ATP)",
+  "applies_to_subjects": ["Physics (5054/0625)", "Chemistry (5070/0620)", "Biology (5090/0610)"],
+  "paper_codes": ["Physics P4", "Chemistry P4", "Biology P4", "IGCSE P6"],
+  "version": "2.0",
+  "system_note": "This file covers the experimental skills assessed in Paper 4 (Alternative to Practical) across all three sciences. The skills are shared across subjects — recording, graphing, error analysis, and planning apply equally to Physics, Chemistry, and Biology ATP papers. Subject-specific practical contexts are noted where applicable. Load all chunks into MongoDB Atlas vector database alongside the subject-specific KB files.",
+  "assessment_objectives": {
+    "AO3a": "Record observations and measurements with correct units, significant figures, and precision",
+    "AO3b": "Present data in tables and graphs following required conventions",
+    "AO3c": "Analyse data — calculate, identify trends, read from graphs",
+    "AO3d": "Evaluate — identify sources of error, suggest improvements, assess reliability",
+    "AO3e": "Plan investigations — identify variables, describe method, predict outcomes"
+  },
+  "topic_map": [
+    {
+      "topic_id": "ATP01",
+      "topic_name": "Recording Measurements",
+      "subtopics": [
+        "Consistent decimal places in a results table",
+        "Appropriate significant figures matching instrument precision",
+        "Correct units in column headings — not in data cells",
+        "Including repeated readings and calculating means",
+        "Identifying anomalous results and excluding from mean"
+      ],
+      "ao_coverage": { "AO3a": "Very High" },
+      "frequency": "Very High",
+      "difficulty": "Low",
+      "risk": "High",
+      "risk_reason": "Students mix decimal places within a column, put units in data cells instead of headings, and include anomalous results in their mean calculations."
+    },
+    {
+      "topic_id": "ATP02",
+      "topic_name": "Drawing and Reading Graphs",
+      "subtopics": [
+        "Axes labelled with quantity and unit",
+        "Scales — appropriate, linear, using at least half the grid",
+        "Plotting points accurately (within half a small square)",
+        "Drawing best-fit straight lines — through the data, not forced through origin",
+        "Drawing smooth curves for non-linear data",
+        "Calculating gradient from the line (not data points)",
+        "Reading values from the graph — interpolation and extrapolation",
+        "Identifying anomalous points on a graph"
+      ],
+      "ao_coverage": { "AO3b": "Very High", "AO3c": "Very High" },
+      "frequency": "Very High",
+      "difficulty": "Medium",
+      "risk": "Very High",
+      "risk_reason": "Best-fit line drawn through all points including anomalous ones. Gradient calculated using data points not line points. Scale chosen that wastes more than half the grid. Axes not labelled with units."
+    },
+    {
+      "topic_id": "ATP03",
+      "topic_name": "Sources of Error and Improvements",
+      "subtopics": [
+        "Distinguishing random from systematic error",
+        "Naming specific errors (not 'human error')",
+        "Suggesting specific improvements with named instrument",
+        "Explaining how improvements reduce identified errors",
+        "Reliability — repeating readings to reduce random error"
+      ],
+      "ao_coverage": { "AO3d": "Very High" },
+      "frequency": "Very High",
+      "difficulty": "Medium",
+      "risk": "Very High",
+      "risk_reason": "'Human error' rejected by all Cambridge science mark schemes. 'Use better equipment' without naming the equipment and its precision is also rejected. Improvements must directly address the named error."
+    },
+    {
+      "topic_id": "ATP04",
+      "topic_name": "Planning Investigations",
+      "subtopics": [
+        "Independent variable — what is changed",
+        "Dependent variable — what is measured",
+        "Controlled variables — what is kept the same and why",
+        "Risk assessment in biology and chemistry practicals",
+        "Prediction with justification",
+        "Method described in sufficient detail to be reproducible"
+      ],
+      "ao_coverage": { "AO3e": "Very High" },
+      "frequency": "High",
+      "difficulty": "High",
+      "risk": "High",
+      "risk_reason": "Students name the independent and dependent variables correctly but fail to identify controlled variables. Method descriptions lack quantitative detail (volumes, concentrations, durations). Predictions stated without scientific justification."
+    },
+    {
+      "topic_id": "ATP05",
+      "topic_name": "Physics-Specific Practical Skills",
+      "subtopics": [
+        "Measuring length with ruler — parallax error avoidance",
+        "Measuring time with stopwatch — reaction time error",
+        "Electrical circuit diagrams — correct symbols",
+        "Reading ammeters and voltmeters — scale interpolation",
+        "Measuring angles with a protractor",
+        "Using a ray box for optics experiments"
+      ],
+      "ao_coverage": { "AO3a": "High", "AO3d": "High" },
+      "frequency": "High",
+      "difficulty": "Medium",
+      "risk": "Medium",
+      "risk_reason": "Parallax error described but not explained (eye must be directly above the scale). Circuit diagram symbols incorrect. Ammeter read as voltmeter or vice versa."
+    },
+    {
+      "topic_id": "ATP06",
+      "topic_name": "Chemistry-Specific Practical Skills",
+      "subtopics": [
+        "Reading a burette — reading from top to bottom (0 at top)",
+        "Reading a measuring cylinder — at the bottom of the meniscus",
+        "Colour changes in titrations — end-point identification",
+        "Observations during chemical reactions — precise language",
+        "Filtration, evaporation, crystallisation procedures",
+        "Testing for gases — correct procedure and observation"
+      ],
+      "ao_coverage": { "AO3a": "High", "AO3c": "High" },
+      "frequency": "High",
+      "difficulty": "Medium",
+      "risk": "High",
+      "risk_reason": "Burette readings — students read from bottom to top giving incorrect volume used. Meniscus read at top rather than bottom. Observations vague — 'colour change' without specifying the colour."
+    },
+    {
+      "topic_id": "ATP07",
+      "topic_name": "Biology-Specific Practical Skills",
+      "subtopics": [
+        "Microscopy — preparing slides, focusing, measuring cell size",
+        "Magnification calculation — image size ÷ actual size",
+        "Osmosis in plant tissue — mass change measurements",
+        "Enzyme experiments — temperature and pH effects",
+        "Photosynthesis rate measurement — oxygen bubble counting",
+        "Food tests — Benedict's, iodine, biuret, ethanol emulsion",
+        "Staining techniques — iodine for starch, methylene blue"
+      ],
+      "ao_coverage": { "AO3a": "High", "AO3c": "High" },
+      "frequency": "High",
+      "difficulty": "Medium",
+      "risk": "High",
+      "risk_reason": "Magnification formula inverted. Osmosis experiment — percentage change not used when cylinders start at different masses. Control tube omitted from enzyme experiments. Food test colours recalled incorrectly."
+    }
+  ],
+  "chunks": [
+
+    {
+      "chunk_id": "ATP-001",
+      "topic": "Recording Measurements",
+      "subtopic": "Results Tables — Decimal Places and Units",
+      "ao_level": "AO3a",
+      "error_type": "Table Format Error",
+      "applies_to": ["Physics", "Chemistry", "Biology"],
+      "chunk_text": "Results table construction is a fundamental ATP skill tested in every Cambridge science practical paper, and the errors are consistent across all three subjects. Cambridge mark schemes enforce specific requirements that students must meet to earn full marks. The three most penalised table errors are: (1) inconsistent decimal places within a column — all readings in a column must be recorded to the same number of decimal places matching the instrument precision. A thermometer readable to 0.5°C requires all values to be recorded to 1 decimal place (e.g. 23.0, 24.5, 25.0 — not mixing 23, 24.5, 25). A student who writes '23' in one row and '24.5' in the next loses the consistency mark. (2) Units written in data cells instead of the column heading — units belong in the column header only (e.g. 'Temperature / °C'). Writing '23°C' in the data cell is wrong; the cell should contain only '23'. The slash notation 'Quantity / Unit' is the Cambridge standard (e.g. 'Mass / g', 'Time / s', 'Volume / cm³'). (3) Anomalous results included in calculated means — if a set of three repeat readings is 12.4, 12.6, and 18.3, the value 18.3 is anomalous and should be excluded from the mean. The mean should be (12.4 + 12.6) / 2 = 12.5, not (12.4 + 12.6 + 18.3) / 3 = 14.4. The anomalous value should still be recorded in the table (not deleted) but marked as anomalous and excluded from the mean calculation. What Cambridge examiners expect: consistent decimal places in each column, units in headings using slash notation, anomalous values identified and excluded from means. Strong answer indicators: all values in a column to same d.p., headings as 'Quantity / unit', mean excludes identified anomaly. Weak answer indicators: mixed decimal places, units in data cells, anomalous value included in mean."
+    },
+
+    {
+      "chunk_id": "ATP-002",
+      "topic": "Drawing Graphs",
+      "subtopic": "Best-Fit Lines and Gradient Calculation",
+      "ao_level": "AO3b",
+      "error_type": "Line Drawing and Calculation Error",
+      "applies_to": ["Physics", "Chemistry", "Biology"],
+      "chunk_text": "Graph drawing errors in Cambridge ATP papers cost students significant marks because multiple marks depend on a correctly drawn graph. The two most critical errors are: drawing the best-fit line through every data point (including anomalous ones) rather than finding the line of best fit that minimises overall distance from all points, and calculating the gradient using data points from the table rather than points that lie on the drawn line. A best-fit straight line should have roughly equal numbers of points above and below the line. If one point is clearly far from the others (anomalous), it should be circled or labelled as anomalous and the best-fit line drawn ignoring that point. Students who kink their line to pass through the anomalous point produce a misshapen graph that misrepresents the relationship. For gradient calculation: the gradient must be calculated using two points that lie ON THE DRAWN LINE, not two data points from the table. These two chosen points should be as far apart as possible on the line (using a large triangle increases accuracy). Students who pick two tabulated data points (which may not lie exactly on the line) calculate a gradient that may differ from the line's actual gradient. The correct method: select two clearly separated points on the line, read their coordinates, calculate gradient = (y₂ − y₁) / (x₂ − x₁). Units of gradient: if y-axis is in metres and x-axis is in seconds, gradient units are m/s. Cambridge examiners check that the units of the gradient are correctly derived. A best-fit curve (for non-linear data) must be smooth — no ruler is used, and the curve must not be a series of straight lines connecting the points. What Cambridge examiners expect: line or curve of best fit through the general trend (not every point), gradient from two line points with large separation, gradient units derived correctly. Strong answer indicators: line not forced through anomalous point, two clearly marked points on the line for gradient, units = y-unit/x-unit. Weak answer indicators: line kinked through anomalous point, gradient from table data points, gradient without units."
+    },
+
+    {
+      "chunk_id": "ATP-003",
+      "topic": "Sources of Error and Improvements",
+      "subtopic": "Acceptable vs Rejected Error Descriptions",
+      "ao_level": "AO3d",
+      "error_type": "Imprecise Language",
+      "applies_to": ["Physics", "Chemistry", "Biology"],
+      "chunk_text": "Identifying sources of error and suggesting improvements are the most mark-accessible questions in Cambridge ATP papers, yet they are consistently under-answered because students give vague, rejected responses. Cambridge mark schemes for all three sciences (Physics, Chemistry, Biology) explicitly reject 'human error' as a named source of error. It is not specific enough — it describes the category (human) but not the actual error. Similarly rejected: 'the equipment was inaccurate', 'the experiment was not done carefully', and 'parallax error' without specifying what was being measured and what the parallax was. Accepted error descriptions are specific and measurable: 'reaction time error when stopping the stopwatch introduces uncertainty of approximately ±0.2 s in timing measurements', 'the ruler can only be read to the nearest 1 mm, introducing an uncertainty of ±1 mm in length measurements', 'the thermometer was not fully immersed in the liquid, so the reading may be lower than the true temperature of the solution', 'heat loss to the surroundings reduces the temperature measured in the calorimetry experiment'. For improvements: the improvement must directly address the specific error identified. 'Use a digital stopwatch' addresses reaction time in timing. 'Use a water bath to maintain constant temperature' addresses temperature control in enzyme experiments. 'Use a data logger / light gate' eliminates reaction time error in timing. 'Use a burette instead of a measuring cylinder' increases precision of volume measurement from ±1 cm³ to ±0.05 cm³. Each improvement answer should name the equipment, state its precision or advantage, and link it to the error it addresses. What Cambridge examiners expect: named, specific error with the quantity affected, improvement that names the replacement method or equipment and its precision advantage. Strong answer indicators: error includes the measured quantity and magnitude, improvement names equipment and its precision. Weak answer indicators: 'human error', 'be more careful', 'use better equipment' without naming it."
+    },
+
+    {
+      "chunk_id": "ATP-004",
+      "topic": "Planning Investigations",
+      "subtopic": "Variables — Independent, Dependent, Controlled",
+      "ao_level": "AO3e",
+      "error_type": "Variable Identification Error",
+      "applies_to": ["Physics", "Chemistry", "Biology"],
+      "chunk_text": "Planning questions in Cambridge ATP papers require students to identify all three types of variables correctly and describe a method in sufficient detail. The independent variable is the variable the investigator deliberately changes. The dependent variable is the variable that is measured to see the effect of the change. Controlled variables are all other variables that could affect the dependent variable and must be kept constant. Students consistently lose marks by: (1) identifying the controlled variable as 'all other variables' without naming at least two specific examples; (2) describing the dependent variable as something that changes naturally (rather than something measured); (3) in biology enzyme experiments, failing to identify temperature as a controlled variable when investigating pH, or failing to identify substrate concentration as controlled when investigating temperature. For a well-designed investigation, the method must include: the specific range and number of values of the independent variable to be tested, the quantity and precision of measuring instruments, how the dependent variable will be measured, how each controlled variable will be maintained at a constant value, and how many repeats will be taken. Students describe the method at the level of 'I will change the temperature and measure the rate' — this lacks the specific values (e.g. test at 20°C, 30°C, 40°C, 50°C, 60°C), the measuring technique (e.g. count gas bubbles per minute), and the control method (e.g. use a water bath to maintain temperature). What Cambridge examiners expect: independent variable named precisely, dependent variable named with measurement method, at least two named controlled variables with method of control, specific values for the independent variable. Strong answer indicators: specific values of IV listed, DV measurement method described, two or more CVs with control method. Weak answer indicators: 'all other variables kept constant', no specific values for IV, measurement of DV described vaguely."
+    },
+
+    {
+      "chunk_id": "ATP-005",
+      "topic": "Chemistry-Specific ATP",
+      "subtopic": "Burette Reading and Titration",
+      "ao_level": "AO3a",
+      "error_type": "Reading Direction Error",
+      "applies_to": ["Chemistry"],
+      "chunk_text": "Burette reading is a specific practical skill in Cambridge Chemistry ATP that is regularly mishandled because the burette scale runs in the opposite direction to most measuring instruments. The burette scale starts at 0 at the TOP and increases downward to 50 cm³ at the bottom. The initial reading (before any liquid is run out) is a small number at the top. The final reading (after liquid has been dispensed) is a larger number lower on the scale. The volume used = final reading − initial reading. Students who read the burette as increasing upward give reversed readings — they may record an initial reading of 45 cm³ and a final reading of 12 cm³, calculating a volume of 45 − 12 = 33 cm³ (correct arithmetic from wrong readings). If the actual readings were initial = 0.00 and final = 23.40, the volume used was 23.40 cm³. Students who reverse the scale get a completely different answer. Burette readings should be recorded to 2 decimal places (the last digit being 0 or 5, since the burette is graduated to 0.1 cm³ and can be estimated to 0.05 cm³). A reading of 23.4 cm³ should be written as 23.40 cm³ — the trailing zero is significant and indicates the precision of the reading. For titration results: concordant results (repeats within 0.10 cm³ of each other) are used to calculate the mean titre. The rough titration (first run, used to find the approximate endpoint) is excluded from the mean. Students who include the rough titration in their mean calculation produce an inaccurate result. What Cambridge examiners expect: initial and final readings recorded with the scale correctly oriented (initial < final), readings to 2 decimal places, mean calculated from concordant titres only. Strong answer indicators: readings in 0.00 cm³ format, volume = final − initial, rough titre excluded from mean. Weak answer indicators: readings reversed (final < initial), single decimal place recordings, rough titre included in mean."
+    },
+
+    {
+      "chunk_id": "ATP-006",
+      "topic": "Biology-Specific ATP",
+      "subtopic": "Osmosis Experiment — Percentage Change",
+      "ao_level": "AO3c",
+      "error_type": "Calculation Error",
+      "applies_to": ["Biology"],
+      "chunk_text": "The osmosis in plant tissue experiment (typically using potato cylinders or chips in solutions of different concentrations) is a standard Cambridge Biology ATP practical. Students measure the change in mass of tissue after immersion in solutions of varying sucrose concentration. The critical data processing skill is calculating percentage change in mass rather than absolute change in mass. The reason percentage change is required: different cylinders may start with slightly different masses. If cylinder A starts at 3.2 g and gains 0.4 g, while cylinder B starts at 2.8 g and gains 0.4 g, the absolute change is identical but the relative change is different — A changed by 12.5% and B by 14.3%. Using percentage change standardises for the initial mass, making comparisons valid. Percentage change in mass = [(final mass − initial mass) / initial mass] × 100. Students make two calculation errors: (1) dividing by the final mass instead of the initial mass; (2) using the absolute change (g) to compare results instead of the percentage change when initial masses are different. For the graph of percentage change vs. sucrose concentration: at the concentration where percentage change = 0, the osmotic potential of the potato tissue equals the osmotic potential of the solution — this is the water potential of the potato tissue. Students should be able to read this concentration from the graph (the x-intercept of the curve). What Cambridge examiners expect: percentage change formula applied correctly (initial mass as denominator), percentage change calculated for each concentration, graph plotted with % change on y-axis, x-intercept identified as the isotonic point. Strong answer indicators: percentage change formula shown, initial mass used as denominator, isotonic concentration read from x-intercept. Weak answer indicators: absolute mass change used for comparison, final mass as denominator, isotonic point not identified from graph."
+    },
+
+    {
+      "chunk_id": "ATP-007",
+      "topic": "Physics-Specific ATP",
+      "subtopic": "Circuit Diagrams and Electrical Measurements",
+      "ao_level": "AO3a",
+      "error_type": "Symbol and Placement Error",
+      "applies_to": ["Physics"],
+      "chunk_text": "Circuit diagram construction in Cambridge Physics ATP requires the correct use of standard IEC circuit symbols and correct placement of measuring instruments. The most commonly misdrawn symbols are: the ammeter (circle with A — must be placed in series in the main circuit), the voltmeter (circle with V — must be placed in parallel across the component being measured), the variable resistor (rectangle with an arrow through it, not a zigzag with arrow), the lamp (circle with a cross), and the cell vs battery (one line pair for a cell, two or more line pairs for a battery). Placement errors: an ammeter connected in parallel (like a voltmeter) short-circuits the component — in a real circuit this would damage the ammeter. A voltmeter in series reads the full supply voltage and barely measures the component voltage. These placement errors indicate fundamental misunderstanding of circuit topology. For reading electrical instruments: an analogue ammeter with a 0-1 A scale divided into 20 divisions has a smallest division of 0.05 A. A reading of 0.63 A requires interpolation between the 0.60 and 0.65 marks. Students read to the nearest large division (0.6 A) when more precision is available. Cambridge ATP mark schemes typically require readings to half the smallest division. For resistance calculation: R = V/I (Ohm's Law). Students must read V and I from the given instrument diagrams and substitute correctly — substituting I where V should be (or vice versa) produces an answer that is the reciprocal of the correct value. What Cambridge examiners expect: correct circuit symbol for each component, ammeter in series, voltmeter in parallel, instrument readings interpolated to half smallest division. Strong answer indicators: correct symbol shapes, series placement for ammeter, parallel for voltmeter, reading stated with correct decimal precision. Weak answer indicators: ammeter and voltmeter placement swapped, symbols approximated (zigzag for resistor), instrument read to nearest major division only."
+    },
+
+    {
+      "chunk_id": "ATP-008",
+      "topic": "All Subjects ATP",
+      "subtopic": "Drawing Conclusions from Data",
+      "ao_level": "AO3c",
+      "error_type": "Over-Generalisation",
+      "applies_to": ["Physics", "Chemistry", "Biology"],
+      "chunk_text": "Drawing conclusions from experimental data is a high-mark skill in Cambridge ATP papers that requires students to state what the data shows specifically, not what scientific theory generally predicts. A conclusion must be directly supported by the data in the table or graph — it must reference specific values. Cambridge mark schemes at the highest mark level require: (1) the correct trend described with reference to specific data points or values; (2) the relationship quantified where possible (e.g. 'as temperature doubled from 20°C to 40°C, the rate approximately doubled'); (3) the conclusion confined to the range of the data (no extrapolation beyond the measured range without qualification). Students who write 'the experiment shows that as temperature increases, the rate of reaction increases' score the basic trend mark. Students who add 'for example, at 30°C the rate was 2.4 cm³/min and at 40°C it was 4.8 cm³/min — the rate doubled when temperature increased by 10°C' access the higher mark. A conclusion is not an evaluation — it is based on the data, not on sources of error. Students who include error commentary in their conclusion section are not answering the question asked. A prediction question — 'what would you expect the result to be at 70°C?' — requires a justified extrapolation: 'based on the trend, the rate would continue to increase; however, if this is an enzyme-catalysed reaction, the enzyme would likely be denatured above 60°C, so the rate may fall'. What Cambridge examiners expect: trend described with specific data values cited, relationship quantified, conclusion confined to data range, prediction justified using scientific knowledge. Strong answer indicators: specific values from table cited in conclusion, relationship quantified with numbers. Weak answer indicators: trend described without referencing specific values, conclusion that is a restatement of general knowledge without data."
+    }
+  ]
+}
