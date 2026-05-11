@@ -9,8 +9,11 @@ from langchain_text_splitters import MarkdownHeaderTextSplitter, RecursiveCharac
 
 load_dotenv()
 
-SUPABASE_URL = "https://swznivteqozjpytalbeg.supabase.co"
-SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InN3em5pdnRlcW96anB5dGFsYmVnIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3NjUwMTkyMSwiZXhwIjoyMDkyMDc3OTIxfQ.qXjr1i7OWT5nZyXvkrQFGBdaWXkVbw244AWwEwW3xBo"
+SUPABASE_URL = os.environ.get("SUPABASE_URL")
+SUPABASE_KEY = os.environ.get("SUPABASE_KEY")
+
+if not SUPABASE_URL or not SUPABASE_KEY:
+    raise ValueError("SUPABASE_URL or SUPABASE_KEY environment variable is missing. Please set them in .env before running this script.")
 
 # Check API Keys
 openai_api_key = os.environ.get("OPENAI_API_KEY")
